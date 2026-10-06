@@ -33,7 +33,7 @@
 
 ## 1. Project summary
 
-We are building a drug–drug interaction (DDI) checker powered by a graph neural network (GNN). Each active ingredient is a **node**. Each interaction documented in FDA drug labeling is an **edge**. Every node carries chemical-structure and drug-class features. The model learns to estimate the probability that any two drugs interact.
+We are building a drug to drug interaction checker powered by a graph neural network (GNN). Each active ingredient is a **node**. Each interaction documented in FDA drug labeling is an **edge**. Every node carries chemical structure and drug class features. The model learns to estimate the probability that any two drugs interact.
 
 The web application lets users:
 
