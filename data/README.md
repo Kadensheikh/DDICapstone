@@ -22,9 +22,3 @@ Download `DDI_2026_final_data_files.zip` from https://zenodo.org/records/2159797
 | `final_unique_drug_inventory_with_cid_atc.csv` | 0.2 MB |
 | `final_dataset_counts.csv` | < 1 KB |
 
-**On Kaden's laptop:**
-- **The first 8 files** are in `AICap/DDI_2026_final_data_files/`.
-- **`final_dataset_counts.csv`** is in `AICap/TestDataset/Prime_data_clean/FDASET/DDI_2026_final_data_files/DDI_2026_final_data_files/`. That's the only plain-CSV copy; the main folder has only the Excel version.
-- **The Excel copies** (`*.csv.xlsx`) aren't needed.
-
-What each file contains: `docs/data/data_findings.md`.
