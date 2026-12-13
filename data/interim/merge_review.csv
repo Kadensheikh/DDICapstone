@@ -1,0 +1,784 @@
+drug_id,drug_name,n_cids,cid,cid_title,cid_names,cid_has_label,cid_rows,rule,rule_before_step_c,flag,connectivity_key,why_listed
+444,Bupropion,3,444,Bupropion,Bupropion,False,2195,self,self,,SNPPWIUOZRMYNY,drug has 2+ CIDs
+444,Bupropion,3,62884,Bupropion Hydrochloride,BUPROPION HYDROCHLORIDE,True,5660,salt_parent,salt_parent,,SNPPWIUOZRMYNY,drug has 2+ CIDs
+444,Bupropion,3,11984562,Bupropion Hydrobromide,BUPROPION HYDROBROMIDE,True,27,salt_parent,salt_parent,,SNPPWIUOZRMYNY,drug has 2+ CIDs
+681,Dopamine,2,681,Dopamine,Dopamine,False,152,self,self,,VYFYYTLLBUKUHU,drug has 2+ CIDs
+681,Dopamine,2,65340,Dopamine Hydrochloride,DOPAMINE HYDROCHLORIDE,True,45,salt_parent,salt_parent,,VYFYYTLLBUKUHU,drug has 2+ CIDs
+1054,Pyridoxine,2,1054,Pyridoxine,Pyridoxine,False,328,self,self,,LXNHXLLTXMVWPM,drug has 2+ CIDs
+1054,Pyridoxine,2,6019,Pyridoxine Hydrochloride,PYRIDOXINE HYDROCHLORIDE,True,132,salt_parent,salt_parent,,LXNHXLLTXMVWPM,drug has 2+ CIDs
+1130,Thiamine,2,1130,Thiamine,Thiamine,False,29,self,self,,JZRWCGZRTZMZEH,drug has 2+ CIDs
+1130,Thiamine,2,10762,Thiamine Nitrate,Thiamine Mononitrate,True,2,salt_parent,salt_parent,,JZRWCGZRTZMZEH,drug has 2+ CIDs
+1775,PHENYTOIN,2,1775,Phenytoin,PHENYTOIN,True,7132,self,self,,CXOFVDLJLONNDW,drug has 2+ CIDs
+1775,PHENYTOIN,2,657302,Phenytoin Sodium,PHENYTOIN SODIUM,True,794,salt_parent,salt_parent,,CXOFVDLJLONNDW,drug has 2+ CIDs
+1978,Acebutolol,2,1978,Acebutolol,Acebutolol,False,6,self,self,,GOEMGAFJFRBGGG,drug has 2+ CIDs
+1978,Acebutolol,2,441307,Acebutolol Hydrochloride,Acebutolol Hydrochloride,True,6,salt_parent,salt_parent,,GOEMGAFJFRBGGG,drug has 2+ CIDs
+2083,VENTOLIN,2,2083,Salbutamol,Albuterol;PROAIRHFA;VENTOLIN,True,23,self,self,,NDAUXUAQIAJITI,drug has 2+ CIDs + mirror-image group
+2083,VENTOLIN,2,39859,Albuterol Sulfate,ALBUTEROL SULFATE;albuterol sulfate HFA;PROAIR;ProAir Digihaler;ProAir RespiClick;VENTOLIN HFA,True,74,salt_parent,salt_parent,,NDAUXUAQIAJITI,drug has 2+ CIDs + mirror-image group
+2092,Alfuzosin,2,2092,Alfuzosin,Alfuzosin,False,179,self,self,,WNMJYKCGWZFFKR,drug has 2+ CIDs
+2092,Alfuzosin,2,71764,Alfuzosin Hydrochloride,ALFUZOSIN HYDROCHLORIDE,True,424,salt_parent,salt_parent,,WNMJYKCGWZFFKR,drug has 2+ CIDs
+2099,Alosetron,2,2099,Alosetron,Alosetron;LOTRONEX,True,127,self,self,,JSWZEAMFRNKZNL,drug has 2+ CIDs
+2099,Alosetron,2,60758,Alosetron Hydrochloride,Alosetron Hydrochloride,True,50,salt_parent,salt_parent,,JSWZEAMFRNKZNL,drug has 2+ CIDs
+2116,.Alpha.-Tocopherol,2,2116,DL-alpha-Tocopherol,.Alpha.-Tocopherol,True,2,self,self,,GVJHHUAWPYXKBD,drug has 2+ CIDs + mirror-image group
+2116,.Alpha.-Tocopherol,2,14985,alpha-Tocopherol,Vitamin E,False,3,isomer_merged,self,,GVJHHUAWPYXKBD,drug has 2+ CIDs + mirror-image group
+2130,AMANTADINE,2,2130,Amantadine,AMANTADINE,False,64,self,self,,DKNWSYNQZKUICI,drug has 2+ CIDs
+2130,AMANTADINE,2,64150,Amantadine Hydrochloride,AMANTADINE HYDROCHLORIDE,True,146,salt_parent,salt_parent,,DKNWSYNQZKUICI,drug has 2+ CIDs
+2140,Diatrizoate,2,2140,Diatrizoate,Diatrizoate,False,2,self,self,,YVPYQUNUQOZFHG,drug has 2+ CIDs
+2140,Diatrizoate,2,23672589,Sodium Amidotrizoate,HYPAQUE;Hypaque Sodium,True,2,salt_parent,salt_parent,,YVPYQUNUQOZFHG,drug has 2+ CIDs
+2153,Theophylline,3,2153,Theophylline,Theophylline;THEOPHYLLINE ANHYDROUS,True,4130,self,self,,ZFXYFBGIUFBOJW,drug has 2+ CIDs
+2153,Theophylline,3,9433,Aminophylline,Aminophylline,False,46,salt_parent,salt_parent,,ZFXYFBGIUFBOJW,drug has 2+ CIDs
+2153,Theophylline,3,20848874,Aminophylline Dihydrate,AMINOPHYLLINE DIHYDRATE,True,174,salt_parent,salt_parent,,ZFXYFBGIUFBOJW,drug has 2+ CIDs
+2157,Amiodarone,2,2157,Amiodarone,Amiodarone,False,1235,self,self,,IYIKLHRQXLHMJQ,drug has 2+ CIDs
+2157,Amiodarone,2,441325,Amiodarone Hydrochloride,AMIODARONE HYDROCHLORIDE,True,1503,salt_parent,salt_parent,,IYIKLHRQXLHMJQ,drug has 2+ CIDs
+2160,Amitriptyline,2,2160,Amitriptyline,Amitriptyline,False,569,self,self,,KRMDCWKBEZIMAB,drug has 2+ CIDs
+2160,Amitriptyline,2,11065,Amitriptyline Hydrochloride,AMITRIPTYLINE HYDROCHLORIDE,True,153,salt_parent,salt_parent,,KRMDCWKBEZIMAB,drug has 2+ CIDs
+2162,AMLODIPINE,3,2162,Amlodipine,AMLODIPINE;Caduet;Norvasc,True,1738,self,self,,HTIQEAQVCYTUBX,drug has 2+ CIDs + mirror-image group
+2162,AMLODIPINE,3,60496,Amlodipine Besylate,AMLODIPINE BESYLATE;Sdamlo,True,1945,salt_parent,salt_parent,,HTIQEAQVCYTUBX,drug has 2+ CIDs + mirror-image group
+2162,AMLODIPINE,3,44481893,Amlodipine Benzoate,Katerzia,True,10,salt_parent,salt_parent,,HTIQEAQVCYTUBX,drug has 2+ CIDs + mirror-image group
+2216,Apraclonidine,2,2216,Apraclonidine,Apraclonidine,True,2,self,self,,IEJXVRYNEISIKR,drug has 2+ CIDs
+2216,Apraclonidine,2,51763,Apraclonidine Hydrochloride,Apraclonidine Ophthalmic,True,2,salt_parent,salt_parent,,IEJXVRYNEISIKR,drug has 2+ CIDs
+2265,AZATHIOPRINE,2,2265,Azathioprine,AZATHIOPRINE,True,183,self,self,,LMEKQMALGUDUQG,drug has 2+ CIDs
+2265,AZATHIOPRINE,2,11529527,Azathioprine Sodium,Azathioprine Sodium,True,4,salt_parent,salt_parent,,LMEKQMALGUDUQG,drug has 2+ CIDs
+2267,Azelastine,2,2267,Azelastine,Azelastine,False,18,self,self,,MBUVEWMHONZEQD,drug has 2+ CIDs
+2267,Azelastine,2,54360,Azelastine Hydrochloride,AZELASTINE HYDROCHLORIDE,True,142,salt_parent,salt_parent,,MBUVEWMHONZEQD,drug has 2+ CIDs
+2405,Bisoprolol,2,2405,Bisoprolol,Bisoprolol,False,37,self,self,,VHYCDWMUTMEGQY,drug has 2+ CIDs
+2405,Bisoprolol,2,5281064,Bisoprolol Fumarate,BISOPROLOL FUMARATE,True,72,salt_parent,salt_parent,,VHYCDWMUTMEGQY,drug has 2+ CIDs
+2435,Brimonidine,2,2435,Brimonidine,Brimonidine,False,42,self,self,,XYLJNLCSTIOKRM,drug has 2+ CIDs
+2435,Brimonidine,2,54405,Brimonidine Tartrate,BRIMONIDINE TARTRATE,True,80,fragment_match,fragment_match,,XYLJNLCSTIOKRM,drug has 2+ CIDs
+2474,BUPIVACAINE,2,2474,Bupivacaine (USAN:INN:BAN),BUPIVACAINE,True,274,self,self,,LEBVLXFERQHONN,drug has 2+ CIDs
+2474,BUPIVACAINE,2,64737,Bupivacaine Hydrochloride,BUPIVACAINE HYDROCHLORIDE;BUPIVACAINE HYDROCHLORIDE ANHYDROUS;Marcaine;Sensorcaine MPF,True,308,salt_parent,salt_parent,,LEBVLXFERQHONN,drug has 2+ CIDs
+2477,BUSPIRONE,2,2477,Buspirone,BUSPIRONE,True,2578,self,self,,QWCRAEMEVRGPNT,drug has 2+ CIDs
+2477,BUSPIRONE,2,36431,Buspirone Hydrochloride,BUSPIRONE HYDROCHLORIDE,True,4687,salt_parent,salt_parent,,QWCRAEMEVRGPNT,drug has 2+ CIDs
+2520,Verapamil,2,2520,Verapamil,Verapamil,False,2323,self,self,,SGTNSNPWRIOYBX,drug has 2+ CIDs
+2520,Verapamil,2,62969,Verapamil Hydrochloride,Isoptin SR;VERAPAMIL HYDROCHLORIDE,True,2075,salt_parent,salt_parent,,SGTNSNPWRIOYBX,drug has 2+ CIDs
+2585,CARVEDILOL,2,2585,Carvedilol,CARVEDILOL,True,2591,self,self,,OGHNVEJMJSYVRP,drug has 2+ CIDs
+2585,CARVEDILOL,2,11954344,Carvedilol Phosphate,CARVEDILOL PHOSPHATE,True,582,salt_parent,salt_parent,,OGHNVEJMJSYVRP,drug has 2+ CIDs
+2678,Cetirizine,2,2678,Cetirizine,Cetirizine,False,139,self,self,,ZKLPARSLTMPFCP,drug has 2+ CIDs + mirror-image group
+2678,Cetirizine,2,55182,Cetirizine Hydrochloride,CETIRIZINE HYDROCHLORIDE,True,29,salt_parent,salt_parent,,ZKLPARSLTMPFCP,drug has 2+ CIDs + mirror-image group
+2712,Chlordiazepoxide,2,2712,"7-Chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4H-1,4-benzodiazepin-4-ol",Chlordiazepoxide,False,448,self,self,,BUCORZSTKDOEKQ,drug has 2+ CIDs
+2712,Chlordiazepoxide,2,9916,Chlordiazepoxide hydrochloride,CHLORDIAZEPOXIDE HYDROCHLORIDE,True,301,salt_parent,salt_parent,,BUCORZSTKDOEKQ,drug has 2+ CIDs
+2720,Chlorothiazide,2,2720,Chlorothiazide,Chlorothiazide,False,9,self,self,,JBMKAUGHUNFTOL,drug has 2+ CIDs
+2720,Chlorothiazide,2,23675744,Chlorothiazide Sodium,CHLOROTHIAZIDE SODIUM;Sodium Diuril,True,12,salt_parent,salt_parent,,JBMKAUGHUNFTOL,drug has 2+ CIDs
+2725,CHLORPHENIRAMINE,2,2725,(+-)-Chlorpheniramine,CHLORPHENIRAMINE,True,8,self,self,,SOYKEARSMXGVTM,drug has 2+ CIDs
+2725,CHLORPHENIRAMINE,2,5281068,Chlorpheniramine Maleate,CHLORPHENIRAMINE MALEATE,True,54,salt_parent,salt_parent,,SOYKEARSMXGVTM,drug has 2+ CIDs
+2756,CIMETIDINE,2,2756,Cimetidine,CIMETIDINE,True,4172,self,self,,AQIXAKUUQRKLND,drug has 2+ CIDs
+2756,CIMETIDINE,2,50963,Cimetidine Hydrochloride,CIMETIDINE HYDROCHLORIDE;Cimetidine Hydrochloride Oral Solution,True,39,salt_parent,salt_parent,,AQIXAKUUQRKLND,drug has 2+ CIDs
+2764,CIPROFLOXACIN,2,2764,Ciprofloxacin,Cipro;CIPROFLOXACIN,True,3683,self,self,,MYSWGUAQZAJSOK,drug has 2+ CIDs
+2764,CIPROFLOXACIN,2,62998,Ciprofloxacin hydrochloride monohydrate,Ciprofloxacin HCL;CIPROFLOXACIN HYDROCHLORIDE,True,223,salt_parent,salt_parent,,MYSWGUAQZAJSOK,drug has 2+ CIDs
+2771,CITALOPRAM,2,2771,Citalopram,CITALOPRAM,True,2540,self,self,,WSEQXVZVJXJVFP,drug has 2+ CIDs + mirror-image group
+2771,CITALOPRAM,2,77995,Citalopram Hydrobromide,CITALOPRAM HYDROBROMIDE;Perrigo Citalopram,True,1287,salt_parent,salt_parent,,WSEQXVZVJXJVFP,drug has 2+ CIDs + mirror-image group
+2784,Clidinium,2,2784,Clidinium,Clidinium,False,124,self,self,,HOOSGZJRQIVJSZ,drug has 2+ CIDs
+2784,Clidinium,2,19004,Clidinium Bromide,CLIDINIUM BROMIDE,True,212,salt_parent,salt_parent,,HOOSGZJRQIVJSZ,drug has 2+ CIDs
+2801,Clomipramine,2,2801,Clomipramine,Clomipramine,False,98,self,self,,GDLIGKIOYRNHDA,drug has 2+ CIDs
+2801,Clomipramine,2,68539,Clomipramine Hydrochloride,CLOMIPRAMINE HYDROCHLORIDE,True,118,salt_parent,salt_parent,,GDLIGKIOYRNHDA,drug has 2+ CIDs
+2803,CLONIDINE,2,2803,Clonidine,CLONIDINE,True,2248,self,self,,GJSURZIOUXUGAL,drug has 2+ CIDs
+2803,CLONIDINE,2,20179,Clonidine Hydrochloride,CLONIDINE HYDROCHLORIDE,True,377,salt_parent,salt_parent,,GJSURZIOUXUGAL,drug has 2+ CIDs
+2809,Clorazepic acid,2,2809,Clorazepate,Clorazepic acid,False,45,self,self,,XDDJGVMJFWAHJX,drug has 2+ CIDs
+2809,Clorazepic acid,2,167305,Clorazepate Dipotassium,CLORAZEPATE DIPOTASSIUM,True,67,salt_parent,salt_parent,,XDDJGVMJFWAHJX,drug has 2+ CIDs
+2895,Cyclobenzaprine,2,2895,Cyclobenzaprine,Cyclobenzaprine,False,545,self,self,,JURKNVYFZMSNLP,drug has 2+ CIDs
+2895,Cyclobenzaprine,2,22576,Cyclobenzaprine Hydrochloride,AMRIX;CYCLOBENZAPRINE HYDROCHLORIDE,True,1150,salt_parent,salt_parent,,JURKNVYFZMSNLP,drug has 2+ CIDs
+2995,Desipramine,2,2995,Desipramine,Desipramine,False,721,self,self,,HCYAFALTSJYZDH,drug has 2+ CIDs
+2995,Desipramine,2,65327,Desipramine Hydrochloride,DESIPRAMINE HYDROCHLORIDE,True,8,salt_parent,salt_parent,,HCYAFALTSJYZDH,drug has 2+ CIDs
+3007,AMPHETAMINE,4,3007,Amphetamine,AMPHETAMINE,True,3426,self,self,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+3007,AMPHETAMINE,4,6055,Amphetamine Sulfate,AMPHETAMINE SULFATE,True,3324,fragment_match,fragment_match,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+3007,AMPHETAMINE,4,9801310,Amphetamine Aspartate,AMPHETAMINE ASPARTATE,True,126,fragment_match,fragment_match,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+3007,AMPHETAMINE,4,71587816,Amphetamine aspartate monohydrate,AMPHETAMINE ASPARTATE MONOHYDRATE,True,2706,fragment_match,fragment_match,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+3009,Eflornithine,2,3009,Eflornithine,Eflornithine,False,1,self,self,,VLCYCQAOQCDTCN,drug has 2+ CIDs
+3009,Eflornithine,2,441361,"Ornithine, 2-(difluoromethyl)-, hydrochloride, hydrate (1:1:1)",VANIQA,True,1,salt_parent,salt_parent,,VLCYCQAOQCDTCN,drug has 2+ CIDs
+3019,DIAZOXIDE,2,3019,Diazoxide,DIAZOXIDE,True,10,self,self,,GDLBFKVLRPITMI,drug has 2+ CIDs
+3019,DIAZOXIDE,2,25014811,Diazoxide choline,diazoxide choline,True,9,fragment_match,fragment_match,,GDLBFKVLRPITMI,drug has 2+ CIDs
+3033,DICLOFENAC,4,3033,Diclofenac,DICLOFENAC,True,3170,self,self,,DCOPUUMXTXDBNB,drug has 2+ CIDs
+3033,DICLOFENAC,4,114753,Diclofenac Epolamine,DICLOFENAC EPOLAMINE,True,473,salt_parent,salt_parent,,DCOPUUMXTXDBNB,drug has 2+ CIDs
+3033,DICLOFENAC,4,5018304,Diclofenac sodium,DICLOFENAC SODIUM;Diclofenac Sodium Extended-Release,True,6410,salt_parent,salt_parent,,DCOPUUMXTXDBNB,drug has 2+ CIDs
+3033,DICLOFENAC,4,23667642,Diclofenac Potassium,DICLOFENAC POTASSIUM,True,1754,salt_parent,salt_parent,,DCOPUUMXTXDBNB,drug has 2+ CIDs
+3121,VALPROIC ACID,3,3121,Valproic Acid,VALPROIC ACID,True,5255,self,self,,NIJJYAXOARWZEE,drug has 2+ CIDs
+3121,VALPROIC ACID,3,16760703,Sodium Valproate,Valproate Sodium,True,352,salt_parent,salt_parent,,NIJJYAXOARWZEE,drug has 2+ CIDs
+3121,VALPROIC ACID,3,23663956,Divalproex Sodium,Depakote;DIVALPROEX SODIUM;DIVALPROEX SODIUM DELAYED-RELEASE;Divalproex Sodium Extended-Release;Divalproex SodiumDelayed-Release,True,8520,salt_parent,salt_parent,,NIJJYAXOARWZEE,drug has 2+ CIDs
+3152,Donepezil,2,3152,Donepezil,Donepezil,False,100,self,self,,ADEBPBSSDYVVLD,drug has 2+ CIDs
+3152,Donepezil,2,5741,Donepezil Hydrochloride,ARICEPT;DONEPEZIL HYDROCHLORIDE,True,70,salt_parent,salt_parent,,ADEBPBSSDYVVLD,drug has 2+ CIDs
+3156,Doxapram,2,3156,Doxapram,Doxapram,False,1,self,self,,XFDJYSQDBULQSI,drug has 2+ CIDs
+3156,Doxapram,2,64648,Doxapram Hydrochloride,DOXAPRAM HYDROCHLORIDE,True,1,salt_parent,salt_parent,,XFDJYSQDBULQSI,drug has 2+ CIDs
+3157,Doxazosin,2,3157,Doxazosin,Doxazosin,True,372,self,self,,RUZYUOTYCVRMRZ,drug has 2+ CIDs
+3157,Doxazosin,2,62978,Doxazosin Mesylate,Cardura;DOXAZOSIN MESYLATE,True,69,salt_parent,salt_parent,,RUZYUOTYCVRMRZ,drug has 2+ CIDs
+3158,Doxepin,2,3158,Doxepin,Doxepin,True,288,self,self,,ODQWQRRAPPTVAG,drug has 2+ CIDs + mirror-image group
+3158,Doxepin,2,6419921,Doxepin Hydrochloride,DOXEPIN HYDROCHLORIDE;Silenor;Zonalon,True,582,manual_merge,salt_parent,,ODQWQRRAPPTVAG,drug has 2+ CIDs + mirror-image group + manual merge
+3198,Econazole,2,3198,Econazole,Econazole,False,14,self,self,,LEZWWPYKPKIXLL,drug has 2+ CIDs
+3198,Econazole,2,68589,Econazole Nitrate,ECONAZOLE NITRATE,True,16,salt_parent,salt_parent,,LEZWWPYKPKIXLL,drug has 2+ CIDs
+3278,Etacrynic acid,2,3278,Ethacrynic Acid,Etacrynic acid;ETHACRYNIC ACID,True,23,self,self,,AVOLMBLBETYQHX,drug has 2+ CIDs
+3278,Etacrynic acid,2,23668825,Sodium Ethacrynate,ETHACRYNATE SODIUM,True,1,salt_parent,salt_parent,,AVOLMBLBETYQHX,drug has 2+ CIDs
+3342,Fenoprofen,2,3342,Fenoprofen,Fenoprofen;NALFON,True,171,self,self,,RDJGLLICXDHJDY,drug has 2+ CIDs
+3342,Fenoprofen,2,64747,Fenoprofen Calcium,FENOPROFEN CALCIUM;FENOPRON,True,257,salt_parent,salt_parent,,RDJGLLICXDHJDY,drug has 2+ CIDs
+3345,FENTANYL,2,3345,Fentanyl,FENTANYL,True,1061,self,self,,PJMPHNIQZUBGLI,drug has 2+ CIDs
+3345,FENTANYL,2,13810,Fentanyl Citrate,Abstral;Fentanyl Buccal;FENTANYL CITRATE;LAZANDA;Transmucosal Fentanyl Citrate,True,472,fragment_match,fragment_match,,PJMPHNIQZUBGLI,drug has 2+ CIDs
+3348,Fexofenadine,2,3348,Fexofenadine,Fexofenadine,False,68,self,self,,RWTNPBWLLIMQHL,drug has 2+ CIDs
+3348,Fexofenadine,2,63002,Fexofenadine Hydrochloride,FEXOFENADINE HYDROCHLORIDE,True,39,salt_parent,salt_parent,,RWTNPBWLLIMQHL,drug has 2+ CIDs
+3356,Flecainide,2,3356,Flecainide,Flecainide,False,67,self,self,,DJBNUMBKLMJRSA,drug has 2+ CIDs
+3356,Flecainide,2,41022,Flecainide Acetate,FLECAINIDE ACETATE,True,66,salt_parent,salt_parent,,DJBNUMBKLMJRSA,drug has 2+ CIDs
+3386,FLUOXETINE,2,3386,Fluoxetine,FLUOXETINE,True,7520,self,self,,RTHCYVBBDHJXIQ,drug has 2+ CIDs
+3386,FLUOXETINE,2,62857,Reconcile,Fluoxetine HCl;FLUOXETINE HYDROCHLORIDE;Prozac,True,1051,salt_parent,salt_parent,,RTHCYVBBDHJXIQ,drug has 2+ CIDs
+3410,FORMOTEROL,2,3410,Formoterol,FORMOTEROL,True,22,self,self,,BPZSYCZIITTYBL,drug has 2+ CIDs + mirror-image group
+3410,FORMOTEROL,2,53477580,Formoterol Fumarate,FORMOTEROL FUMARATE;Perforomist,True,110,manual_merge,salt_parent,,BPZSYCZIITTYBL,drug has 2+ CIDs + mirror-image group + manual merge
+3415,Foscarnet,2,3415,Foscarnet,Foscarnet,False,12,self,self,,ZJAOAACCNHFJAH,drug has 2+ CIDs
+3415,Foscarnet,2,44561,Foscarnet Sodium,FOSCARNET SODIUM,True,102,salt_parent,salt_parent,,ZJAOAACCNHFJAH,drug has 2+ CIDs
+3467,Gentamicin,2,3467,Gentamicin,Gentamicin,False,3,self,self,,CEAZRRDELHUEMR,drug has 2+ CIDs
+3467,Gentamicin,2,9855350,Gentamicin Sulfate,Gentamicin Sulfate in Sodium Chloride,True,2,manual_merge,no_parent_kept,mixture,RDEIXVOBVLKYNT,drug has 2+ CIDs + flag mixture + manual merge
+3519,GUANFACINE,2,3519,Guanfacine,GUANFACINE,True,155,self,self,,INJOMKTZOLKMBF,drug has 2+ CIDs
+3519,GUANFACINE,2,71401,Guanfacine Hydrochloride,Guanfacine extended-release;Guanfacine Hydrochloride;Intuniv;TENEX,True,58,salt_parent,salt_parent,,INJOMKTZOLKMBF,drug has 2+ CIDs
+3559,Haloperidol,2,3559,Haloperidol,Haloperidol,False,804,self,self,,LNEPOXFFQSENCJ,drug has 2+ CIDs
+3559,Haloperidol,2,16051968,Haloperidol Lactate,HALOPERIDOL LACTATE,True,4,salt_parent,salt_parent,,LNEPOXFFQSENCJ,drug has 2+ CIDs
+3652,Hydroxychloroquine,2,3652,Hydroxychloroquine,Hydroxychloroquine,False,263,self,self,,XXSMGPRMXLTPCZ,drug has 2+ CIDs
+3652,Hydroxychloroquine,2,12947,Hydroxychloroquine Sulfate,HYDROXYCHLOROQUINE SULFATE,True,507,salt_parent,salt_parent,,XXSMGPRMXLTPCZ,drug has 2+ CIDs
+3672,IBUPROFEN,2,3672,"Ibuprofen, (+-)-",IBUPROFEN,True,2132,self,self,,HEFNNWSXXWATRW,drug has 2+ CIDs
+3672,IBUPROFEN,2,9841440,Ibuprofen Lysine,Ibuprofen Lysine;NEOPROFEN,True,6,fragment_match,fragment_match,,HEFNNWSXXWATRW,drug has 2+ CIDs
+3675,Phenelzine,2,3675,Phenelzine,Nardil;Phenelzine,True,981,self,self,,RMUCZJUITONUFY,drug has 2+ CIDs
+3675,Phenelzine,2,61100,Phenelzine Sulfate,Phenelzine Sulfate,True,2,fragment_match,fragment_match,,RMUCZJUITONUFY,drug has 2+ CIDs
+3676,Lidocaine,2,3676,Lidocaine,Lidocaine;Lignospan Forte;Lignospan Standard;Xylocaine,True,555,self,self,,NNJVILVZKWQKPM,drug has 2+ CIDs
+3676,Lidocaine,2,6314,Lidocaine Hydrochloride,Accucaine;Lidocaine HCl;LIDOCAINE HYDROCHLORIDE;LIDOCAINE HYDROCHLORIDE ANHYDROUS,True,312,salt_parent,salt_parent,,NNJVILVZKWQKPM,drug has 2+ CIDs
+3696,Imipramine,3,3696,Imipramine,Imipramine,False,288,self,self,,BCGWQEUPMDMJNV,drug has 2+ CIDs
+3696,Imipramine,3,8228,Imipramine Hydrochloride,IMIPRAMINE HYDROCHLORIDE,True,85,salt_parent,salt_parent,,BCGWQEUPMDMJNV,drug has 2+ CIDs
+3696,Imipramine,3,24904,Imipramine Pamoate,IMIPRAMINE PAMOATE,True,15,fragment_match,fragment_match,,BCGWQEUPMDMJNV,drug has 2+ CIDs
+3821,Ketamine,2,3821,Ketamine,Ketalar;Ketamine,True,729,self,self,,YQEZLKZALYSWHR,drug has 2+ CIDs + mirror-image group
+3821,Ketamine,2,15851,Ketamine Hydrochloride,KETAMINE HYDROCHLORIDE,True,202,salt_parent,salt_parent,,YQEZLKZALYSWHR,drug has 2+ CIDs + mirror-image group
+3826,Ketorolac,2,3826,Ketorolac,Ketorolac,False,557,self,self,,OZWKMVRBQXNZKK,drug has 2+ CIDs
+3826,Ketorolac,2,84003,Ketorolac Tromethamine,KETOROLAC TROMETHAMINE,True,1830,salt_parent,salt_parent,,OZWKMVRBQXNZKK,drug has 2+ CIDs
+3869,Labetalol,2,3869,Labetalol,Labetalol,False,133,self,self,,SGUAFYQXFOLMHL,drug has 2+ CIDs
+3869,Labetalol,2,71412,Labetalol Hydrochloride,LABETALOL HYDROCHLORIDE,True,280,salt_parent,salt_parent,,SGUAFYQXFOLMHL,drug has 2+ CIDs
+3883,LANSOPRAZOLE,1,3883,Lansoprazole,LANSOPRAZOLE,True,1363,self,self,,MJIHNNLFOKEZEW,mirror-image group
+3948,Lomefloxacin,2,3948,Lomefloxacin,Lomefloxacin,False,12,self,self,,ZEKZLJVOYLTDKK,drug has 2+ CIDs
+3948,Lomefloxacin,2,68624,Lomefloxacin Hydrochloride,Maxaquin,True,13,salt_parent,salt_parent,,ZEKZLJVOYLTDKK,drug has 2+ CIDs
+3955,Loperamide,2,3955,Loperamide,Loperamide,False,303,self,self,,RDOIQAHITMMDAJ,drug has 2+ CIDs
+3955,Loperamide,2,71420,Loperamide Hydrochloride,Imodium;LOPERAMIDE HYDROCHLORIDE,True,918,salt_parent,salt_parent,,RDOIQAHITMMDAJ,drug has 2+ CIDs
+3961,Losartan,2,3961,Losartan,Losartan,False,2255,self,self,,PSIFNNKUMBGKDQ,drug has 2+ CIDs
+3961,Losartan,2,11751549,Losartan Potassium,LOSARTAN POTASSIUM,True,5501,salt_parent,salt_parent,,PSIFNNKUMBGKDQ,drug has 2+ CIDs
+4034,Meclizine,2,4034,Meclizine,Meclizine,False,110,self,self,,OCJYIGYOJCODJL,drug has 2+ CIDs
+4034,Meclizine,2,173612,Meclizine Hydrochloride,MECLIZINE HYDROCHLORIDE,True,220,salt_parent,salt_parent,,OCJYIGYOJCODJL,drug has 2+ CIDs
+4037,Meclofenamic acid,2,4037,Meclofenamic Acid,Meclofenamic acid,False,1,self,self,,SBDNJUWAMKYJOX,drug has 2+ CIDs
+4037,Meclofenamic acid,2,4038,Meclofenamate Sodium,Meclofenamate Sodium,True,6,salt_parent,salt_parent,,SBDNJUWAMKYJOX,drug has 2+ CIDs
+4054,Memantine,2,4054,Memantine,Memantine,False,77,self,self,,BUGYDGFZZOZRHP,drug has 2+ CIDs
+4054,Memantine,2,181458,Memantine Hydrochloride,MEMANTINE HYDROCHLORIDE,True,72,salt_parent,salt_parent,,BUGYDGFZZOZRHP,drug has 2+ CIDs
+4058,Meperidine,2,4058,Meperidine,Meperidine,False,278,self,self,,XADCESSVHJOZHK,drug has 2+ CIDs
+4058,Meperidine,2,5750,Meperidine Hydrochloride,Meperidine HCl;MEPERIDINE HYDROCHLORIDE,True,361,salt_parent,salt_parent,,XADCESSVHJOZHK,drug has 2+ CIDs
+4062,Mepivacaine,2,4062,Mepivacaine,Mepivacaine,False,18,self,self,,INWLQCZOYSRPNW,drug has 2+ CIDs
+4062,Mepivacaine,2,66070,Mepivacaine Hydrochloride,MEPIVACAINE HYDROCHLORIDE;Scandonest Plain,True,30,salt_parent,salt_parent,,INWLQCZOYSRPNW,drug has 2+ CIDs
+4091,Metformin,2,4091,Metformin,Metformin,False,2537,self,self,,XZWYZXLIPXDOLR,drug has 2+ CIDs
+4091,Metformin,2,14219,Metformin Hydrochloride,Fortamet;METFORMIN HYDROCHLORIDE,True,6038,salt_parent,salt_parent,,XZWYZXLIPXDOLR,drug has 2+ CIDs
+4095,Methadone,2,4095,Methadone,Methadone,True,1232,self,self,,USSIQXCVUWKGNF,drug has 2+ CIDs
+4095,Methadone,2,14184,Methadone Hydrochloride,Methadone HCl;METHADONE HYDROCHLORIDE,True,2938,salt_parent,salt_parent,,USSIQXCVUWKGNF,drug has 2+ CIDs
+4158,METHYLPHENIDATE,2,4158,Methylphenidate,Concerta;METHYLPHENIDATE,True,126,self,self,,DUGOZIWVEXMGBE,drug has 2+ CIDs + mirror-image group
+4158,METHYLPHENIDATE,2,9280,Methylphenidate Hydrochloride,METHYLPHENIDATE HYDROCHLORIDE,True,233,salt_parent,salt_parent,,DUGOZIWVEXMGBE,drug has 2+ CIDs + mirror-image group
+4168,Metoclopramide,2,4168,Metoclopramide,Metoclopramide,True,238,self,self,,TTWJBBZEZQICBI,drug has 2+ CIDs
+4168,Metoclopramide,2,441347,Metoclopramide Hydrochloride,GIMOTI;METOCLOPRAMIDE HYDROCHLORIDE;Reglan,True,24,salt_parent,salt_parent,,TTWJBBZEZQICBI,drug has 2+ CIDs
+4171,Metoprolol,3,4171,Metoprolol,Metoprolol,False,2137,self,self,,IUBSYMUCCVWXPE,drug has 2+ CIDs
+4171,Metoprolol,3,62937,Metoprolol Succinate,KAPSPARGO;METOPROLOL SUCCINATE;Metoprolol Succinate ER;TOPROL;TOPROL XL,True,1508,salt_parent,salt_parent,,IUBSYMUCCVWXPE,drug has 2+ CIDs
+4171,Metoprolol,3,441308,Metoprolol Tartrate,METOPROLOL TARTRATE,True,1730,fragment_match,fragment_match,,IUBSYMUCCVWXPE,drug has 2+ CIDs
+4178,Mexiletine,2,4178,Mexiletine,Mexiletine,False,218,self,self,,VLPIATFUUWWMKC,drug has 2+ CIDs
+4178,Mexiletine,2,21467,Mexiletine Hydrochloride,Mexiletine HCl;MEXILETINE HYDROCHLORIDE,True,147,salt_parent,salt_parent,,VLPIATFUUWWMKC,drug has 2+ CIDs
+4189,MICONAZOLE,2,4189,Miconazole,MICONAZOLE,True,697,self,self,,BYBLEWFAAKGYCD,drug has 2+ CIDs
+4189,MICONAZOLE,2,68553,Miconazole Nitrate,MICONAZOLE NITRATE,True,6,salt_parent,salt_parent,,BYBLEWFAAKGYCD,drug has 2+ CIDs
+4192,MIDAZOLAM,2,4192,Midazolam,MIDAZOLAM;Midazolam In Sodium Chloride,True,2387,self,self,,DDLIGBOFAVUZHB,drug has 2+ CIDs
+4192,MIDAZOLAM,2,43032,Midazolam Hydrochloride,MIDAZOLAM HYDROCHLORIDE,True,490,salt_parent,salt_parent,,DDLIGBOFAVUZHB,drug has 2+ CIDs
+4195,Midodrine,2,4195,Midodrine,Midodrine,False,103,self,self,,PTKSEFOSCHHMPD,drug has 2+ CIDs
+4195,Midodrine,2,18340,Midodrine Hydrochloride,MIDODRINE HYDROCHLORIDE,True,579,salt_parent,salt_parent,,PTKSEFOSCHHMPD,drug has 2+ CIDs
+4236,MODAFINIL,1,4236,Modafinil,MODAFINIL,True,621,self,self,,YFGHCGITMMYXAQ,mirror-image group
+4449,Nefazodone,2,4449,Nefazodone,Nefazodone,False,1189,self,self,,VRBKIVRKKCLPHA,drug has 2+ CIDs
+4449,Nefazodone,2,54911,Nefazodone Hydrochloride,NEFAZODONE HYDROCHLORIDE,True,122,salt_parent,salt_parent,,VRBKIVRKKCLPHA,drug has 2+ CIDs
+4474,NICARDIPINE,2,4474,Nicardipine,NICARDIPINE,True,178,self,self,,ZBBHBTPTTSWHBA,drug has 2+ CIDs
+4474,NICARDIPINE,2,41114,Nicardipine Hydrochloride,NICARDIPINE HYDROCHLORIDE,True,65,salt_parent,salt_parent,,ZBBHBTPTTSWHBA,drug has 2+ CIDs
+4543,Nortriptyline,2,4543,Nortriptyline,Nortriptyline,False,472,self,self,,PHVGLTMQBUFIQQ,drug has 2+ CIDs
+4543,Nortriptyline,2,441358,Nortriptyline Hydrochloride,NORTRIPTYLINE HYDROCHLORIDE;PAMELOR,True,152,salt_parent,salt_parent,,PHVGLTMQBUFIQQ,drug has 2+ CIDs
+4583,OFLOXACIN,1,4583,Ofloxacin,OFLOXACIN,True,38,self,self,,GSDSWSVVBLHKDQ,mirror-image group
+4594,OMEPRAZOLE,1,4594,Omeprazole,OMEPRAZOLE;Prilosec,True,6073,self,self,,SUBDBMMJDZJVOS,mirror-image group
+4595,ONDANSETRON,2,4595,Ondansetron,ONDANSETRON,True,1418,self,self,,FELGMEQIXOGIFQ,drug has 2+ CIDs
+4595,ONDANSETRON,2,68647,Ondansetron Hydrochloride,Ondansetron HCL;ONDANSETRON HYDROCHLORIDE;Sumansetron,True,736,salt_parent,salt_parent,,FELGMEQIXOGIFQ,drug has 2+ CIDs
+4634,Oxybutynin,2,4634,Oxybutynin,Oxybutynin,False,199,self,self,,XIQVNETUBQGFHX,drug has 2+ CIDs
+4634,Oxybutynin,2,91505,Oxybutynin Hydrochloride,OXYBUTYNIN CHLORIDE,True,587,salt_parent,salt_parent,,XIQVNETUBQGFHX,drug has 2+ CIDs
+4636,Oxymetazoline,2,4636,Oxymetazoline,Oxymetazoline,False,6,self,self,,WYWIFABBXFUGLM,drug has 2+ CIDs
+4636,Oxymetazoline,2,66259,Oxymetazoline Hydrochloride,OXYMETAZOLINE HYDROCHLORIDE,True,31,salt_parent,salt_parent,,WYWIFABBXFUGLM,drug has 2+ CIDs
+4674,Pamidronic acid,2,4674,Pamidronic Acid,Pamidronic acid,False,2,self,self,,WRUUGTRCQOWXEG,drug has 2+ CIDs
+4674,Pamidronic acid,2,73351,Pamidronate Disodium Anhydrous,PAMIDRONATE DISODIUM,True,2,salt_parent,salt_parent,,WRUUGTRCQOWXEG,drug has 2+ CIDs
+4679,Pantoprazole,2,4679,Pantoprazole,Pantoprazole;PROTONIX,True,1345,self,self,,IQPSEEYGBUAQFF,drug has 2+ CIDs
+4679,Pantoprazole,2,15008962,Pantoprazole Sodium,PANTOPRAZOLE SODIUM;PANTOPRAZOLE SODIUM DELAYED-RELEASE,True,3084,salt_parent,salt_parent,,IQPSEEYGBUAQFF,drug has 2+ CIDs
+4737,Pentobarbital,2,4737,Pentobarbital,Pentobarbital,False,4,self,self,,WEXRUCMBJFQVBZ,drug has 2+ CIDs
+4737,Pentobarbital,2,23676152,Pentobarbital Sodium,PENTOBARBITAL SODIUM,True,28,salt_parent,salt_parent,,WEXRUCMBJFQVBZ,drug has 2+ CIDs
+4763,PHENOBARBITAL,2,4763,Phenobarbital,PHENOBARBITAL,True,2657,self,self,,DDBREPKUVSBGFI,drug has 2+ CIDs
+4763,PHENOBARBITAL,2,23674889,Phenobarbital Sodium,PHENOBARBITAL SODIUM,True,74,salt_parent,salt_parent,,DDBREPKUVSBGFI,drug has 2+ CIDs
+4768,Phenoxybenzamine,2,4768,Phenoxybenzamine,Phenoxybenzamine,False,1,self,self,,QZVCTJOXCFMACW,drug has 2+ CIDs
+4768,Phenoxybenzamine,2,5284441,Phenoxybenzamine Hydrochloride,PHENOXYBENZAMINE HYDROCHLORIDE,True,4,salt_parent,salt_parent,,QZVCTJOXCFMACW,drug has 2+ CIDs
+4829,PIOGLITAZONE,2,4829,Pioglitazone,Actos;PIOGLITAZONE,True,664,self,self,,HYAFETHFCAUJAY,drug has 2+ CIDs
+4829,PIOGLITAZONE,2,60560,Pioglitazone Hydrochloride,PIOGLITAZONE HYDROCHLORIDE;PIOGLITAZONEHYDROCHLORIDE,True,127,salt_parent,salt_parent,,HYAFETHFCAUJAY,drug has 2+ CIDs
+4893,Prazosin,2,4893,Prazosin,Prazosin,True,285,self,self,,IENZQIKPVFGBNW,drug has 2+ CIDs
+4893,Prazosin,2,68546,Prazosin Hydrochloride,PRAZOSIN HYDROCHLORIDE,True,142,salt_parent,salt_parent,,IENZQIKPVFGBNW,drug has 2+ CIDs
+4906,Prilocaine,2,4906,Prilocaine,Prilocaine,False,18,self,self,,MVFGUOIZUNYYSO,drug has 2+ CIDs
+4906,Prilocaine,2,92163,Prilocaine Hydrochloride,PRILOCAINE HYDROCHLORIDE,True,91,salt_parent,salt_parent,,MVFGUOIZUNYYSO,drug has 2+ CIDs
+4908,Primaquine,2,4908,Primaquine,Primaquine,False,22,self,self,,INDBQLZJXZLFIT,drug has 2+ CIDs
+4908,Primaquine,2,6135,Primaquine Diphosphate,Primaquine Phosphate,True,11,salt_parent,salt_parent,,INDBQLZJXZLFIT,drug has 2+ CIDs
+4914,Procaine,2,4914,Procaine,Procaine,False,18,self,self,,MFDFERRIHVXMIY,drug has 2+ CIDs
+4914,Procaine,2,5795,Procaine Hydrochloride,Novocain,True,2,salt_parent,salt_parent,,MFDFERRIHVXMIY,drug has 2+ CIDs
+4927,Promethazine,2,4927,Promethazine,Promethazine,False,372,self,self,,PWWVAXIEGOYWEE,drug has 2+ CIDs
+4927,Promethazine,2,6014,Promethazine Hydrochloride,PROMETHAZINE HYDROCHLORIDE,True,928,salt_parent,salt_parent,,PWWVAXIEGOYWEE,drug has 2+ CIDs
+4932,PROPAFENONE,2,4932,Propafenone,PROPAFENONE,True,643,self,self,,JWHAUXFOSRPERK,drug has 2+ CIDs
+4932,PROPAFENONE,2,36708,Propafenone Hydrochloride,Propafenone HCl;PROPAFENONE HYDROCHLORIDE,True,405,salt_parent,salt_parent,,JWHAUXFOSRPERK,drug has 2+ CIDs
+4946,Propranolol,2,4946,Propranolol,Propranolol,False,2457,self,self,,AQHHHDLHHXJYJD,drug has 2+ CIDs
+4946,Propranolol,2,62882,Propranolol Hydrochloride,PROPRANOLOL HYDROCHLORIDE,True,7614,salt_parent,salt_parent,,AQHHHDLHHXJYJD,drug has 2+ CIDs
+4976,Protriptyline,2,4976,Protriptyline,Protriptyline,False,30,self,self,,BWPIARFWQZKAIA,drug has 2+ CIDs
+4976,Protriptyline,2,6603149,Protriptyline Hydrochloride,PROTRIPTYLINE HYDROCHLORIDE,True,4,salt_parent,salt_parent,,BWPIARFWQZKAIA,drug has 2+ CIDs
+4991,Pyridostigmine,2,4991,Pyridostigmine,Pyridostigmine,False,3,self,self,,RVOLLAQWKVFTGE,drug has 2+ CIDs
+4991,Pyridostigmine,2,7550,Pyridostigmine Bromide,PYRIDOSTIGMINE BROMIDE,True,3,salt_parent,salt_parent,,RVOLLAQWKVFTGE,drug has 2+ CIDs
+5002,QUETIAPINE,2,5002,Quetiapine,QUETIAPINE;SEROQUEL,True,1262,self,self,,URKOMYMAXPYINW,drug has 2+ CIDs
+5002,QUETIAPINE,2,5281025,Quetiapine Fumarate,QUETIAPINE FUMARATE,True,1936,salt_parent,salt_parent,,URKOMYMAXPYINW,drug has 2+ CIDs
+5029,Rabeprazole,2,5029,Rabeprazole,Rabeprazole,False,188,self,self,,YREYEVIYCVEVJK,drug has 2+ CIDs
+5029,Rabeprazole,2,14720269,Rabeprazole Sodium,RABEPRAZOLE SODIUM,True,869,salt_parent,salt_parent,,YREYEVIYCVEVJK,drug has 2+ CIDs
+5035,Raloxifene,2,5035,Raloxifene,Raloxifene,False,62,self,self,,GZUITABIAKMVPG,drug has 2+ CIDs
+5035,Raloxifene,2,54900,Raloxifene Hydrochloride,RALOXIFENE HYDROCHLORIDE,True,164,salt_parent,salt_parent,,GZUITABIAKMVPG,drug has 2+ CIDs
+5071,Rimantadine,2,5071,Rimantadine,Rimantadine,False,9,self,self,,UBCHPRBFMUDMNC,drug has 2+ CIDs
+5071,Rimantadine,2,15165,Rimantadine Hydrochloride,Rimantadine Hydrochloride,True,21,salt_parent,salt_parent,,UBCHPRBFMUDMNC,drug has 2+ CIDs
+5078,Rizatriptan,2,5078,Rizatriptan,Rizatriptan,True,331,self,self,,ULFRLSNUDGIQQP,drug has 2+ CIDs
+5078,Rizatriptan,2,77997,Rizatriptan Benzoate,MAXALT;RIZATRIPTAN BENZOATE,True,277,fragment_match,fragment_match,,ULFRLSNUDGIQQP,drug has 2+ CIDs
+5095,ROPINIROLE,2,5095,Ropinirole,ROPINIROLE,True,231,self,self,,UHSKFQJFRQCDBE,drug has 2+ CIDs
+5095,ROPINIROLE,2,68727,Ropinirole Hydrochloride,REQUIP;ROPINIROLE HYDROCHLORIDE,True,188,salt_parent,salt_parent,,UHSKFQJFRQCDBE,drug has 2+ CIDs
+5152,Salmeterol,2,5152,Salmeterol,Salmeterol,False,245,self,self,,GIIZNNXWQWCKIB,drug has 2+ CIDs
+5152,Salmeterol,2,56801,Salmeterol Xinafoate,SALMETEROL XINAFOATE;SEREVENT,True,54,fragment_match,fragment_match,,GIIZNNXWQWCKIB,drug has 2+ CIDs
+5243,Picosulfuric acid,2,5243,Picosulfuric acid,Picosulfuric acid,False,2,self,self,,UJIDKYTZIQTXPM,drug has 2+ CIDs
+5243,Picosulfuric acid,2,68654,Sodium Picosulfate,SODIUM PICOSULFATE,True,5,salt_parent,salt_parent,,UJIDKYTZIQTXPM,drug has 2+ CIDs
+5253,Sotalol,2,5253,Sotalol,Sotalol,True,287,self,self,,ZBMZVLHSJCTVON,drug has 2+ CIDs
+5253,Sotalol,2,66245,Sotalol Hydrochloride,SOTALOL HYDROCHLORIDE,True,897,salt_parent,salt_parent,,ZBMZVLHSJCTVON,drug has 2+ CIDs
+5291,Imatinib,2,5291,Imatinib,Imatinib,True,207,self,self,,KTUFNOKKBVMGRW,drug has 2+ CIDs
+5291,Imatinib,2,123596,Imatinib Mesylate,Gleevec;IMATINIB MESYLATE;IMKELDI,True,160,salt_parent,salt_parent,,KTUFNOKKBVMGRW,drug has 2+ CIDs
+5358,SUMATRIPTAN,2,5358,Sumatriptan,IMITREX;SUMATRIPTAN,True,210,self,self,,KQKPFRSPSRPDEB,drug has 2+ CIDs
+5358,SUMATRIPTAN,2,59772,Sumatriptan Succinate,Onzetra Xsail;SUMATRIPTAN SUCCINATE;ZEMBRACE SYMTOUCH,True,107,salt_parent,salt_parent,,KQKPFRSPSRPDEB,drug has 2+ CIDs
+5401,Terazosin,2,5401,Terazosin,Terazosin,True,149,self,self,,VCKUSRYTPJJLNI,drug has 2+ CIDs
+5401,Terazosin,2,63016,Terazosin Hydrochloride,TEZRULY,True,6,salt_parent,salt_parent,,VCKUSRYTPJJLNI,drug has 2+ CIDs
+5403,Terbutaline,2,5403,Terbutaline,Terbutaline,False,7,self,self,,XWTYSIMOBUGWOL,drug has 2+ CIDs
+5403,Terbutaline,2,441334,Terbutaline Sulfate,TERBUTALINE SULFATE,True,2,salt_parent,salt_parent,,XWTYSIMOBUGWOL,drug has 2+ CIDs
+5411,Tetracaine,2,5411,Tetracaine,Tetracaine,False,18,self,self,,GKCBAIGFKIBETG,drug has 2+ CIDs
+5411,Tetracaine,2,8695,Tetracaine Hydrochloride,TETRACAINE HYDROCHLORIDE,True,31,salt_parent,salt_parent,,GKCBAIGFKIBETG,drug has 2+ CIDs
+5452,Thioridazine,2,5452,Thioridazine,Thioridazine,False,1097,self,self,,KLBQZWRITKRQQV,drug has 2+ CIDs
+5452,Thioridazine,2,66062,Thioridazine Hydrochloride,THIORIDAZINE HYDROCHLORIDE,True,10,salt_parent,salt_parent,,KLBQZWRITKRQQV,drug has 2+ CIDs
+5472,Ticlopidine,2,5472,Ticlopidine,Ticlopidine,False,519,self,self,,PHWBOXQYWZNQIN,drug has 2+ CIDs
+5472,Ticlopidine,2,65335,Ticlopidine Hydrochloride,TICLOPIDINE HYDROCHLORIDE,True,12,salt_parent,salt_parent,,PHWBOXQYWZNQIN,drug has 2+ CIDs
+5487,Tizanidine,2,5487,Tizanidine,Tizanidine,True,965,self,self,,XFYDIVBRZNQMJC,drug has 2+ CIDs
+5487,Tizanidine,2,114869,Tizanidine Hydrochloride,Ontralfy;Tizanidine HCL;TIZANIDINE HYDROCHLORIDE;Tizanidne hydrochloride;Zanaflex,True,368,salt_parent,salt_parent,,XFYDIVBRZNQMJC,drug has 2+ CIDs
+5509,Tolectin,2,5509,Tolmetin,Tolectin;Tolmetin,True,14,self,self,,UPSPUYADGBWSHF,drug has 2+ CIDs
+5509,Tolectin,2,23665411,Tolmetin Sodium,TOLMETIN SODIUM,True,24,salt_parent,salt_parent,,UPSPUYADGBWSHF,drug has 2+ CIDs
+5530,Tranylcypromine,3,5530,Tranylcypromine,Tranylcypromine,True,1157,self,self,,AELCINSCMGFISI,drug has 2+ CIDs + mirror-image group
+5530,Tranylcypromine,3,19493,"(1R,2S)-Tranylcypromine",PARNATE,True,85,manual_merge,self,,AELCINSCMGFISI,drug has 2+ CIDs + mirror-image group + manual merge
+5530,Tranylcypromine,3,11473982,Tranylcypromine Sulfate,TRANYLCYPROMINE SULFATE,True,257,manual_merge,no_parent_kept,,AELCINSCMGFISI,drug has 2+ CIDs + mirror-image group + manual merge
+5533,Trazodone,2,5533,Trazodone,Trazodone,False,1999,self,self,,PHLBKPHSAVXXEF,drug has 2+ CIDs
+5533,Trazodone,2,62935,Trazodone Hydrochloride,TRAZODONE HYDROCHLORIDE,True,4597,salt_parent,salt_parent,,PHLBKPHSAVXXEF,drug has 2+ CIDs
+5577,Trimethobenzamide,2,5577,Trimethobenzamide,Trimethobenzamide,False,6,self,self,,FEZBIKUBAYAZIU,drug has 2+ CIDs
+5577,Trimethobenzamide,2,68385,Trimethobenzamide Hydrochloride,TRIMETHOBENZAMIDE HYDROCHLORIDE,True,12,salt_parent,salt_parent,,FEZBIKUBAYAZIU,drug has 2+ CIDs
+5656,Venlafaxine,2,5656,Venlafaxine,Venlafaxine,True,2813,self,self,,PNVNVHUZROJLTJ,drug has 2+ CIDs
+5656,Venlafaxine,2,62923,Venlafaxine Hydrochloride,"Effexor;Venlafaxine HCL;VENLAFAXINE HYDROCHLORIDE;venlafaxine hydrochloride, extended release",True,4127,salt_parent,salt_parent,,PNVNVHUZROJLTJ,drug has 2+ CIDs
+5666,Viloxazine,2,5666,Viloxazine,Viloxazine,False,8,self,self,,YWPHCCPCQOJSGZ,drug has 2+ CIDs
+5666,Viloxazine,2,71424,Viloxazine Hydrochloride,QELBREE,True,8,salt_parent,salt_parent,,YWPHCCPCQOJSGZ,drug has 2+ CIDs
+5732,Zolpidem,2,5732,Zolpidem,Ambien;Zolpidem,True,1574,self,self,,ZAFYATHCZYHLPB,drug has 2+ CIDs
+5732,Zolpidem,2,441338,Zolpidem Tartrate,Ambien CR;ZOLPIDEM TARTRATE,True,2348,fragment_match,fragment_match,,ZAFYATHCZYHLPB,drug has 2+ CIDs
+5780,Sorbitol,1,5780,Sorbitol,Sorbitol,False,6,self,self,isomer_ambiguous,FBPFZTCFMRRESA,flag isomer_ambiguous + mirror-image group
+5793,D-glucose,2,5793,D-Glucose,ANHYDROUS DEXTROSE;D-glucose,True,2074,self,self,,WQZGKKKJIJFFOK,drug has 2+ CIDs + mirror-image group
+5793,D-glucose,2,64689,Beta-D-Glucose,Glucose oxidase,False,2,isomer_merged,self,,WQZGKKKJIJFFOK,drug has 2+ CIDs + mirror-image group
+5816,EPINEPHRINE,2,5815,Epinephrine Bitartrate,EPINEPHRINE BITARTRATE,True,48,fragment_match,fragment_match,,UCTWMZQNUQWSLP,drug has 2+ CIDs
+5816,EPINEPHRINE,2,5816,Epinephrine,EPINEPHRINE,True,1220,self,self,,UCTWMZQNUQWSLP,drug has 2+ CIDs
+5819,Levothyroxine,3,5819,Thyroxine,Levothyroxine,False,496,self,self,,XUIIKFGFIJCVMT,drug has 2+ CIDs + mirror-image group
+5819,Levothyroxine,3,23666112,Levothyroxine Sodium,ERMEZA;EUTHYROX;LEVO-T;LEVOTHYROXINE SODIUM;LEVOTHYROXINE SODIUM ANHYDROUS;LEVOXYL;Synthroid;THYQUIDITY;Tirosint;Unithroid,True,1503,salt_parent,salt_parent,,XUIIKFGFIJCVMT,drug has 2+ CIDs + mirror-image group
+5819,Levothyroxine,3,23670461,"Thyroxine, DL-, sodium salt","Thyroid, porcine",False,597,isomer_merged,salt_parent,,XUIIKFGFIJCVMT,drug has 2+ CIDs + mirror-image group
+5826,DEXTROAMPHETAMINE,3,5825,Dextroamphetamine Sulfate,DEXTROAMPHETAMINE SULFATE,True,3258,fragment_match,fragment_match,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+5826,DEXTROAMPHETAMINE,3,5826,Dextroamphetamine,DEXTROAMPHETAMINE,True,2555,self,self,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+5826,DEXTROAMPHETAMINE,3,44148177,Dextroamphetamine Saccharate,DEXTROAMPHETAMINE SACCHARATE,True,2832,fragment_match,fragment_match,,KWTSXDURSIMDCE,drug has 2+ CIDs + mirror-image group
+5904,Benzylpenicillin,3,5904,Penicillin G,Benzylpenicillin,False,110,self,self,,JGSARLDLIJGVTE,drug has 2+ CIDs
+5904,Benzylpenicillin,3,23664709,Penicillin G Potassium,PENICILLIN G POTASSIUM;Pfizerpen,True,20,salt_parent,salt_parent,,JGSARLDLIJGVTE,drug has 2+ CIDs
+5904,Benzylpenicillin,3,23668834,Penicillin G Sodium,Penicillin G Sodium,True,2,salt_parent,salt_parent,,JGSARLDLIJGVTE,drug has 2+ CIDs
+5920,Liothyronine,2,5920,Liothyronine,Liothyronine,False,33,self,self,,AUYYCJSJGJYCDS,drug has 2+ CIDs
+5920,Liothyronine,2,23666110,Liothyronine Sodium,Cytomel;Liothyronine Sodium,True,89,salt_parent,salt_parent,,AUYYCJSJGJYCDS,drug has 2+ CIDs
+5978,Vincristine,2,5978,Vincristine,Vincristine,False,40,self,self,,OGWKCGZFUXNPDA,drug has 2+ CIDs
+5978,Vincristine,2,249332,Vincristine Sulfate,VINCRISTINE SULFATE,True,12,salt_parent,salt_parent,,OGWKCGZFUXNPDA,drug has 2+ CIDs
+6005,Apomorphine,2,6005,Apomorphine,Apomorphine,False,80,self,self,,VMWNQDUVQKEIOC,drug has 2+ CIDs
+6005,Apomorphine,2,107882,Apomorphine Hydrochloride,APOMORPHINE HYDROCHLORIDE,True,22,salt_parent,salt_parent,,VMWNQDUVQKEIOC,drug has 2+ CIDs
+6018,TETRABENAZINE,1,6018,Tetrabenazine,TETRABENAZINE,True,52,self,self,,MKJIEFSOBYUXJB,mirror-image group
+6041,Phenylephrine,2,6041,Phenylephrine,Phenylephrine,False,99,self,self,,SONNWYBIRXJNDC,drug has 2+ CIDs
+6041,Phenylephrine,2,5284443,Phenylephrine Hydrochloride,PHENYLEPHRINE HYDROCHLORIDE,True,136,salt_parent,salt_parent,,SONNWYBIRXJNDC,drug has 2+ CIDs
+6251,MANNITOL,1,6251,Mannitol,MANNITOL,True,20,self,self,,FBPFZTCFMRRESA,mirror-image group
+7028,Pseudoephedrine,2,7028,Pseudoephedrine,Pseudoephedrine,False,79,self,self,,KWGRBVOPPLSCSI,drug has 2+ CIDs + mirror-image group
+7028,Pseudoephedrine,2,9581,Pseudoephedrine Hydrochloride,PSEUDOEPHEDRINE HYDROCHLORIDE,True,42,salt_parent,salt_parent,,KWGRBVOPPLSCSI,drug has 2+ CIDs + mirror-image group
+7029,Diethylpropion,2,7029,Diethylpropion,Diethylpropion,False,3,self,self,,XXEPPPIWZFICOJ,drug has 2+ CIDs
+7029,Diethylpropion,2,91442,Diethylpropion Hydrochloride,DIETHYLPROPION HYDROCHLORIDE,True,6,salt_parent,salt_parent,,XXEPPPIWZFICOJ,drug has 2+ CIDs
+8223,Ergotamine,2,8223,Ergotamine,Ergotamine,False,19,self,self,,XCGSFFUVFURLIX,drug has 2+ CIDs
+8223,Ergotamine,2,9787,Ergotamine Tartrate,ERGOTAMINE TARTRATE,True,7,salt_parent,salt_parent,,XCGSFFUVFURLIX,drug has 2+ CIDs
+8378,Neomycin,2,8378,Neomycin,Neomycin,False,9,self,self,,PGBHMTALBVVCIT,drug has 2+ CIDs
+8378,Neomycin,2,197162,Neomycin Sulfate,Neomycin Sulfate,True,3,salt_parent,salt_parent,,PGBHMTALBVVCIT,drug has 2+ CIDs
+8730,Dextrothyroxine,1,8730,D-Thyroxine,Dextrothyroxine,False,1,self,self,isomer_ambiguous,XUIIKFGFIJCVMT,flag isomer_ambiguous + mirror-image group
+9294,Ephedrine,2,9294,Ephedrine,Ephedrine,False,160,self,self,,KWGRBVOPPLSCSI,drug has 2+ CIDs + mirror-image group
+9294,Ephedrine,2,5359318,Ephedrine Sulfate,EPHEDRINE SULFATE,True,186,salt_parent,salt_parent,,KWGRBVOPPLSCSI,drug has 2+ CIDs + mirror-image group
+9651,Galantamine,2,9651,(-)-Galantamine,Galantamine,False,9,self,self,,ASUTZQLVASHGKV,drug has 2+ CIDs
+9651,Galantamine,2,121587,Galantamine Hydrobromide,galantamine hydrobromide,True,23,salt_parent,salt_parent,,ASUTZQLVASHGKV,drug has 2+ CIDs
+10413,gamma-Hydroxybutyric acid,2,10413,4-Hydroxybutyric Acid,gamma-Hydroxybutyric acid,False,4,self,self,,SJZRECIVHVDYJC,drug has 2+ CIDs
+10413,gamma-Hydroxybutyric acid,2,23663870,Sodium Oxybate,SODIUM OXYBATE,True,4,salt_parent,salt_parent,,SJZRECIVHVDYJC,drug has 2+ CIDs
+10836,Metamfetamine,2,10836,Methamphetamine,Metamfetamine,False,7,self,self,,MYWUZJCMWCOHBA,drug has 2+ CIDs
+10836,Metamfetamine,2,66124,(+)-Methamphetamine hydrochloride,METHAMPHETAMINE HYDROCHLORIDE,True,31,salt_parent,salt_parent,,MYWUZJCMWCOHBA,drug has 2+ CIDs
+12560,ERYTHROMYCIN,3,12559,Erythromycin Stearate,Erythrocin Stearate,True,13,salt_parent,salt_parent,,ULGZDMOVFRHVEP,drug has 2+ CIDs
+12560,ERYTHROMYCIN,3,12560,Erythromycin,ERYTHROMYCIN,True,3708,self,self,,ULGZDMOVFRHVEP,drug has 2+ CIDs
+12560,ERYTHROMYCIN,3,71469,Erythromycin Lactobionate,Erythromycin Lactobionate,True,40,fragment_match,fragment_match,,ULGZDMOVFRHVEP,drug has 2+ CIDs
+13505,Diphenoxylate,2,13505,Diphenoxylate,Diphenoxylate,False,120,self,self,,HYPPXZBJBPSRLK,drug has 2+ CIDs
+13505,Diphenoxylate,2,6432394,Diphenoxylate Hydrochloride,DIPHENOXYLATE HYDROCHLORIDE,True,302,salt_parent,salt_parent,,HYPPXZBJBPSRLK,drug has 2+ CIDs
+14969,VANCOMYCIN,2,14969,Vancomycin,VANCOMYCIN,True,96,self,self,,MYPYJXKWCTUITO,drug has 2+ CIDs
+14969,VANCOMYCIN,2,6420023,Vancomycin Hydrochloride,VANCOMYCIN HYDROCHLORIDE,True,68,salt_parent,salt_parent,,MYPYJXKWCTUITO,drug has 2+ CIDs
+16231,Amiloride,3,16230,Amiloride hydrochloride anhydrous,AMILORIDE HYDROCHLORIDE ANHYDROUS,True,18,salt_parent,salt_parent,,XSDQTOBWRPYKKA,drug has 2+ CIDs
+16231,Amiloride,3,16231,Amiloride,Amiloride,False,616,self,self,,XSDQTOBWRPYKKA,drug has 2+ CIDs
+16231,Amiloride,3,68540,Amiloride Hydrochloride,AMILORIDE HYDROCHLORIDE,True,6,salt_parent,salt_parent,,XSDQTOBWRPYKKA,drug has 2+ CIDs
+22419,Olsalazine,2,22419,Olsalazine,Olsalazine,False,1,self,self,,QQBDLJCYGRGAKP,drug has 2+ CIDs
+22419,Olsalazine,2,135413505,Olsalazine sodium,OLSALAZINE SODIUM,True,10,salt_parent,salt_parent,,QQBDLJCYGRGAKP,drug has 2+ CIDs
+24706,Low-Ogestrel,1,24706,Ethinyl estradiol; norgestrel,Low-Ogestrel,True,1,no_parent_kept,no_parent_kept,combination,ORKBYCQJWQBPFG,flag combination
+26757,SELEGILINE,2,26757,Selegiline,SELEGILINE,True,246,self,self,,MEZLKOACVSPNER,drug has 2+ CIDs
+26757,SELEGILINE,2,26758,Selegiline Hydrochloride,SELEGILINE HYDROCHLORIDE,True,6,salt_parent,salt_parent,,MEZLKOACVSPNER,drug has 2+ CIDs
+30668,Lofexidine,2,30667,Lofexidine Hydrochloride,LOFEXIDINE HYDROCHLORIDE,True,33,salt_parent,salt_parent,,KSMAGQUYOIHWFS,drug has 2+ CIDs
+30668,Lofexidine,2,30668,Lofexidine,Lofexidine,False,8,self,self,,KSMAGQUYOIHWFS,drug has 2+ CIDs
+31101,Bromocriptine,2,31100,Bromocriptine Mesylate,Bromocriptine Mesylate;CYCLOSET,True,26,salt_parent,salt_parent,,OZVBMTJYIDMWIL,drug has 2+ CIDs
+31101,Bromocriptine,2,31101,Bromocriptine,Bromocriptine,False,36,self,self,,OZVBMTJYIDMWIL,drug has 2+ CIDs
+31703,Doxorubicin,2,31703,Doxorubicin,Doxorubicin,False,52,self,self,,AOJJSUZBOXZQNB,drug has 2+ CIDs + mirror-image group
+31703,Doxorubicin,2,443939,Doxorubicin Hydrochloride,DOXORUBICIN HYDROCHLORIDE,True,39,salt_parent,salt_parent,,AOJJSUZBOXZQNB,drug has 2+ CIDs + mirror-image group
+32170,Articaine,2,32169,Articaine Hydrochloride,ARTICAINE HYDROCHLORIDE,True,399,salt_parent,salt_parent,,QTGIAADRBBLJGA,drug has 2+ CIDs
+32170,Articaine,2,32170,Articaine,Articaine;Septocaine,True,13,self,self,,QTGIAADRBBLJGA,drug has 2+ CIDs
+33255,Cefazolin,2,33255,Cefazolin,Cefazolin,True,11,self,self,,MLYYVTUWGNIJIB,drug has 2+ CIDs
+33255,Cefazolin,2,23675322,Cefazolin Sodium,cefazolin sodium,True,1,salt_parent,salt_parent,,MLYYVTUWGNIJIB,drug has 2+ CIDs
+33624,Timolol,3,33624,Timolol,BETIMOL;Timolol,True,255,self,self,,BLJRIMJGRPQVNF,drug has 2+ CIDs
+33624,Timolol,3,62933,Timolol Hemihydrate,Timolol hemihydrate,True,7,salt_parent,salt_parent,,BLJRIMJGRPQVNF,drug has 2+ CIDs
+33624,Timolol,3,5281056,Timolol Maleate,Istalol;Timolol GFS;TIMOLOL MALEATE;Timolol Maleate Ophthalmic Gel Forming Solution;Timoptic;Timoptic-XE,True,243,salt_parent,salt_parent,,BLJRIMJGRPQVNF,drug has 2+ CIDs
+33741,Tramadol,2,33741,Tramadol,Tramadol,False,6626,self,self,,TVYLLZQTGLZFBW,drug has 2+ CIDs
+33741,Tramadol,2,63013,Tramadol Hydrochloride,Tramadol HCl;TRAMADOL HYDROCHLORIDE,True,17535,salt_parent,salt_parent,,TVYLLZQTGLZFBW,drug has 2+ CIDs
+39186,Diltiazem,2,39186,Diltiazem,Diltiazem,False,2010,self,self,,HSUGRBWQSSZJOP,drug has 2+ CIDs
+39186,Diltiazem,2,62920,Diltiazem Hydrochloride,DILTIAZEM HYDROCHLORIDE;Diltiazem Hydrochloride Extended Release,True,1633,salt_parent,salt_parent,,HSUGRBWQSSZJOP,drug has 2+ CIDs
+40692,Mefloquine,2,4046,Mefloquine,Mefloquine,False,88,isomer_merged,self,,XEEQGYMUWCZPDN,drug has 2+ CIDs + mirror-image group
+40692,Mefloquine,2,65329,Mefloquine Hydrochloride,MEFLOQUINE HYDROCHLORIDE,True,55,salt_parent,salt_parent,,XEEQGYMUWCZPDN,drug has 2+ CIDs + mirror-image group
+41693,SUFENTANIL,2,41693,Sufentanil,SUFENTANIL,True,97,self,self,,GGCSSNBKKAUURC,drug has 2+ CIDs
+41693,SUFENTANIL,2,65494,Sufentanil Citrate,Sufentanil Citrate,True,144,fragment_match,fragment_match,,GGCSSNBKKAUURC,drug has 2+ CIDs
+41867,Epirubicin,2,41867,Epirubicin,Epirubicin,False,10,self,self,,AOJJSUZBOXZQNB,drug has 2+ CIDs + mirror-image group
+41867,Epirubicin,2,65348,Epirubicin Hydrochloride,EPIRUBICIN HYDROCHLORIDE,True,28,salt_parent,salt_parent,,AOJJSUZBOXZQNB,drug has 2+ CIDs + mirror-image group
+43815,Paroxetine,3,43815,Paroxetine,Paroxetine;PAXIL,True,2515,self,self,,AHOUBRCZNHFOSL,drug has 2+ CIDs
+43815,Paroxetine,3,62878,Paroxetine Hydrochloride,PAROXETINE HYDROCHLORIDE,True,271,salt_parent,salt_parent,,AHOUBRCZNHFOSL,drug has 2+ CIDs
+43815,Paroxetine,3,9845306,Paroxetine Mesylate,BRISDELLE,True,20,salt_parent,salt_parent,,AHOUBRCZNHFOSL,drug has 2+ CIDs
+47319,Atracurium,1,47319,Atracurium,Atracurium,False,4,self,self,isomer_ambiguous,YXSLJKQTIDHPOT,flag isomer_ambiguous + mirror-image group
+51263,Alfentanil,2,51263,Alfentanil,Alfentanil,False,89,self,self,,IDBPHNDTYPBSNI,drug has 2+ CIDs
+51263,Alfentanil,2,64761,Alfentanil Hydrochloride,ALFENTA,True,3,salt_parent,salt_parent,,IDBPHNDTYPBSNI,drug has 2+ CIDs
+54687,Pravastatin,2,54687,Pravastatin,Pravastatin,False,391,self,self,,TUZYXOIXSAXUGO,drug has 2+ CIDs
+54687,Pravastatin,2,16759173,Pravastatin Sodium,PRAVASTATIN SODIUM,True,294,salt_parent,salt_parent,,TUZYXOIXSAXUGO,drug has 2+ CIDs
+54841,Atomoxetine,2,54840,Atomoxetine Hydrochloride,ATOMOXETINE HYDROCHLORIDE;Strattera,True,78,salt_parent,salt_parent,,VHGCDTVCOLNTBX,drug has 2+ CIDs
+54841,Atomoxetine,2,54841,Atomoxetine,Atomoxetine,True,311,self,self,,VHGCDTVCOLNTBX,drug has 2+ CIDs
+54892,QUINAPRIL,2,54891,Quinapril Hydrochloride,Accupril,True,6,salt_parent,salt_parent,,JSDRRTOADPPCHY,drug has 2+ CIDs
+54892,QUINAPRIL,2,54892,Quinapril,QUINAPRIL,True,261,self,self,,JSDRRTOADPPCHY,drug has 2+ CIDs
+55891,FOSINOPRIL SODIUM,2,9601226,Fosinopril,Fosinopril,False,49,isomer_merged,self,,BIDNLKIUORFRQP,drug has 2+ CIDs + mirror-image group
+55891,FOSINOPRIL SODIUM,2,23681451,Fosinopril Sodium,FOSINOPRIL SODIUM,True,318,salt_parent,salt_parent,,BIDNLKIUORFRQP,drug has 2+ CIDs + mirror-image group
+56339,Fosphenytoin,2,56338,Fosphenytoin Sodium,Fosphenytoin Sodium,True,32,salt_parent,salt_parent,,XWLUWCNOOVRFPX,drug has 2+ CIDs
+56339,Fosphenytoin,2,56339,Fosphenytoin,CEREBYX;Fosphenytoin,True,14,self,self,,XWLUWCNOOVRFPX,drug has 2+ CIDs
+59768,Esmolol,2,59768,Esmolol,Esmolol,False,43,self,self,,AQNDDEOPVVGCPG,drug has 2+ CIDs
+59768,Esmolol,2,104769,Esmolol Hydrochloride,ESMOLOL HYDROCHLORIDE,True,220,salt_parent,salt_parent,,AQNDDEOPVVGCPG,drug has 2+ CIDs
+60606,CLOPIDOGREL,2,60606,Clopidogrel,CLOPIDOGREL,True,1728,self,self,,GKTWGGQPFAXNFI,drug has 2+ CIDs
+60606,CLOPIDOGREL,2,115366,Clopidogrel Bisulfate,Clopidogrel 75mg;CLOPIDOGREL BISULFATE;Plavix,True,515,salt_parent,salt_parent,,GKTWGGQPFAXNFI,drug has 2+ CIDs
+60648,Tiagabine,2,60648,Tiagabine,Tiagabine,False,15,self,self,,PBJUNZJWGZTSKL,drug has 2+ CIDs
+60648,Tiagabine,2,91274,Tiagabine Hydrochloride,TIAGABINE HYDROCHLORIDE,True,37,salt_parent,salt_parent,,PBJUNZJWGZTSKL,drug has 2+ CIDs
+60700,Topotecan,2,60699,Topotecan Hydrochloride,HYCAMTIN,True,1,salt_parent,salt_parent,,UCFGDBYHRUNTLO,drug has 2+ CIDs
+60700,Topotecan,2,60700,Topotecan,Topotecan,False,1,self,self,,UCFGDBYHRUNTLO,drug has 2+ CIDs
+60815,Remifentanil,2,60814,Remifentanil Hydrochloride,REMIFENTANIL HYDROCHLORIDE;Ultiva,True,48,salt_parent,salt_parent,,ZTVQQQVZCWLTDF,drug has 2+ CIDs
+60815,Remifentanil,2,60815,Remifentanil,Remifentanil,False,20,self,self,,ZTVQQQVZCWLTDF,drug has 2+ CIDs
+60823,ATORVASTATIN,3,60822,Atorvastatin Calcium,ATORVASTATIN CALCIUM;Lipitor,True,3339,salt_parent,salt_parent,,XUKUURHRXDUEBC,drug has 2+ CIDs
+60823,ATORVASTATIN,3,60823,Atorvastatin,ATORVASTATIN,True,2452,self,self,,XUKUURHRXDUEBC,drug has 2+ CIDs
+60823,ATORVASTATIN,3,656846,Atorvastatin hemicalcium trihydrate,ATORVALIQ,True,3,salt_parent,salt_parent,,XUKUURHRXDUEBC,drug has 2+ CIDs
+60835,Duloxetine,2,60834,Duloxetine Hydrochloride,CYMBALTA;DRIZALMA SPRINKLE;DULOXETINE DELAYED-RELEASE;Duloxetine HCL;DULOXETINE HYDROCHLORIDE;Duloxicaine,True,720,salt_parent,salt_parent,,ZEUITGRIYCTCEM,drug has 2+ CIDs
+60835,Duloxetine,2,60835,Duloxetine,Duloxetine,True,3347,self,self,,ZEUITGRIYCTCEM,drug has 2+ CIDs
+60838,Irinotecan,2,60838,Irinotecan,Irinotecan,False,121,self,self,,UWKQSNNFCGGAFS,drug has 2+ CIDs
+60838,Irinotecan,2,74990,Irinotecan Hydrochloride,IRINOTECAN HYDROCHLORIDE,True,490,salt_parent,salt_parent,,UWKQSNNFCGGAFS,drug has 2+ CIDs
+60854,ZIPRASIDONE,3,60854,Ziprasidone,ZIPRASIDONE,True,457,self,self,,MVWVFYHBGMAFLY,drug has 2+ CIDs
+60854,ZIPRASIDONE,3,219099,Ziprasidone Hydrochloride,ZIPRASIDONE HYDROCHLORIDE,True,473,salt_parent,salt_parent,,MVWVFYHBGMAFLY,drug has 2+ CIDs
+60854,ZIPRASIDONE,3,656685,Ziprasidone Mesylate,Geodon;ZIPRASIDONE MESYLATE,True,131,salt_parent,salt_parent,,MVWVFYHBGMAFLY,drug has 2+ CIDs
+62887,Cisatracurium,1,62887,Cisatracurium,Cisatracurium,False,4,self,self,isomer_ambiguous,YXSLJKQTIDHPOT,flag isomer_ambiguous + mirror-image group
+62940,Triamterene and Hydrochlorothiazide,1,62940,Hydrochlorothiazide; Triamterene,Triamterene and Hydrochlorothiazide,True,5,no_parent_kept,no_parent_kept,combination,XZRKEDHJXXLVSK,flag combination
+62959,Trovafloxacin,2,62959,"1,8-Naphthyridine-3-carboxylic acid, 7-(1alpha,5alpha,6alpha)-6-amino-3-azabicyclo3.1.0hex-3-yl-1-(2,4-difluorophenyl)-6-fluoro-1,4-dihydro-4-oxo-",Trovafloxacin,False,14,self,self,,WVPSKSLAZQPAKQ,drug has 2+ CIDs
+62959,Trovafloxacin,2,62960,Trovafloxacin mesylate,Trovan,True,36,salt_parent,salt_parent,,WVPSKSLAZQPAKQ,drug has 2+ CIDs
+64143,Nelfinavir,2,64142,Nelfinavir Mesylate,NELFINAVIR MESYLATE,True,13,salt_parent,salt_parent,,QAGYKUNXZHXKMR,drug has 2+ CIDs
+64143,Nelfinavir,2,64143,Nelfinavir,Nelfinavir;VIRACEPT,True,1328,self,self,,QAGYKUNXZHXKMR,drug has 2+ CIDs
+65028,Oseltamivir,2,65028,Oseltamivir,Oseltamivir,False,3,self,self,,VSZGPKBBMSAYNT,drug has 2+ CIDs
+65028,Oseltamivir,2,78000,Tamiflu,oseltamivir phosphate;Tamiflu,True,9,salt_parent,salt_parent,,VSZGPKBBMSAYNT,drug has 2+ CIDs
+65833,Milnacipran,2,65833,Milnacipran,Milnacipran,False,85,self,self,,GJJFMKBJSRMPLA,drug has 2+ CIDs + mirror-image group
+65833,Milnacipran,2,163701,Milnacipran Hydrochloride,MILNACIPRAN HYDROCHLORIDE,True,57,salt_parent,salt_parent,,GJJFMKBJSRMPLA,drug has 2+ CIDs + mirror-image group
+68617,Sertraline,2,63009,Sertraline Hydrochloride,sertraline HCl;SERTRALINE HYDROCHLORIDE;Zoloft,True,3070,salt_parent,salt_parent,,VGKDLMBJGBXTGI,drug has 2+ CIDs
+68617,Sertraline,2,68617,Sertraline,Sertraline,True,1845,self,self,,VGKDLMBJGBXTGI,drug has 2+ CIDs
+71301,NEBIVOLOL,2,71301,Nebivolol,NEBIVOLOL,True,126,self,self,,KOHIRBRYDXPAMZ,drug has 2+ CIDs + mirror-image group
+71301,NEBIVOLOL,2,24866733,Nebivolol Hydrochloride,Bystolic;Nebivolol Hydrochloride,True,21,manual_merge,salt_parent,,KOHIRBRYDXPAMZ,drug has 2+ CIDs + mirror-image group + manual merge
+77991,RIVASTIGMINE,2,77991,Rivastigmine,RIVASTIGMINE,True,3,self,self,,XSVMFMHYUFZWBK,drug has 2+ CIDs
+77991,RIVASTIGMINE,2,6918078,Rivastigmine Tartrate,RIVASTIGMINE TARTRATE,True,2,fragment_match,fragment_match,,XSVMFMHYUFZWBK,drug has 2+ CIDs
+77992,Frovatriptan,2,77992,Frovatriptan,Frovatriptan,True,2,self,self,,XPSQPHWEGNHMSK,drug has 2+ CIDs
+77992,Frovatriptan,2,152943,Frovatriptan Succinate,frovatriptan succinate,True,1,fragment_match,fragment_match,,XPSQPHWEGNHMSK,drug has 2+ CIDs
+77993,Eletriptan,2,77993,Eletriptan,Eletriptan,False,24,self,self,,PWVXXGRKLHYWKM,drug has 2+ CIDs
+77993,Eletriptan,2,656631,Eletriptan Hydrobromide,Eletriptan Hydrobromide;Relpax,True,59,salt_parent,salt_parent,,PWVXXGRKLHYWKM,drug has 2+ CIDs
+77999,Rosiglitazone,2,77999,Rosiglitazone,Rosiglitazone,False,88,self,self,,YASAKCUCGLMORW,drug has 2+ CIDs
+77999,Rosiglitazone,2,5281055,Rosiglitazone Maleate,ROSIGLITAZONE MALEATE,True,3,salt_parent,salt_parent,,YASAKCUCGLMORW,drug has 2+ CIDs
+91270,Moexipril,2,54889,Moexipril Hydrochloride,MOEXIPRIL HYDROCHLORIDE,True,74,salt_parent,salt_parent,,UWWDHYUMIORJTA,drug has 2+ CIDs
+91270,Moexipril,2,91270,Moexipril,Moexipril,False,7,self,self,,UWWDHYUMIORJTA,drug has 2+ CIDs
+107807,Perindopril,3,107807,Perindopril,Perindopril,False,10,self,self,,IPVQLZZIHOAWMC,drug has 2+ CIDs
+107807,Perindopril,3,441313,Perindopril Erbumine,PERINDOPRIL ERBUMINE,True,98,salt_parent,salt_parent,,IPVQLZZIHOAWMC,drug has 2+ CIDs
+107807,Perindopril,3,12068809,Perindopril arginine,perindopril arginine,True,31,fragment_match,fragment_match,,IPVQLZZIHOAWMC,drug has 2+ CIDs
+107970,FINGOLIMOD,3,107969,Fingolimod Hydrochloride,FINGOLIMOD HYDROCHLORIDE;Gilenya,True,34,salt_parent,salt_parent,,KKGQTZUTZRNORY,drug has 2+ CIDs
+107970,FINGOLIMOD,3,107970,Fingolimod,FINGOLIMOD,True,211,self,self,,KKGQTZUTZRNORY,drug has 2+ CIDs
+107970,FINGOLIMOD,3,157010667,Fingolimod Lauryl Sulfate,TASCENSO ODT,True,13,fragment_match,fragment_match,,KKGQTZUTZRNORY,drug has 2+ CIDs
+119561,Ampicillin and Sulbactam,1,119561,Ampicillin sodium; sulbactam sodium,Ampicillin and Sulbactam,True,152,no_parent_kept,no_parent_kept,combination,KMEGBUCIGMEPME,flag combination
+119570,Pramipexole,2,119569,Pramipexole Dihydrochloride Anhydrous,PRAMIPEXOLE DIHYDROCHLORIDE,True,46,salt_parent,salt_parent,,FASDKYOPVNHBLU,drug has 2+ CIDs
+119570,Pramipexole,2,119570,Pramipexole,Pramipexole,False,11,self,self,,FASDKYOPVNHBLU,drug has 2+ CIDs
+123600,Levosalbutamol,3,123600,(-)-Salbutamol,Levalbuterol;Levosalbutamol,True,8,self,self,,NDAUXUAQIAJITI,drug has 2+ CIDs + mirror-image group
+123600,Levosalbutamol,3,123601,Levalbuterol Hydrochloride,Levalbuterol Hydrochloride;Xopenex,True,4,salt_parent,salt_parent,,NDAUXUAQIAJITI,drug has 2+ CIDs + mirror-image group
+123600,Levosalbutamol,3,10349032,Levalbuterol Tartrate,Levalbuterol tartrate HFA inhalation;XOPENEX HFA,True,3,fragment_match,fragment_match,,NDAUXUAQIAJITI,drug has 2+ CIDs + mirror-image group
+123606,Almotriptan,2,123606,Almotriptan,Almotriptan,True,10,self,self,,WKEMJKQOLOHJLZ,drug has 2+ CIDs
+123606,Almotriptan,2,123607,Almotriptan Malate,Almotriptan Malate;Axert,True,20,salt_parent,salt_parent,,WKEMJKQOLOHJLZ,drug has 2+ CIDs
+125017,DESVENLAFAXINE,2,125017,Desvenlafaxine,DESVENLAFAXINE,True,1125,self,self,,KYYIDSXMWOZKMP,drug has 2+ CIDs
+125017,DESVENLAFAXINE,2,6918664,Desvenlafaxine Succinate,Desvenlafaxine Succinate;Pristiq,True,222,fragment_match,fragment_match,,KYYIDSXMWOZKMP,drug has 2+ CIDs
+126941,METHOTREXATE,2,126941,Methotrexate,METHOTREXATE;Rasuvo,True,315,self,self,,FBOZXECLQNJBKD,drug has 2+ CIDs
+126941,METHOTREXATE,2,11329481,Sodium Methotrexate,Methotrexate Sodium;Trexall,True,3,salt_parent,salt_parent,,FBOZXECLQNJBKD,drug has 2+ CIDs
+129211,Tamsulosin,2,129211,Tamsulosin,Tamsulosin,False,837,self,self,,DRHKJLXJIQTDTD,drug has 2+ CIDs
+129211,Tamsulosin,2,5362376,Tamsulosin Hydrochloride,TAMSULOSIN HYDROCHLORIDE,True,1786,salt_parent,salt_parent,,DRHKJLXJIQTDTD,drug has 2+ CIDs
+131536,Fosamprenavir,2,131535,Fosamprenavir Calcium,FOSAMPRENAVIR CALCIUM;LEXIVA,True,52,salt_parent,salt_parent,,MLBVMOWEQCZNCC,drug has 2+ CIDs
+131536,Fosamprenavir,2,131536,Fosamprenavir,Fosamprenavir,False,239,self,self,,MLBVMOWEQCZNCC,drug has 2+ CIDs
+146570,Escitalopram,2,146570,Escitalopram,Escitalopram,True,2370,self,self,,WSEQXVZVJXJVFP,drug has 2+ CIDs + mirror-image group
+146570,Escitalopram,2,146571,Escitalopram Oxalate,Escitalopram Oral Solution;ESCITALOPRAM OXALATE;LEXAPRO,True,1022,salt_parent,salt_parent,,WSEQXVZVJXJVFP,drug has 2+ CIDs + mirror-image group
+148192,Atazanavir,2,148192,Atazanavir,Atazanavir,True,1707,self,self,,AXRYRYVKAWYZBR,drug has 2+ CIDs
+148192,Atazanavir,2,158550,Atazanavir Sulfate,Atazanavir Sulfate;REYATAZ,True,407,salt_parent,salt_parent,,AXRYRYVKAWYZBR,drug has 2+ CIDs
+149096,LEVOFLOXACIN,1,149096,Levofloxacin,LEVOFLOXACIN,True,2218,self,self,,GSDSWSVVBLHKDQ,mirror-image group
+152946,Moxifloxacin,3,101526,Moxifloxacin Hydrochloride,MOXIFLOXACIN HYDROCHLORIDE,True,218,salt_parent,salt_parent,,FABPRXSRWADJSP,drug has 2+ CIDs
+152946,Moxifloxacin,3,152946,Moxifloxacin,Avelox;Moxifloxacin,True,196,self,self,,FABPRXSRWADJSP,drug has 2+ CIDs
+152946,Moxifloxacin,3,9890250,Moxifloxacin hydrochloride monohydrate,MOXIFLOXACIN HYDROCHLORIDE MONOHYDRATE,True,33,salt_parent,salt_parent,,FABPRXSRWADJSP,drug has 2+ CIDs
+154059,Solifenacin,2,154059,Solifenacin,Solifenacin,False,40,self,self,,FBOUYBDGKBSUES,drug has 2+ CIDs
+154059,Solifenacin,2,216457,Solifenacin Succinate,SOLIFENACIN SUCCINATE,True,70,salt_parent,salt_parent,,FBOUYBDGKBSUES,drug has 2+ CIDs
+154101,Dexmethylphenidate,2,154100,Focalin,DEXMETHYLPHENIDATE HYDROCHLORIDE,True,91,salt_parent,salt_parent,,DUGOZIWVEXMGBE,drug has 2+ CIDs + mirror-image group
+154101,Dexmethylphenidate,2,154101,Dexmethylphenidate,Dexmethylphenidate,False,17,self,self,,DUGOZIWVEXMGBE,drug has 2+ CIDs + mirror-image group
+154417,HYOSCYAMINE SULFATE,1,11479437,"Benzeneacetic acid, alpha-(hydroxymethyl)-, (3-endo)-8-methyl-8-azabicyclo(3.2.1)oct-3-yl ester, (alphaS)-, sulfate (2:1)",HYOSCYAMINE SULFATE,True,17,salt_parent,salt_parent,,RKUNBYITZUJHSG,mirror-image group
+156391,NAPROXEN,2,156391,Naproxen,NAPROXEN,True,3774,self,self,,CMWTZPSULFXXJA,drug has 2+ CIDs
+156391,NAPROXEN,2,23681059,Naproxen Sodium,Naprelan;NAPROXEN SODIUM,True,1250,salt_parent,salt_parent,,CMWTZPSULFXXJA,drug has 2+ CIDs
+156419,Cinacalcet,2,156418,Cinacalcet Hydrochloride,CINACALCET HYDROCHLORIDE,True,20,salt_parent,salt_parent,,VDHAWDNDOKGFTD,drug has 2+ CIDs
+156419,Cinacalcet,2,156419,Cinacalcet,Cinacalcet,False,6,self,self,,VDHAWDNDOKGFTD,drug has 2+ CIDs
+159594,Atrasentan,2,159594,Atrasentan,Atrasentan,False,24,self,self,,MOTJMGVDPWRKOC,drug has 2+ CIDs
+159594,Atrasentan,2,159595,Atrasentan Hydrochloride,VANRAFIA,True,2,salt_parent,salt_parent,,MOTJMGVDPWRKOC,drug has 2+ CIDs
+163091,ASENAPINE,2,163091,Asenapine,ASENAPINE,True,15,self,self,,VSWBSWWIRNCQIJ,drug has 2+ CIDs
+163091,ASENAPINE,2,6917875,Asenapine Maleate,ASENAPINE MALEATE,True,4,salt_parent,salt_parent,,VSWBSWWIRNCQIJ,drug has 2+ CIDs
+163158,Acetaminophen and Codeine Phosphate,1,163158,Acetaminophen; Codeine Phosphate,Acetaminophen and Codeine Phosphate,True,1,no_parent_kept,no_parent_kept,combination,ZCZQDTUCMRSEAS,flag combination
+174174,Atropine,2,174174,Npc209773,Atropine,True,148,self,self,,RKUNBYITZUJHSG,drug has 2+ CIDs + mirror-image group
+174174,Atropine,2,60196398,Atropine sulfate,ATROPINE SULFATE,True,302,salt_parent,salt_parent,,RKUNBYITZUJHSG,drug has 2+ CIDs + mirror-image group
+175805,Ropivacaine,2,175804,Ropivacaine Hydrochloride,ROPIVACAINE HYDROCHLORIDE,True,100,salt_parent,salt_parent,,ZKMNUMMKYBVTFN,drug has 2+ CIDs
+175805,Ropivacaine,2,175805,Ropivacaine,Ropivacaine,False,68,self,self,,ZKMNUMMKYBVTFN,drug has 2+ CIDs
+176870,ERLOTINIB,2,176870,Erlotinib,ERLOTINIB,True,79,self,self,,AAKJLRGGTJKAMG,drug has 2+ CIDs
+176870,ERLOTINIB,2,176871,Erlotinib Hydrochloride,ERLOTINIB HYDROCHLORIDE;Tarceva,True,52,salt_parent,salt_parent,,AAKJLRGGTJKAMG,drug has 2+ CIDs
+182137,Spravato,1,44632368,Esketamine Hydrochloride,Spravato,True,1,salt_parent,salt_parent,,YQEZLKZALYSWHR,mirror-image group
+208924,Arimoclomol,2,208924,Arimoclomol,Arimoclomol,False,1,self,self,,SGEIEGAXKLMUIZ,drug has 2+ CIDs
+208924,Arimoclomol,2,72710735,Arimoclomol Citrate,ARIMOCLOMOL CITRATE,True,1,fragment_match,fragment_match,,SGEIEGAXKLMUIZ,drug has 2+ CIDs
+213039,DARUNAVIR,2,213039,Darunavir,DARUNAVIR;PREZISTA,True,704,self,self,,CJBJHOAVZSMMDJ,drug has 2+ CIDs
+213039,DARUNAVIR,2,23725083,Darunavir Ethanolate,DARUNAVIR ETHANOLATE,True,21,salt_parent,salt_parent,,CJBJHOAVZSMMDJ,drug has 2+ CIDs
+213046,Lurasidone,2,213046,Lurasidone,Lurasidone,False,202,self,self,,PQXKDMSYBGKCJA,drug has 2+ CIDs
+213046,Lurasidone,2,11237860,Lurasidone Hydrochloride,LURASIDONE HYDROCHLORIDE,True,804,salt_parent,salt_parent,,PQXKDMSYBGKCJA,drug has 2+ CIDs
+216239,SORAFENIB,2,216239,Sorafenib,SORAFENIB,True,27,self,self,,MLDQJTXFUGDVEO,drug has 2+ CIDs
+216239,SORAFENIB,2,406563,Sorafenib Tosylate,Sorafenib Tosylate,True,15,salt_parent,salt_parent,,MLDQJTXFUGDVEO,drug has 2+ CIDs
+439260,Norepinephrine,2,439260,Norepinephrine,Norepinephrine,True,1838,self,self,,SFLSHLFXELFNJZ,drug has 2+ CIDs
+439260,Norepinephrine,2,3047796,Norepinephrine Bitartrate,LEVOPHED;NOREPINEPHRINE BITARTRATE;NOREPINEPHRINE BITARTRATE IN SODIUM CHLORIDE,True,589,fragment_match,fragment_match,,SFLSHLFXELFNJZ,drug has 2+ CIDs
+441074,Quinidine,3,94328,Quinidine Gluconate,QUINIDINE GLUCONATE,True,50,fragment_match,fragment_match,,LOUPRKONTZGTKE,drug has 2+ CIDs + mirror-image group
+441074,Quinidine,3,441074,Quinidine,Quinidine,False,2369,self,self,,LOUPRKONTZGTKE,drug has 2+ CIDs + mirror-image group
+441074,Quinidine,3,441326,Quinidine sulfate anhydrous,QUINIDINE SULFATE,True,40,salt_parent,salt_parent,,LOUPRKONTZGTKE,drug has 2+ CIDs + mirror-image group
+441193,Carbidopa and Levodopa,1,441193,Carbidopa; Levodopa,Carbidopa and Levodopa,True,4,no_parent_kept,no_parent_kept,combination,IVTMXOXVAHXCHI,flag combination
+441243,Saquinavir,2,60934,Saquinavir Mesylate,SAQUINAVIR MESYLATE,True,18,salt_parent,salt_parent,,QWAXKHKRTORLEM,drug has 2+ CIDs
+441243,Saquinavir,2,441243,Saquinavir,Saquinavir,False,1383,self,self,,QWAXKHKRTORLEM,drug has 2+ CIDs
+441300,Abacavir,2,441300,Abacavir,Abacavir;ZIAGEN,True,112,self,self,,MCGSCOLBFJQGHM,drug has 2+ CIDs
+441300,Abacavir,2,441384,Abacavir Sulfate,ABACAVIR SULFATE,True,36,salt_parent,salt_parent,,MCGSCOLBFJQGHM,drug has 2+ CIDs
+441336,MOMETASONE FUROATE,2,441336,Mometasone Furoate,MOMETASONE FUROATE,True,50,self,self,,WOFMFGQZHJDGCX,drug has 2+ CIDs
+441336,MOMETASONE FUROATE,2,9893453,Mometasone Furoate Monohydrate,MOMETASONE FUROATE MONOHYDRATE,True,2,salt_parent,salt_parent,,WOFMFGQZHJDGCX,drug has 2+ CIDs
+443879,Tolterodine,2,443878,Tolterodine Tartrate,TOLTERODINE TARTRATE,True,198,salt_parent,salt_parent,,OOGJQPCLVADCPB,drug has 2+ CIDs
+443879,Tolterodine,2,443879,Tolterodine,Tolterodine,False,136,self,self,,OOGJQPCLVADCPB,drug has 2+ CIDs
+444031,Darifenacin,2,444030,Darifenacin Hydrobromide,Darifenacin 7.5 mg,True,4,salt_parent,salt_parent,,HXGBXQDTNZMWGS,drug has 2+ CIDs
+444031,Darifenacin,2,444031,Darifenacin,Darifenacin,True,24,self,self,,HXGBXQDTNZMWGS,drug has 2+ CIDs
+444795,TRETINOIN,1,444795,Retinoic Acid,TRETINOIN,True,7,self,self,,SHGAZHPCJJPHSC,mirror-image group
+446157,ROSUVASTATIN,2,446157,Rosuvastatin,ROSUVASTATIN,True,3429,self,self,,BPRHUIZQVSMCRT,drug has 2+ CIDs
+446157,ROSUVASTATIN,2,5282455,Rosuvastatin Calcium,CRESTOR;EZALLOR SPRINKLE;Rosuvastain Calcium;ROSUVASTATIN CALCIUM,True,5579,salt_parent,salt_parent,,BPRHUIZQVSMCRT,drug has 2+ CIDs
+446220,Cocaine,2,446220,Cocaine,Cocaine,False,15,self,self,,ZPUCINDJVBIVPJ,drug has 2+ CIDs
+446220,Cocaine,2,656832,(-)-Cocaine hydrochloride,COCAINE HYDROCHLORIDE,True,21,salt_parent,salt_parent,,ZPUCINDJVBIVPJ,drug has 2+ CIDs
+446987,Fosfomycin,2,446987,Fosfomycin,Fosfomycin,False,7,self,self,,YMDXZJFXQJVXBF,drug has 2+ CIDs
+446987,Fosfomycin,2,10199068,Fosfomycin Tromethamine,FOSFOMYCIN TROMETHAMINE,True,21,fragment_match,fragment_match,,YMDXZJFXQJVXBF,drug has 2+ CIDs
+447043,Azithromycin,3,447043,Azithromycin,Azithromycin;AZITHROMYCIN ANHYDROUS;ZITHROMAX,True,816,self,self,,MQTOSJVFKKJCRP,drug has 2+ CIDs
+447043,Azithromycin,3,3033819,Azithromycin Dihydrate,Azithromycin Dihydrate,True,271,salt_parent,salt_parent,,MQTOSJVFKKJCRP,drug has 2+ CIDs
+447043,Azithromycin,3,9897015,Azithromycin Monohydrate,AZITHROMYCIN MONOHYDRATE,True,35,salt_parent,salt_parent,,MQTOSJVFKKJCRP,drug has 2+ CIDs
+448601,Octreotide,2,448601,Octreotide,Octreotide,True,211,self,self,,DEQANNDTNATYII,drug has 2+ CIDs
+448601,Octreotide,2,155804637,Octreotide Acetate,BYNFEZIA Pen;OCTREOTIDE ACETATE;Sandostatin;Sandostatin LAR Depot,True,93,salt_parent,salt_parent,,DEQANNDTNATYII,drug has 2+ CIDs
+460612,Melphalan,2,460612,Melphalan,Melphalan,False,34,self,self,,SGDBTWWWUNNDEQ,drug has 2+ CIDs
+460612,Melphalan,2,9927978,Melphalan Hydrochloride,MELPHALAN HYDROCHLORIDE,True,64,salt_parent,salt_parent,,SGDBTWWWUNNDEQ,drug has 2+ CIDs
+477468,MICAFUNGIN,2,477468,Micafungin,MICAFUNGIN;Mycamine,True,35,self,self,,PIEUQSKUWLMALL,drug has 2+ CIDs
+477468,MICAFUNGIN,2,23666118,Micafungin Sodium,Micafungin in Sodium Chloride,True,5,salt_parent,salt_parent,,PIEUQSKUWLMALL,drug has 2+ CIDs
+644073,BUPRENORPHINE,2,644073,Buprenorphine,BUPRENORPHINE,True,2317,self,self,,RMRJXGBAOAMLHD,drug has 2+ CIDs
+644073,BUPRENORPHINE,2,3033050,Buprenorphine Hydrochloride,BELBUCA;Buprenorphine HCl;BUPRENORPHINE HYDROCHLORIDE;Buprenorphine Hydrochloride Sublingual,True,461,salt_parent,salt_parent,,RMRJXGBAOAMLHD,drug has 2+ CIDs
+969472,ESZOPICLONE,2,5735,Zopiclone,Zopiclone,False,103,isomer_merged,self,,GBBSUAFBMRNDJC,drug has 2+ CIDs + mirror-image group
+969472,ESZOPICLONE,2,969472,Eszopiclone,ESZOPICLONE,True,498,self,self,,GBBSUAFBMRNDJC,drug has 2+ CIDs + mirror-image group
+1548972,Fluvastatin,2,1548972,Fluvastatin,Fluvastatin,True,233,self,self,,FJLGEFLZQAZZCD,drug has 2+ CIDs
+1548972,Fluvastatin,2,23679527,Fluvastatin Sodium,FLUVASTATIN SODIUM;Lescol,True,78,salt_parent,salt_parent,,FJLGEFLZQAZZCD,drug has 2+ CIDs
+1549000,LEVOCETIRIZINE DIHYDROCHLORIDE,1,9955977,Levocetirizine Dihydrochloride,LEVOCETIRIZINE DIHYDROCHLORIDE,True,220,salt_parent,salt_parent,,ZKLPARSLTMPFCP,mirror-image group
+1549008,Terbinafine,2,1549008,Terbinafine,Terbinafine,True,577,self,self,,DOMXUEMWDBAQBQ,drug has 2+ CIDs
+1549008,Terbinafine,2,5282481,Terbinafine Hydrochloride,Terbinafine Hydochloride;TERBINAFINE HYDROCHLORIDE,True,512,salt_parent,salt_parent,,DOMXUEMWDBAQBQ,drug has 2+ CIDs
+2733526,Tamoxifen,2,2733525,Tamoxifen Citrate,SOLTAMOX;Tamoxifen Citrate,True,102,fragment_match,fragment_match,,NKANXQFJJICGDU,drug has 2+ CIDs
+2733526,Tamoxifen,2,2733526,Tamoxifen,Tamoxifen,False,115,self,self,,NKANXQFJJICGDU,drug has 2+ CIDs
+2826718,Caspofungin,2,6850808,Caspofungin Acetate,CASPOFUNGIN ACETATE,True,19,salt_parent,salt_parent,,JYIKNQVWKBUSNH,drug has 2+ CIDs + mirror-image group
+2826718,Caspofungin,2,16119814,Caspofungin,Caspofungin,False,20,isomer_merged,self,,JYIKNQVWKBUSNH,drug has 2+ CIDs + mirror-image group
+3001055,RANITIDINE,3,47909,Zantac,ZANTAC,True,44,manual_merge,salt_parent,,VMXUWOKSQNHOCA,drug has 2+ CIDs + mirror-image group + manual merge
+3001055,RANITIDINE,3,3001055,Ranitidine,RANITIDINE,True,694,self,self,,VMXUWOKSQNHOCA,drug has 2+ CIDs + mirror-image group
+3001055,RANITIDINE,3,3033332,Ranitidine Hydrochloride,RANITIDINE HYDROCHLORIDE,True,132,salt_parent,salt_parent,,VMXUWOKSQNHOCA,drug has 2+ CIDs + mirror-image group
+3005573,Toremifene,2,3005572,Toremifene Citrate,Fareston;toremifene citrate,True,99,fragment_match,fragment_match,,XFCLJVABOIYOMF,drug has 2+ CIDs
+3005573,Toremifene,2,3005573,Toremifene,Toremifene,False,40,self,self,,XFCLJVABOIYOMF,drug has 2+ CIDs
+3034034,Quinine,2,3034034,Quinine,Quinine,False,151,self,self,,LOUPRKONTZGTKE,drug has 2+ CIDs + mirror-image group
+3034034,Quinine,2,16051948,Quinine Sulfate,QUININE SULFATE,True,255,salt_parent,salt_parent,,LOUPRKONTZGTKE,drug has 2+ CIDs + mirror-image group
+3052776,Rasagiline,2,3052775,Rasagiline Mesylate,Azilect;RASAGILINE MESYLATE,True,11,salt_parent,salt_parent,,RUOKEQAAGRXIBM,drug has 2+ CIDs
+3052776,Rasagiline,2,3052776,Rasagiline,Rasagiline,True,4697,self,self,,RUOKEQAAGRXIBM,drug has 2+ CIDs
+3081362,Telavancin,2,3081362,Telavancin,Telavancin,False,2,self,self,,ONUMZHGUFYIKPM,drug has 2+ CIDs
+3081362,Telavancin,2,9812715,"Vancomycin, N3''-(2-(decylamino)ethyl)-29-(((phosphonomethyl)amino)methyl)-, hydrochloride (1:1)",VIBATIV,True,2,salt_parent,salt_parent,,ONUMZHGUFYIKPM,drug has 2+ CIDs
+3083544,Arformoterol Tartrate,1,9827062,Arformoterol Tartrate,Arformoterol Tartrate;Arformoterol Tartrate Inhalation;Arformoterol Tartrate Inhalation Solution;BROVANA,True,51,salt_parent,salt_parent,,BPZSYCZIITTYBL,mirror-image group
+5280980,CLAVULANIC ACID,2,5280980,Clavulanic Acid,CLAVULANIC ACID,True,263,self,self,,HZZVJAQRINQKSD,drug has 2+ CIDs
+5280980,CLAVULANIC ACID,2,23665591,Potassium Clavulanate,CLAVULANATE POTASSIUM,True,64,salt_parent,salt_parent,,HZZVJAQRINQKSD,drug has 2+ CIDs
+5281040,Montelukast,2,5281040,Montelukast,Montelukast,False,119,self,self,,UCHDWCPVSPXUMX,drug has 2+ CIDs
+5281040,Montelukast,2,23663996,Montelukast Sodium,Montelukast Sodium;SINGULAIR,True,36,salt_parent,salt_parent,,UCHDWCPVSPXUMX,drug has 2+ CIDs
+5282242,Ceftibuten,2,5282241,Ceftibuten Dihydrate,Ceftibuten dihydrate,True,2,salt_parent,salt_parent,,UNJFKXSSGBWRBZ,drug has 2+ CIDs
+5282242,Ceftibuten,2,5282242,Ceftibuten,Ceftibuten,False,1,self,self,,UNJFKXSSGBWRBZ,drug has 2+ CIDs
+5282379,ISOTRETINOIN,1,5282379,Isotretinoin,ISOTRETINOIN;Sotret,True,11,self,self,,SHGAZHPCJJPHSC,mirror-image group
+5282448,Fondaparinux,2,636380,Fondaparinux Sodium,FONDAPARINUX SODIUM,True,25,salt_parent,salt_parent,,KANJSNBRCNMZMV,drug has 2+ CIDs
+5282448,Fondaparinux,2,5282448,Heparin Pentasaccharide,Fondaparinux,False,12,self,self,,KANJSNBRCNMZMV,drug has 2+ CIDs
+5282452,PITAVASTATIN,2,5282451,Pitavastatin Calcium,Livalo;Pitavastatin Calcium,True,36,salt_parent,salt_parent,,VGYFMXBACGZSIL,drug has 2+ CIDs
+5282452,PITAVASTATIN,2,5282452,Pitavastatin,PITAVASTATIN,True,61,self,self,,VGYFMXBACGZSIL,drug has 2+ CIDs
+5284371,Codeine,3,5284371,Codeine,Codeine,False,2733,self,self,,OROGSEYTTFOCAN,drug has 2+ CIDs
+5284371,Codeine,3,5359227,(-)-Codeine phosphate,CODEINE PHOSPHATE,True,5677,salt_parent,salt_parent,,OROGSEYTTFOCAN,drug has 2+ CIDs
+5284371,Codeine,3,21155870,Codeine Sulfate,CODEINE SULFATE,True,121,salt_parent,salt_parent,,OROGSEYTTFOCAN,drug has 2+ CIDs
+5284543,Dihydrocodeine,2,5284543,Dihydrocodeine,Dihydrocodeine,False,45,self,self,,RBOXVHNMENFORY,drug has 2+ CIDs
+5284543,Dihydrocodeine,2,5492624,Dihydrocodeine Bitartrate,DIHYDROCODEINE BITARTRATE,True,87,fragment_match,fragment_match,,RBOXVHNMENFORY,drug has 2+ CIDs
+5284549,Dorzolamide,2,5284549,Dorzolamide,Dorzolamide,False,15,self,self,,IAVUPMFITXYVAF,drug has 2+ CIDs
+5284549,Dorzolamide,2,6918132,Dorzolamide Hydrochloride,COSOPT,True,18,salt_parent,salt_parent,,IAVUPMFITXYVAF,drug has 2+ CIDs
+5284566,GRANISETRON,2,5284566,Granisetron (JAN/USAN/INN),GRANISETRON,True,80,self,self,,MFWNKCLOYSRHCJ,drug has 2+ CIDs
+5284566,GRANISETRON,2,6918003,Granisetron hydrochloride (JAN/USP),GRANISETRON HYDROCHLORIDE;Granisol,True,110,salt_parent,salt_parent,,MFWNKCLOYSRHCJ,drug has 2+ CIDs
+5284569,HYDROCODONE,2,5284569,Hydrocodone,HYDROCODONE,True,4327,self,self,,LLPOLZWFYMWNKH,drug has 2+ CIDs
+5284569,HYDROCODONE,2,23724881,Hydrocodone Bitartrate,HYDROCODONE BITARTRATE,True,5434,fragment_match,fragment_match,,LLPOLZWFYMWNKH,drug has 2+ CIDs
+5284570,Hydromorphone,2,5284570,Hydromorphone,Hydromorphone,False,211,self,self,,WVLOADHCBXTIJK,drug has 2+ CIDs
+5284570,Hydromorphone,2,5462347,Hydromorphone Hydrochloride,HYDROMORPHONE HYDROCHLORIDE,True,600,salt_parent,salt_parent,,WVLOADHCBXTIJK,drug has 2+ CIDs
+5284596,NALOXONE,2,5284596,Naloxone,NALOXONE,True,1016,self,self,,UZHSEJADLWPNLE,drug has 2+ CIDs
+5284596,NALOXONE,2,5464092,Naloxone Hydrochloride,NALOXONE HYDROCHLORIDE,True,62,salt_parent,salt_parent,,UZHSEJADLWPNLE,drug has 2+ CIDs
+5284603,OXYCODONE,2,5284603,Oxycodone,OXYCODONE,True,2762,self,self,,BRUQQQPBMZOVGD,drug has 2+ CIDs
+5284603,OXYCODONE,2,5462350,Oxycodone Hydrochloride,OXYCODONE HYDROCHLORIDE,True,5030,salt_parent,salt_parent,,BRUQQQPBMZOVGD,drug has 2+ CIDs
+5284604,Oxymorphone,2,5284604,Oxymorphone,Oxymorphone,False,194,self,self,,UQCNKQCJZOAFTQ,drug has 2+ CIDs
+5284604,Oxymorphone,2,5359390,Oxymorphone Hydrochloride,OXYMORPHONE HYDROCHLORIDE,True,133,salt_parent,salt_parent,,UQCNKQCJZOAFTQ,drug has 2+ CIDs
+5284632,Trospium,2,5284631,Trospium chloride,TROSPIUM CHLORIDE,True,182,salt_parent,salt_parent,,OYYDSUSKLWTMMQ,drug has 2+ CIDs
+5284632,Trospium,2,5284632,Trospium,Trospium,False,72,self,self,,OYYDSUSKLWTMMQ,drug has 2+ CIDs
+5288826,Morphine,2,5288826,Morphine,Morphine,False,4135,self,self,,BQJCRHHNABKAKU,drug has 2+ CIDs
+5288826,Morphine,2,16051935,Morphine Sulfate,AVINZA;DepoDur;MORPHINE SULFATE,True,2947,salt_parent,salt_parent,,BQJCRHHNABKAKU,drug has 2+ CIDs
+5311068,Dexmedetomidine,2,5311068,Dexmedetomidine,Dexmedetomidine,True,42,self,self,,CUHVIMMYOGQXCV,drug has 2+ CIDs
+5311068,Dexmedetomidine,2,6918081,Dexmedetomidine Hydrochloride,Dexmedetomidine HCl;DEXMEDETOMIDINE HYDROCHLORIDE;Dexmedetomidine Hydrochloride in Sodium Chloride;Precedex,True,84,salt_parent,salt_parent,,CUHVIMMYOGQXCV,drug has 2+ CIDs
+5311304,Nalbuphine,2,5311304,Nalbuphine,Nalbuphine,False,371,self,self,,NETZHAKZCGBWSS,drug has 2+ CIDs
+5311304,Nalbuphine,2,5360733,Nalbuphine Hydrochloride,NALBUPHINE HYDROCHLORIDE,True,108,salt_parent,salt_parent,,NETZHAKZCGBWSS,drug has 2+ CIDs
+5324346,Fluvoxamine,2,5324346,Fluvoxamine,Fluvoxamine,False,1830,self,self,,CJOFXWAVKWHTFT,drug has 2+ CIDs
+5324346,Fluvoxamine,2,9560989,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,True,1151,salt_parent,salt_parent,,CJOFXWAVKWHTFT,drug has 2+ CIDs
+5329102,Sunitinib,2,5329102,Sunitinib,Sunitinib;SUTENT,True,37,self,self,,WINHZLLDWRZWRT,drug has 2+ CIDs
+5329102,Sunitinib,2,6456015,Sunitinib Malate,SUNITINIB MALATE,True,9,salt_parent,salt_parent,,WINHZLLDWRZWRT,drug has 2+ CIDs
+5359272,Levorphanol,2,5359272,Levorphanol,Levorphanol,False,24,self,self,,JAQUASYNZVUNQP,drug has 2+ CIDs + mirror-image group
+5359272,Levorphanol,2,5464027,Levorphanol Tartrate,LEVORPHANOL TARTRATE,True,111,fragment_match,fragment_match,,JAQUASYNZVUNQP,drug has 2+ CIDs + mirror-image group
+5360515,Naltrexone,2,5360515,Naltrexone,Naltrexone,False,83,self,self,,DQCKKXVULJGBQN,drug has 2+ CIDs
+5360515,Naltrexone,2,5485201,Naltrexone Hydrochloride,NALTREXONE HYDROCHLORIDE,True,219,salt_parent,salt_parent,,DQCKKXVULJGBQN,drug has 2+ CIDs
+5360696,Dextromethorphan,2,5360696,Dextromethorphan,Dextromethorphan,False,180,self,self,,MKXZASYAUGDDCJ,drug has 2+ CIDs
+5360696,Dextromethorphan,2,5464025,Dextromethorphan Hydrobromide,DEXTROMETHORPHAN HYDROBROMIDE,True,133,salt_parent,salt_parent,,MKXZASYAUGDDCJ,drug has 2+ CIDs
+5360697,Dextrorphan,1,5360697,Dextrorphan,Dextrorphan,False,4,self,self,isomer_ambiguous,JAQUASYNZVUNQP,flag isomer_ambiguous + mirror-image group
+5361092,Butorphanol,2,5361092,Butorphanol,Butorphanol,False,365,self,self,,IFKLAQQSCNILHL,drug has 2+ CIDs
+5361092,Butorphanol,2,5464090,Butorphanol Tartrate,BUTORPHANOL TARTRATE,True,47,salt_parent,salt_parent,,IFKLAQQSCNILHL,drug has 2+ CIDs
+5362124,Benazepril,2,5362123,Benazepril Hydrochloride,BENAZEPRIL HYDROCHLORIDE,True,3628,salt_parent,salt_parent,,XPCFTKFZXHTYIP,drug has 2+ CIDs
+5362124,Benazepril,2,5362124,Benazepril,Benazepril,False,338,self,self,,XPCFTKFZXHTYIP,drug has 2+ CIDs
+5388906,Bedaquiline,2,5388906,Bedaquiline,Bedaquiline,False,4,self,self,,QUIJNHUBAXPXFS,drug has 2+ CIDs
+5388906,Bedaquiline,2,24812732,Bedaquiline Fumarate,SIRTURO,True,5,salt_parent,salt_parent,,QUIJNHUBAXPXFS,drug has 2+ CIDs
+5388962,Enalapril,2,5388961,Enalapril Maleate,ENALAPRIL MALEATE,True,1174,salt_parent,salt_parent,,GBXSMTUPTTWBMN,drug has 2+ CIDs
+5388962,Enalapril,2,5388962,Enalapril,Enalapril,False,230,self,self,,GBXSMTUPTTWBMN,drug has 2+ CIDs
+5481350,Tenofovir disoproxil,2,5481350,Tenofovir Disoproxil,Tenofovir disoproxil,False,72,self,self,,JFVZFKDSXNQEJW,drug has 2+ CIDs
+5481350,Tenofovir disoproxil,2,6398764,Tenofovir Disoproxil Fumarate,TENOFOVIR DISOPROXIL FUMARATE;Viread,True,458,salt_parent,salt_parent,,JFVZFKDSXNQEJW,drug has 2+ CIDs
+5491295,Cefepime,2,5479537,Cefepime,Cefepime,True,45,salt_parent,salt_parent,,HVFLCNVBZFFHBT,drug has 2+ CIDs
+5491295,Cefepime,2,9571075,Cefepime dihydrochloride monohydrate,Cefepime Hydrochloride;CEFEPIME HYDROCHLORIDE AND DEXTROSE,True,8,salt_parent,salt_parent,,HVFLCNVBZFFHBT,drug has 2+ CIDs
+5493444,Aliskiren,2,5493444,Aliskiren,Aliskiren,True,4480,self,self,,UXOWGYHJODZGMF,drug has 2+ CIDs
+5493444,Aliskiren,2,6918427,Aliskiren Hemifumarate,Tekturna,True,12,salt_parent,salt_parent,,UXOWGYHJODZGMF,drug has 2+ CIDs
+5748525,HYDROCODONE BITARTRATE AND ACETAMINOPHEN,1,5748525,Acetaminophen; Hydrocodone Bitartrate,HYDROCODONE BITARTRATE AND ACETAMINOPHEN;Lortab;Xodol,True,18,no_parent_kept,no_parent_kept,combination,GQIVTWIJJVAWQR,flag combination
+6178111,Proguanil,2,6178111,Proguanil,Proguanil,False,116,self,self,,SSOLNOMRVKKSON,drug has 2+ CIDs
+6178111,Proguanil,2,9570076,Proguanil Hydrochloride,PROGUANIL HYDROCHLORIDE,True,157,salt_parent,salt_parent,,SSOLNOMRVKKSON,drug has 2+ CIDs
+6337614,PALONOSETRON,2,6337614,Palonosetron,PALONOSETRON,True,79,self,self,,CPZBLNMUGSZIPR,drug has 2+ CIDs
+6337614,PALONOSETRON,2,6918303,Palonosetron Hydrochloride,ALOXI;Palonosetron Hydrochloride;posfrea,True,85,salt_parent,salt_parent,,CPZBLNMUGSZIPR,drug has 2+ CIDs
+6451164,RILPIVIRINE,2,6451164,Rilpivirine,RILPIVIRINE,True,603,self,self,,YIBOMRUWOWDFLG,drug has 2+ CIDs
+6451164,RILPIVIRINE,2,11711114,Rilpivirine Hydrochloride,EDURANT,True,5,salt_parent,salt_parent,,YIBOMRUWOWDFLG,drug has 2+ CIDs
+6713940,Hydroxocobalamin,1,44475014,Hydroxocobalamin,Hydroxocobalamin,True,1,salt_parent,salt_parent,,NEZOEVMZBDYNHZ,mirror-image group
+6914273,Dantrolene,2,6604100,Dantrolene Sodium,DANTROLENE SODIUM,True,68,salt_parent,salt_parent,,OZOMQRBLCMDCEG,drug has 2+ CIDs
+6914273,Dantrolene,2,6914273,Dantrolene,Dantrolene,False,28,self,self,,OZOMQRBLCMDCEG,drug has 2+ CIDs
+6917779,Levomilnacipran,1,6917779,Levomilnacipran,Levomilnacipran,True,17,self,self,,GJJFMKBJSRMPLA,mirror-image group
+6918011,Lanreotide,2,6918010,Lanreotide Acetate,LANREOTIDE ACETATE;SOMATULINE DEPOT,True,10,salt_parent,salt_parent,,PUDHBTGHUJUUFI,drug has 2+ CIDs
+6918011,Lanreotide,2,6918011,Lanreotide,Lanreotide,False,16,self,self,,PUDHBTGHUJUUFI,drug has 2+ CIDs
+6918140,TREPROSTINIL,2,6918140,Treprostinil,TREPROSTINIL,True,27,self,self,,PAJMKGZZBBTTOY,drug has 2+ CIDs
+6918140,TREPROSTINIL,2,23663413,Treprostinil Sodium,Yutrepia,True,6,salt_parent,salt_parent,,PAJMKGZZBBTTOY,drug has 2+ CIDs
+6918314,Vilazodone,2,6918313,"2-benzofurancarboxamide, 5-(4-(4-(5-cyano-1H-indol-3-yl)butyl)-1-piperazinyl)-, hydrochloride (1:1)",VILAZODONE HYDROCHLORIDE,True,321,salt_parent,salt_parent,,SGEGOXDYSFKCPT,drug has 2+ CIDs
+6918314,Vilazodone,2,6918314,Vilazodone,Vilazodone,False,195,self,self,,SGEGOXDYSFKCPT,drug has 2+ CIDs
+6918456,Prasugrel,2,6918456,Prasugrel,Prasugrel,True,110,self,self,,DTGLZDAWLRGWQN,drug has 2+ CIDs
+6918456,Prasugrel,2,10158453,Prasugrel Hydrochloride,Effient,True,3,salt_parent,salt_parent,,DTGLZDAWLRGWQN,drug has 2+ CIDs
+6918558,Fesoterodine,2,6918558,Fesoterodine,Fesoterodine,False,60,self,self,,DCCSDBARQIPTGU,drug has 2+ CIDs
+6918558,Fesoterodine,2,9849808,Fesoterodine Fumarate,FESOTERODINE FUMARATE,True,180,salt_parent,salt_parent,,DCCSDBARQIPTGU,drug has 2+ CIDs
+9568614,ESOMEPRAZOLE,5,9568613,Esomeprazole Magnesium,ESOMEPRAZOLE MAGNESIUM;NEXIUM,True,2851,salt_parent,salt_parent,,SUBDBMMJDZJVOS,drug has 2+ CIDs + mirror-image group
+9568614,ESOMEPRAZOLE,5,9568614,Esomeprazole,ESOMEPRAZOLE,True,886,self,self,,SUBDBMMJDZJVOS,drug has 2+ CIDs + mirror-image group
+9568614,ESOMEPRAZOLE,5,16048656,Esomeprazole Strontium,ESOMEPRAZOLE STRONTIUM,True,101,salt_parent,salt_parent,,SUBDBMMJDZJVOS,drug has 2+ CIDs + mirror-image group
+9568614,ESOMEPRAZOLE,5,17747012,Esomeprazole magnesium dihydrate,ESOMEPRAZOLE MAGNESIUM DIHYDRATE,True,58,salt_parent,salt_parent,,SUBDBMMJDZJVOS,drug has 2+ CIDs + mirror-image group
+9568614,ESOMEPRAZOLE,5,23674541,Esomeprazole Sodium,Esomeprazole Sodium,True,111,salt_parent,salt_parent,,SUBDBMMJDZJVOS,drug has 2+ CIDs + mirror-image group
+9571107,Gemifloxacin,2,9571107,Gemifloxacin,Gemifloxacin,False,1,self,self,,ZRCVYEYHRGVLOC,drug has 2+ CIDs
+9571107,Gemifloxacin,2,9588170,Gemifloxacin Mesylate,FACTIVE,True,5,salt_parent,salt_parent,,ZRCVYEYHRGVLOC,drug has 2+ CIDs
+9574768,Tenofovir alafenamide,2,9574768,Tenofovir Alafenamide,Tenofovir alafenamide,False,11,self,self,,LDEKQSIMHVQZJK,drug has 2+ CIDs
+9574768,Tenofovir alafenamide,2,71492247,Tenofovir Alafenamide Fumarate,VEMLIDY,True,2,salt_parent,salt_parent,,LDEKQSIMHVQZJK,drug has 2+ CIDs
+9578005,DEXLANSOPRAZOLE,1,9578005,Dexlansoprazole,DEXLANSOPRAZOLE,True,234,self,self,,MJIHNNLFOKEZEW,mirror-image group
+9690109,ARMODAFINIL,1,9690109,Armodafinil,ARMODAFINIL;NUVIGIL,True,302,self,self,,YFGHCGITMMYXAQ,mirror-image group
+9822750,LEVAMLODIPINE MALEATE,1,69165622,Levamlodipine Maleate,Conjupri;LEVAMLODIPINE MALEATE,True,39,salt_parent,salt_parent,,HTIQEAQVCYTUBX,mirror-image group
+9838022,Tapentadol,2,9838021,Tapentadol Hydrochloride,NUCYNTA,True,64,salt_parent,salt_parent,,KWTWDQCKEHXFFR,drug has 2+ CIDs
+9838022,Tapentadol,2,9838022,Tapentadol,Tapentadol,False,20,self,self,,KWTWDQCKEHXFFR,drug has 2+ CIDs
+9876522,Amlobenz,1,9876522,Amlodipine besylate; benazepril hydrochloride,Amlobenz;Amlodipine Besylate and Benazepril Hydrochloride,True,75,no_parent_kept,no_parent_kept,combination,SJSNKICFTZWKLT,flag combination
+9887712,DAPAGLIFLOZIN,2,9887712,Dapagliflozin,DAPAGLIFLOZIN,True,14,self,self,,JVHXJTBJCFBINQ,drug has 2+ CIDs
+9887712,DAPAGLIFLOZIN,2,24936221,Farxiga,FARXIGA,True,6,salt_parent,salt_parent,,JVHXJTBJCFBINQ,drug has 2+ CIDs
+9911830,Tivozanib,2,9911830,Tivozanib,Tivozanib,False,1,self,self,,SPMVMDHWKHCIDT,drug has 2+ CIDs
+9911830,Tivozanib,2,11547978,Tivozanib Hydrochloride,FOTIVDA,True,1,salt_parent,salt_parent,,SPMVMDHWKHCIDT,drug has 2+ CIDs
+9926791,Tofacitinib,2,9926791,Tofacitinib,Tofacitinib,False,165,self,self,,UJLAWZDWDVHWOW,drug has 2+ CIDs
+9926791,Tofacitinib,2,10174505,Tofacitinib Citrate,XELJANZ,True,10,fragment_match,fragment_match,,UJLAWZDWDVHWOW,drug has 2+ CIDs
+9966051,Vortioxetine,2,9966051,Vortioxetine,Vortioxetine,False,2,self,self,,YQNWZWMKLDQSAC,drug has 2+ CIDs
+9966051,Vortioxetine,2,56843850,Vortioxetine Hydrobromide,Trintellix,True,75,salt_parent,salt_parent,,YQNWZWMKLDQSAC,drug has 2+ CIDs
+10071196,Pimavanserin,2,10071196,Pimavanserin,Pimavanserin,False,2,self,self,,RKEWSXXUOLRFBX,drug has 2+ CIDs
+10071196,Pimavanserin,2,11672491,Pimavanserin Tartrate,NUPLAZID,True,2,salt_parent,salt_parent,,RKEWSXXUOLRFBX,drug has 2+ CIDs
+10280735,Edoxaban,2,10280735,Edoxaban,Edoxaban,False,85,self,self,,HGVDHZBSSITLCT,drug has 2+ CIDs
+10280735,Edoxaban,2,25022378,Edoxaban tosylate monohydrate,SAVAYSA,True,6,salt_parent,salt_parent,,HGVDHZBSSITLCT,drug has 2+ CIDs
+10855299,METHYLCOBALAMIN,1,10898559,CID 10898559,METHYLCOBALAMIN,True,11,salt_parent,salt_parent,,NEZOEVMZBDYNHZ,mirror-image group
+11001318,TAFAMIDIS,2,11001318,Tafamidis,TAFAMIDIS,True,125,self,self,,TXEIIPDJKFWEEC,drug has 2+ CIDs
+11001318,TAFAMIDIS,2,24970412,Tafamidis Meglumine,TAFAMIDIS MEGLUMINE,True,4,fragment_match,fragment_match,,TXEIIPDJKFWEEC,drug has 2+ CIDs
+11170867,Dotatate,2,11170867,Dotatate,Dotatate,False,2,self,self,,QVFLVLMYXXNJDT,drug has 2+ CIDs
+11170867,Dotatate,2,76966897,Lutetium Lu 177 Dotatate,Lutetium Lu 177 dotatate,False,2,salt_parent,salt_parent,,QVFLVLMYXXNJDT,drug has 2+ CIDs
+11236126,Seladelpar,2,11236126,Seladelpar,Seladelpar,False,6,self,self,,JWHYSEDOYMYMNM,drug has 2+ CIDs
+11236126,Seladelpar,2,91758782,Seladelpar Lysine,Livdelzi,True,9,salt_parent,salt_parent,,JWHYSEDOYMYMNM,drug has 2+ CIDs
+11274356,Buprenorphine and Naloxone,1,11274356,Buprenorphine Hydrochloride; Naloxone Hydrochloride,Buprenorphine and Naloxone,True,636,no_parent_kept,no_parent_kept,combination,SFNLWIKOKQVFPB,flag combination
+11354606,Eribulin,2,11354606,Eribulin,Eribulin,False,10,self,self,,UFNVPOGXISZXJD,drug has 2+ CIDs
+11354606,Eribulin,2,17755248,Eribulin Mesylate,ERIBULIN MESYLATE,True,30,salt_parent,salt_parent,,UFNVPOGXISZXJD,drug has 2+ CIDs
+11387895,Brimonidine Tartrate and Timolol Maleate,1,11387895,Brimonidine Tartrate; timolol maleate,Brimonidine Tartrate and Timolol Maleate,True,14,no_parent_kept,no_parent_kept,combination,ZUIFJYRNWWNOPB,flag combination
+11450633,Alogliptin,2,11450633,Alogliptin,Alogliptin,True,12,self,self,,ZSBOMTDTBDDKMP,drug has 2+ CIDs
+11450633,Alogliptin,2,16088021,Alogliptin Benzoate,Nesina,True,2,salt_parent,salt_parent,,ZSBOMTDTBDDKMP,drug has 2+ CIDs
+11504295,Olodaterol,2,11504295,Olodaterol,Olodaterol,False,1,self,self,,COUYJEVMBVSIHV,drug has 2+ CIDs
+11504295,Olodaterol,2,11711522,Olodaterol Hydrochloride,Striverdi Respimat,True,4,salt_parent,salt_parent,,COUYJEVMBVSIHV,drug has 2+ CIDs
+11597698,Lisdexamfetamine,2,11597697,Lisdexamfetamine Dimesylate,LISDEXAMFETAMINE DIMESYLATE,True,711,salt_parent,salt_parent,,VOBHXZCDAVEXEY,drug has 2+ CIDs
+11597698,Lisdexamfetamine,2,11597698,Lisdexamfetamine,Lisdexamfetamine,False,196,self,self,,VOBHXZCDAVEXEY,drug has 2+ CIDs
+15981397,Vonoprazan,2,15981397,Vonoprazan,Vonoprazan,False,33,self,self,,BFDBKMOZYNOTPK,drug has 2+ CIDs
+15981397,Vonoprazan,2,45375887,Vonoprazan Fumarate,vonoprazan fumarate,True,111,salt_parent,salt_parent,,BFDBKMOZYNOTPK,drug has 2+ CIDs
+16046056,Stiolto Respimat,1,16046056,Stiolto Respimat,Stiolto Respimat,True,5,no_parent_kept,no_parent_kept,combination,FENJBZDBFOCTNA,flag combination
+16132418,INSULIN ASPART,1,16132418,Insulin Aspart,INSULIN ASPART,True,449,no_parent_kept,no_parent_kept,mixture,VOMXSOIBEJBQNF,flag mixture
+16132438,INSULIN LISPRO,1,16132438,Insulin Lispro,INSULIN LISPRO,True,321,no_parent_kept,no_parent_kept,mixture,WNRQPCUGRUFHED,flag mixture
+16136912,ORITAVANCIN,2,16136912,Oritavancin,ORITAVANCIN,True,7,self,self,,VHFGEBVPHAGQPI,drug has 2+ CIDs
+16136912,ORITAVANCIN,2,53297457,Oritavancin Diphosphate,Kimyrsa,True,7,salt_parent,salt_parent,,VHFGEBVPHAGQPI,drug has 2+ CIDs
+16220172,Ivacaftor,1,16220172,Ivacaftor,Ivacaftor,True,183,self,self,,PURKAOJPTOLRMP,mirror-image group
+16722836,Fedratinib,2,16722836,Fedratinib,Fedratinib,False,3,self,self,,JOOXLOJCABQBSG,drug has 2+ CIDs
+16722836,Fedratinib,2,67517580,Fedratinib Hydrochloride,Inrebic,True,3,salt_parent,salt_parent,,JOOXLOJCABQBSG,drug has 2+ CIDs
+17756656,Imipenem and Cilastatin,1,17756656,"Cilastatin, Imipenem Drug Combination",Imipenem and Cilastatin,True,18,no_parent_kept,no_parent_kept,combination,NCCJWSXETVVUHK,flag combination
+18642481,Cevimeline,3,22083401,Cevimeline hydrochloride anhydrous,CEVIMELINE HYDROCHLORIDE ANHYDROUS,True,1,salt_parent,salt_parent,,WUTYZMFRCNBCHQ,drug has 2+ CIDs + mirror-image group
+18642481,Cevimeline,3,25137844,Cevimeline,Cevimeline,False,5,isomer_merged,self,,WUTYZMFRCNBCHQ,drug has 2+ CIDs + mirror-image group
+18642481,Cevimeline,3,73416227,Cevimeline Hydrochloride,Cevimeline Hydrochloride,True,4,salt_parent,salt_parent,,WUTYZMFRCNBCHQ,drug has 2+ CIDs + mirror-image group
+23695837,AMOXICILLIN AND CLAVULANATE POTASSIUM,2,23665637,Amoxicillin-Potassium Clavulanate Combination,AUGMENTIN,True,12,manual_merge,no_parent_kept,combination,DWHGNUUWCJZQHO,drug has 2+ CIDs + flag combination + mirror-image group + manual merge
+23695837,AMOXICILLIN AND CLAVULANATE POTASSIUM,2,23695837,Amoxicillin; Clavulanate Potassium,Amoxicillan and clavulanate potassium;AMOXICILLIN AND CLAVULANATE POTASSIUM;AUGMENTIN ES-600,True,2013,no_parent_kept,no_parent_kept,combination,DWHGNUUWCJZQHO,drug has 2+ CIDs + flag combination + mirror-image group
+23695841,"Piperacillin, Tazobactam",3,461573,"(2S,5R,6R)-6-[[(2S)-2-[(4-ethyl-2,3-dioxo-piperazine-1-carbonyl)amino]-2-phenyl-propanoyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid; (2S,3S,5R)-3-methyl-4,4,7-trioxo-3-(triazol-1-ylmethyl)-4$l^{6}-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",PIPERACILLIN AND TAZOBACTAM,True,474,manual_merge,no_parent_kept,combination,OMHKGGVTRDBBEJ,drug has 2+ CIDs + flag combination + manual merge
+23695841,"Piperacillin, Tazobactam",3,23695841,Piperacillin Sodium; Tazobactam Sodium,"Piperacillin, Tazobactam",True,14,no_parent_kept,no_parent_kept,combination,TUPFOYXHAYOHIB,drug has 2+ CIDs + flag combination + mirror-image group
+23695841,"Piperacillin, Tazobactam",3,23724843,Zosyn,Zosyn,True,20,manual_merge,no_parent_kept,combination,TUPFOYXHAYOHIB,drug has 2+ CIDs + flag combination + mirror-image group + manual merge
+24764414,Alogliptin and Pioglitazone,1,24764414,Alogliptin Benzoate; Pioglitazone Hydrochloride,Alogliptin and Pioglitazone;OSENI,True,18,no_parent_kept,no_parent_kept,combination,LNTORSITGSWVNQ,flag combination
+24826799,Ponatinib,2,24826799,Ponatinib,Ponatinib,False,1,self,self,,PHXJVRSECIGDHY,drug has 2+ CIDs
+24826799,Ponatinib,2,46908927,Ponatinib Hydrochloride,Iclusig,True,1,salt_parent,salt_parent,,PHXJVRSECIGDHY,drug has 2+ CIDs
+24847804,IPRATROPIUM BROMIDE AND ALBUTEROL SULFATE,1,24847804,Albuterol sulfate; ipratropium bromide,IPRATROPIUM BROMIDE AND ALBUTEROL SULFATE,True,14,no_parent_kept,no_parent_kept,combination,KVNRKLOLUZSPOE,flag combination
+24847961,"BUTALBITAL, ASPIRIN, AND CAFFEINE",1,24847961,Aspirin mixture with Butalbital and Caffeine,"BUTALBITAL, ASPIRIN, AND CAFFEINE",True,11,no_parent_kept,no_parent_kept,combination,YTPUIQCGRWDPTM,flag combination
+24848119,Renese-R,1,24848119,Polythiazide; reserpine,Renese-R,True,5,no_parent_kept,no_parent_kept,combination,AOVLLWMIDXRCTA,flag combination
+24889392,Quizartinib,2,24889392,Quizartinib,Quizartinib,False,2,self,self,,CVWXJKQAOSCOAB,drug has 2+ CIDs
+24889392,Quizartinib,2,25184035,Quizartinib Dihydrochloride,VANFLYTA,True,3,salt_parent,salt_parent,,CVWXJKQAOSCOAB,drug has 2+ CIDs
+25102847,Cabozantinib,2,25102846,Cabozantinib S-malate,CABOMETYX,True,4,salt_parent,salt_parent,,ONIQOQHATWINJY,drug has 2+ CIDs
+25102847,Cabozantinib,2,25102847,Cabozantinib,Cabozantinib;COMETRIQ,True,47,self,self,,ONIQOQHATWINJY,drug has 2+ CIDs
+25126798,RUXOLITINIB,2,25126798,Ruxolitinib,RUXOLITINIB,True,2,self,self,,HFNKQEVNSGCOJV,drug has 2+ CIDs + mirror-image group
+25126798,RUXOLITINIB,2,25127112,Jakafi,OPZELURA,True,1,salt_parent,salt_parent,,HFNKQEVNSGCOJV,drug has 2+ CIDs + mirror-image group
+25145656,Capmatinib,2,25145656,Capmatinib,Capmatinib,False,125,self,self,,LIOLIMKSCNQPLV,drug has 2+ CIDs
+25145656,Capmatinib,2,122201352,Capmatinib Hydrochloride,TABRECTA,True,4,salt_parent,salt_parent,,LIOLIMKSCNQPLV,drug has 2+ CIDs
+44147212,lisinopril and hydrochlorothiazide,1,44147212,Zestoretic,lisinopril and hydrochlorothiazide,True,4,no_parent_kept,no_parent_kept,combination,BFNXYSZBURSNHS,flag combination
+44153906,Bisoprolol Fumarate Hydrochlorothiazide,1,44153906,Bisoprolol fumarate and hydrochlorothiazide,Bisoprolol Fumarate Hydrochlorothiazide,True,4,no_parent_kept,no_parent_kept,combination,YPOQUAYRZPJZHW,flag combination
+44623998,Etrasimod,2,44623998,Etrasimod,Etrasimod,False,6,self,self,,MVGWUTBTXDYMND,drug has 2+ CIDs
+44623998,Etrasimod,2,44624336,Etrasimod Arginine,Velsipity,True,18,salt_parent,salt_parent,,MVGWUTBTXDYMND,drug has 2+ CIDs
+49803313,Gilteritinib,2,49803313,Gilteritinib,Gilteritinib,False,3,self,self,,GYQYAJJFPNQOOW,drug has 2+ CIDs
+49803313,Gilteritinib,2,76970819,Gilteritinib Fumarate,Xospata,True,3,salt_parent,salt_parent,,GYQYAJJFPNQOOW,drug has 2+ CIDs
+51049968,Rimegepant,2,51049968,Rimegepant,Rimegepant,False,4,self,self,,KRNAOFGYEFKHPB,drug has 2+ CIDs
+51049968,Rimegepant,2,71586738,Rimegepant Sulfate,NURTEC ODT,True,9,salt_parent,salt_parent,,KRNAOFGYEFKHPB,drug has 2+ CIDs
+52938427,Ozanimod,2,52938427,Ozanimod,Ozanimod,False,2,self,self,,XRVDGNKRPOAQTN,drug has 2+ CIDs
+52938427,Ozanimod,2,91618104,Ozanimod Hydrochloride,ZEPOSIA,True,11,salt_parent,salt_parent,,XRVDGNKRPOAQTN,drug has 2+ CIDs
+53472683,Zavegepant,2,53472683,Zavegepant,Zavegepant,False,4,self,self,,JJVAPHYEOZSKJZ,drug has 2+ CIDs
+53472683,Zavegepant,2,134819878,Zavegepant hydrochloride,ZAVZPRET,True,4,salt_parent,salt_parent,,JJVAPHYEOZSKJZ,drug has 2+ CIDs
+54670067,ASCORBIC ACID,2,23667548,Sodium Ascorbate,Sodium ascorbate,False,3,salt_parent,salt_parent,,CIWBSHSKHKDKBQ,drug has 2+ CIDs
+54670067,ASCORBIC ACID,2,54670067,L-Ascorbic Acid,ASCORBIC ACID,True,441,self,self,,CIWBSHSKHKDKBQ,drug has 2+ CIDs
+54671008,Raltegravir,2,23668479,Raltegravir Potassium,ISENTRESS,True,5,salt_parent,salt_parent,,CZFFBEXEKNGXKS,drug has 2+ CIDs
+54671008,Raltegravir,2,54671008,Raltegravir,Raltegravir,False,5,self,self,,CZFFBEXEKNGXKS,drug has 2+ CIDs
+54671203,Doxycycline,3,54671203,"4-(Dimethylamino)-1,5,10,11,12a-pentahydroxy-6-methyl-3,12-dioxo-3,4,4a,5,5a,6,12,12a-octahydrotetracene-2-carboximidic acid",Doxycycline;DOXYCYCLINE ANHYDROUS,True,585,self,self,,SGKRLCUYIXIAHR,drug has 2+ CIDs
+54671203,Doxycycline,3,54684461,Invertin,Doxycycline Monohydrate;ORACEA,True,7,salt_parent,salt_parent,,SGKRLCUYIXIAHR,drug has 2+ CIDs
+54671203,Doxycycline,3,54686183,Doryx,Acticlate;DORYX;DORYX MPC;Doxy 100;DOXYCYCLINE HYCLATE,True,658,salt_parent,salt_parent,,SGKRLCUYIXIAHR,drug has 2+ CIDs
+54675776,Tetracycline,2,54675776,Tetracycline,Tetracycline,False,76,self,self,,NWXMGUDVXFXRIG,drug has 2+ CIDs
+54675776,Tetracycline,2,54704426,"2-Naphthacenecarboxamide, 4-(dimethylamino)-1,4,4a,5,5a,6,11,12a-octahydro-3,6,10,12,12a-pentahydroxy-6-methyl-1,11-dioxo-, hydrochloride (1:1), (4S,4aS,5aS,6S,12aS)-",TETRACYCLINE HYDROCHLORIDE,True,145,salt_parent,salt_parent,,NWXMGUDVXFXRIG,drug has 2+ CIDs
+54675783,Minocycline,2,54675783,Minocycline,Minocycline,False,27,self,self,,FFTVPQUHLQBXQZ,drug has 2+ CIDs
+54675783,Minocycline,2,54685925,Minocycline hydrochloride,Minocycline Hydrochloride;Solodyn,True,46,salt_parent,salt_parent,,FFTVPQUHLQBXQZ,drug has 2+ CIDs
+54678486,Warfarin,4,16204922,Warfarin Sodium,WARFARIN SODIUM,True,11296,salt_parent,salt_parent,,PJVWKTKQMONHTI,drug has 2+ CIDs + mirror-image group
+54678486,Warfarin,4,54678486,Warfarin,Warfarin,False,14156,self,self,,PJVWKTKQMONHTI,drug has 2+ CIDs + mirror-image group
+54678486,Warfarin,4,54684598,(R)-Warfarin,(R)-warfarin,False,555,isomer_merged,self,,PJVWKTKQMONHTI,drug has 2+ CIDs + mirror-image group
+54678486,Warfarin,4,54688261,(S)-Warfarin,(S)-Warfarin,False,724,isomer_merged,self,,PJVWKTKQMONHTI,drug has 2+ CIDs + mirror-image group
+54726191,Dolutegravir,2,46216142,Dolutegravir Sodium,Tivicay PD,True,2,salt_parent,salt_parent,,RHWKPHLQXYSBKR,drug has 2+ CIDs
+54726191,Dolutegravir,2,54726191,Dolutegravir,Dolutegravir;Tivicay,True,451,self,self,,RHWKPHLQXYSBKR,drug has 2+ CIDs
+56841571,DORZOLAMIDE HYDROCHLORIDE AND TIMOLOL MALEATE,1,56841571,Dorzolamide hydrochloride and timolol maleate,DORZOLAMIDE HYDROCHLORIDE AND TIMOLOL MALEATE,True,134,no_parent_kept,no_parent_kept,combination,KSBKLOORIKSXDP,flag combination
+56841818,"Acetaminophen, Caffeine and Dihydrocodeine Bitartrate",1,56841818,Acetaminophen; caffeine; dihydrocodeine bitartrate,"Acetaminophen, Caffeine and Dihydrocodeine Bitartrate",True,6,no_parent_kept,no_parent_kept,combination,URRKNCBCSOHDLV,flag combination
+56842252,"Butalbital, Aspirin, Caffeine and Codeine Phosphate",1,56842252,Aspirin; Butalbital; Caffeine; Codeine Phosphate,"Butalbital, Aspirin, Caffeine and Codeine Phosphate",True,10,no_parent_kept,no_parent_kept,combination,BISCYZYPJUFXJG,flag combination
+56843903,SENSORCAINE,1,56843903,Bupivacaine Hydrochloride; Epinephrine Bitartrate,SENSORCAINE,True,40,no_parent_kept,no_parent_kept,combination,YFKITBPVZJDOKG,flag combination
+56960363,Ensartinib,2,56960363,Ensartinib,Ensartinib,False,3,self,self,,GLYMPHUVMRFTFV,drug has 2+ CIDs
+56960363,Ensartinib,2,138320013,Ensartinib Hydrochloride,ENSARTINIB HYDROCHLORIDE,True,3,salt_parent,salt_parent,,GLYMPHUVMRFTFV,drug has 2+ CIDs
+57495353,Leniolisib,2,57495353,Leniolisib,Leniolisib,False,2,self,self,,MWKYMZXCGYXLPL,drug has 2+ CIDs
+57495353,Leniolisib,2,90214495,Leniolisib Phosphate,Joenja,True,3,salt_parent,salt_parent,,MWKYMZXCGYXLPL,drug has 2+ CIDs
+66558664,Tazemetostat,2,66558664,Tazemetostat,Tazemetostat,False,1,self,self,,NSQSAUGJQHDYNO,drug has 2+ CIDs
+66558664,Tazemetostat,2,71761627,Tazemetostat Hydrobromide,TAZVERIK,True,1,salt_parent,salt_parent,,NSQSAUGJQHDYNO,drug has 2+ CIDs
+66871065,PRIMAXIN,1,66871065,Primaxin,PRIMAXIN,True,4,no_parent_kept,no_parent_kept,combination,DAYDLKPFBFPKHL,flag combination
+70691388,Pramlintide,2,70691388,Pramlintide,Pramlintide,False,239,self,self,,TZIRZGBAFTZREM,drug has 2+ CIDs
+70691388,Pramlintide,2,118984456,Pramlintide Acetate,SymlinPen,True,16,salt_parent,salt_parent,,TZIRZGBAFTZREM,drug has 2+ CIDs
+71470491,Deutivacaftor,1,71470491,Deutivacaftor,Deutivacaftor,True,23,self,self,,PURKAOJPTOLRMP,mirror-image group
+71587953,Tenapanor,2,71587953,Tenapanor,Tenapanor,False,1,self,self,,DNHPDWGIXIMXSA,drug has 2+ CIDs
+71587953,Tenapanor,2,78131177,Tenapanor Hydrochloride,IBSRELA;XPHOZAH 10 mg,True,9,salt_parent,salt_parent,,DNHPDWGIXIMXSA,drug has 2+ CIDs
+72165228,Asciminib,2,72165228,Asciminib,Asciminib,False,5,self,self,,VOVZXURTCKPRDQ,drug has 2+ CIDs
+72165228,Asciminib,2,133082086,Asciminib Hydrochloride,SCEMBLIX,True,9,salt_parent,salt_parent,,VOVZXURTCKPRDQ,drug has 2+ CIDs
+72202474,Taletrectinib,2,72202474,Taletrectinib,Taletrectinib,False,3,self,self,,HEVHTYMYEMEBPX,drug has 2+ CIDs
+72202474,Taletrectinib,2,72694302,"3-(4-((2R)-2-aminopropoxy)phenyl)-N-((1R)-1-(3-fluorophenyl)ethyl)imidazo(1,2-b)pyridazin-6-amine;hexanedioic acid",taletrectinib adipate,True,3,salt_parent,salt_parent,,HEVHTYMYEMEBPX,drug has 2+ CIDs
+72704611,Deuruxolitinib,2,72704611,Deuruxolitinib,Deuruxolitinib,False,2,self,self,,HFNKQEVNSGCOJV,drug has 2+ CIDs + mirror-image group
+72704611,Deuruxolitinib,2,154572727,Deuruxolitinib Phosphate,DEURUXOLITINIB PHOSPHATE,True,2,salt_parent,salt_parent,,HFNKQEVNSGCOJV,drug has 2+ CIDs + mirror-image group
+73442840,DEUTETRABENAZINE,1,73442840,Deutetrabenazine,DEUTETRABENAZINE,True,4,self,self,,MKJIEFSOBYUXJB,mirror-image group
+118115473,Ritlecitinib,2,118115473,Ritlecitinib,Ritlecitinib,False,6,self,self,,CBRJPFGIXUFMTM,drug has 2+ CIDs
+118115473,Ritlecitinib,2,145722621,Ritlecitinib tosylate,Litfulo,True,8,fragment_match,fragment_match,,CBRJPFGIXUFMTM,drug has 2+ CIDs
+131801472,Juluca,1,131801472,Dolutegravir sodium; rilpivirine hydrochloride,Juluca,True,1,no_parent_kept,no_parent_kept,combination,LONQNVJNDYLYLN,flag combination
+132212657,Revumenib,2,132212657,Revumenib,Revumenib,False,6,self,self,,FRVSRBKUQZKTOW,drug has 2+ CIDs
+132212657,Revumenib,2,169490859,Revumenib citrate,Revuforj,True,6,salt_parent,salt_parent,,FRVSRBKUQZKTOW,drug has 2+ CIDs
+133082658,Lenacapavir,2,133082658,Lenacapavir,Lenacapavir;Yeztugo,True,3,self,self,,BRYXUCLEHAUSDY,drug has 2+ CIDs
+133082658,Lenacapavir,2,153435888,Lenacapavir Sodium,Sunlenca,True,7,salt_parent,salt_parent,,BRYXUCLEHAUSDY,drug has 2+ CIDs
+135398513,ACYCLOVIR,2,23665721,Acyclovir Sodium,Acyclovir Sodium,True,6,salt_parent,salt_parent,,MKUXAQIIEYXACX,drug has 2+ CIDs
+135398513,ACYCLOVIR,2,135398513,Acyclovir,ACYCLOVIR,True,280,self,self,,MKUXAQIIEYXACX,drug has 2+ CIDs
+135398740,Ganciclovir,2,23700083,Ganciclovir Sodium,ganciclovir sodium,True,15,salt_parent,salt_parent,,IRSCQMHQWWYFCW,drug has 2+ CIDs
+135398740,Ganciclovir,2,135398740,Ganciclovir,Ganciclovir,True,181,self,self,,IRSCQMHQWWYFCW,drug has 2+ CIDs
+135398744,SILDENAFIL,2,135398744,Sildenafil,SILDENAFIL,True,1596,self,self,,BNRNXUUZRGQAQC,drug has 2+ CIDs
+135398744,SILDENAFIL,2,135413523,Sildenafil Citrate,Revatio;SILDENAFIL CITRATE;Viagra,True,589,salt_parent,salt_parent,,BNRNXUUZRGQAQC,drug has 2+ CIDs
+135398747,Pralidoxime,2,135398747,Pralidoxime,Pralidoxime,False,3,self,self,,JBKPUQTUERUYQE,drug has 2+ CIDs
+135398747,Pralidoxime,2,135445761,Pralidoxime Chloride,PRALIDOXIME CHLORIDE,True,3,salt_parent,salt_parent,,JBKPUQTUERUYQE,drug has 2+ CIDs
+135400189,VARDENAFIL,2,135400189,Vardenafil,VARDENAFIL,True,626,self,self,,SECKRCOLJRRGGV,drug has 2+ CIDs
+135400189,VARDENAFIL,2,135438569,Vardenafil Hydrochloride,Staxyn;VARDENAFIL HYDROCHLORIDE,True,816,salt_parent,salt_parent,,SECKRCOLJRRGGV,drug has 2+ CIDs
+135401907,ALLOPURINOL,2,23662349,Allopurinol Sodium,Allopurinol sodium;Aloprim,True,27,salt_parent,salt_parent,,OFCNXPDARWKPPY,drug has 2+ CIDs
+135401907,ALLOPURINOL,2,135401907,Allopurinol,ALLOPURINOL,True,1666,self,self,,OFCNXPDARWKPPY,drug has 2+ CIDs
+135409400,Anagrelide,3,135409400,Anagrelide,Anagrelide,True,88,self,self,,OTBXOEAOVRKTNQ,drug has 2+ CIDs
+135409400,Anagrelide,3,135413494,Anagrelide Hydrochloride,Anagrelide Hydrochloride,True,44,salt_parent,salt_parent,,OTBXOEAOVRKTNQ,drug has 2+ CIDs
+135409400,Anagrelide,3,135565321,Anagrelide Hydrochloride Hydrate,Agrylin,True,19,salt_parent,salt_parent,,OTBXOEAOVRKTNQ,drug has 2+ CIDs
+135410875,PEMETREXED,5,135410875,Pemetrexed,PEMETREXED,True,1038,self,self,,WBXPDJSOTKVWSJ,drug has 2+ CIDs
+135410875,PEMETREXED,5,135413520,Pemetrexed Disodium,Alimta;Pemetrexed disodium,True,13,salt_parent,salt_parent,,WBXPDJSOTKVWSJ,drug has 2+ CIDs
+135410875,PEMETREXED,5,135564527,Pemetrexed Disodium Hemipentahydrate,PEMRYDI RTU,True,4,salt_parent,salt_parent,,WBXPDJSOTKVWSJ,drug has 2+ CIDs
+135410875,PEMETREXED,5,135564751,Pemetrexed disodium heptahydrate,PEMETREXED DISODIUM HEPTAHYDRATE,True,2,salt_parent,salt_parent,,WBXPDJSOTKVWSJ,drug has 2+ CIDs
+135410875,PEMETREXED,5,135565166,Pemetrexed monohydrate,PEMETREXED MONOHYDRATE,True,7,salt_parent,salt_parent,,WBXPDJSOTKVWSJ,drug has 2+ CIDs
+135413535,VALGANCICLOVIR,2,135413534,Valganciclovir Hydrochloride,Valcyte;VALGANCICLOVIR HYDROCHLORIDE,True,75,salt_parent,salt_parent,,WPVFJKSGQUFQAP,drug has 2+ CIDs
+135413535,VALGANCICLOVIR,2,135413535,Valganciclovir,VALGANCICLOVIR,True,282,self,self,,WPVFJKSGQUFQAP,drug has 2+ CIDs
+135413538,Fosaprepitant,2,135413538,Fosaprepitant,Fosaprepitant,True,459,self,self,,BARDROPHSZEBKC,drug has 2+ CIDs
+135413538,Fosaprepitant,2,135564864,Fosaprepitant Dimeglumine,FOCINVEZ;FOSAPREPITANT DIMEGLUMINE,True,198,salt_parent,salt_parent,,BARDROPHSZEBKC,drug has 2+ CIDs
+135449332,Eltrombopag,3,135449331,Eltrombopag olamine,PROMACTA,True,1,salt_parent,salt_parent,,SVOQIEJWJCQGDQ,drug has 2+ CIDs
+135449332,Eltrombopag,3,135449332,Eltrombopag,Eltrombopag,True,3,self,self,,SVOQIEJWJCQGDQ,drug has 2+ CIDs
+135449332,Eltrombopag,3,157010649,Eltrombopag choline,ALVAIZ,True,1,salt_parent,salt_parent,,SVOQIEJWJCQGDQ,drug has 2+ CIDs
+135565082,Talazoparib,2,135565082,Talazoparib,Talazoparib,False,6,self,self,,HWGQMRYQVZSGDQ,drug has 2+ CIDs
+135565082,Talazoparib,2,135565654,Talazoparib Tosylate,Talzenna,True,9,salt_parent,salt_parent,,HWGQMRYQVZSGDQ,drug has 2+ CIDs
+135565128,Fimaporfin,1,135565128,Fimaporfin,Fimaporfin,False,1825,no_parent_kept,no_parent_kept,mixture,AINQERPKMNDVQT,flag mixture
+135565674,Dabigatran etexilate,2,135565674,Dabigatran Etexilate,Dabigatran etexilate,True,63,self,self,,KSGXQBZTULBEEQ,drug has 2+ CIDs + mirror-image group
+135565674,Dabigatran etexilate,2,135566083,Dabigatran Etexilate Mesylate,PRADAXA,True,18,manual_merge,salt_parent,,KSGXQBZTULBEEQ,drug has 2+ CIDs + mirror-image group + manual merge
+137528262,Berotralstat,2,137528262,Berotralstat,Berotralstat,False,1,self,self,,UXNXMBYCBRBRFD,drug has 2+ CIDs
+137528262,Berotralstat,2,139030242,Berotralstat Hydrochloride,Orladeyo,True,3,salt_parent,salt_parent,,UXNXMBYCBRBRFD,drug has 2+ CIDs
+165411903,Lumefantrine co-artemether,1,165411903,Lumefantrine co-artemether,Lumefantrine co-artemether,False,52,no_parent_kept,no_parent_kept,combination,VZQXHIJHMCHBNW,flag combination

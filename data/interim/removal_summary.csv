@@ -1,0 +1,12 @@
+rule,action,rows_matched,rows_removed_only_by_this_rule,pairs_touched,pairs_fully_removed
+self_pair,removed,62709,61946,0,0
+false_match_drug,removed,70026,68406,813,813
+class_phrase,removed,2536,2517,94,90
+abbreviation,removed,1654,936,25,2
+no_effect,removed,6738,5763,251,133
+lab_section,removed,518,365,61,31
+combination_other_ingredient,removed,10467,9574,1020,599
+total (any rule),removed,152066,149507,2135,1625
+no_effect_mixed,"kept, listed for review",3671,,179,
+lab_section_joined_title,"kept, listed for review",20,,11,
+combination_drug,report only,3765,,130,

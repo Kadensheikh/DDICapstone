@@ -1,0 +1,21 @@
+class_index,class_name,effect
+0,Drug levels,drug_exposure
+1,Bleeding,bleeding_risk
+1,Bleeding,gi_bleeding
+2,CNS and breathing,cns_depression
+2,CNS and breathing,respiratory_depression
+2,CNS and breathing,serotonin_syndrome
+2,CNS and breathing,seizure_risk
+3,Blood pressure,hypotension
+3,Blood pressure,hypertension
+4,Electrolytes and glucose,hyperkalemia
+4,Electrolytes and glucose,hypokalemia
+4,Electrolytes and glucose,hypoglycemia
+4,Electrolytes and glucose,hyperglycemia
+5,Heart rhythm,qt_prolongation
+5,Heart rhythm,arrhythmia_risk
+5,Heart rhythm,bradycardia
+5,Heart rhythm,tachycardia
+6,Organ toxicity,hepatotoxicity
+6,Organ toxicity,nephrotoxicity
+,Allergy (dropped for demo),anaphylaxis

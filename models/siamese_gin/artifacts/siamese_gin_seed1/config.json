@@ -1,0 +1,267 @@
+{
+  "model": "Siamese GIN (SimGNN-style): interaction head + multi-label type head on the frozen encoder",
+  "created": "2026-12-08T16:09:09",
+  "seed": 1,
+  "smoke_test": false,
+  "test_scored": true,
+  "backbone": {
+    "repo": "https://github.com/benedekrozemberczki/SimGNN",
+    "commit": "be3ee6193a7c286336260f6479a6aee8bdc56f8c",
+    "license": "GPL-3.0",
+    "paper": "Bai et al., SimGNN, WSDM 2019, arXiv:1808.05689"
+  },
+  "hyperparameters": {
+    "filters_1": 128,
+    "filters_2": 64,
+    "filters_3": 32,
+    "tensor_neurons": 16,
+    "bottle_neck_neurons": 16,
+    "histogram": false,
+    "bins": 16,
+    "dropout": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "max_epochs": 200,
+    "patience": 20,
+    "min_delta": 0.0001
+  },
+  "type_hyperparameters": {
+    "hidden": 128,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 256,
+    "max_epochs": 300,
+    "patience": 30
+  },
+  "type_head_args": {
+    "in_dim": 112,
+    "hidden": 128,
+    "n_types": 7,
+    "dropout": 0.3
+  },
+  "type_input": "[pair vector, e_A*e_B, |e_A-e_B|, e_A+e_B], standardized with type_scaler.npz (train pairs only)",
+  "type_names": [
+    "Drug levels",
+    "Bleeding",
+    "CNS and breathing",
+    "Blood pressure",
+    "Electrolytes and glucose",
+    "Heart rhythm",
+    "Organ toxicity"
+  ],
+  "pos_weight": [
+    0.8617,
+    6.1678,
+    6.3514,
+    6.679,
+    7.2688,
+    9.1933,
+    27.5525
+  ],
+  "epochs_run": 112,
+  "best_epoch": 92,
+  "type_epochs_run": 266,
+  "type_best_epoch": 236,
+  "n_train_positives": 5168,
+  "fake_pairs": "1 fresh fake per documented train pair each epoch; never a self-pair, a documented pair (any split) or a val/test fake pair (EVAL_SPEC rule 2)",
+  "data_files": {
+    "drug list": "/home/jovyan/work/gintemp/data/drug_index.csv",
+    "split": "/home/jovyan/work/gintemp/data/pairsplit2_seed1.csv",
+    "type labels": "/home/jovyan/work/gintemp/data/pair_classes.csv",
+    "type names": "/home/jovyan/work/gintemp/data/class_map.csv"
+  },
+  "data_checksums_sha256": {
+    "drug list": "b831854ee8079cd1daff95ca41d464458fb797b79a247a8ca0d1464bfea2b117",
+    "split": "370cd28f7812a2893028ded7bb9bce7b0e512f8025f691daccd23489095eaf6f",
+    "type labels": "4ce9ee684d5d71ef5ab148ee84a680466aa123f3f00c7e600cdad9d32a61dcd7",
+    "type names": "1d69eda52412db95ec4b0d44986c0bfe0fbd7248a3cf528c2415881435b146de"
+  },
+  "atom_properties": [
+    "element",
+    "degree",
+    "formal_charge",
+    "num_hs",
+    "radical_electrons",
+    "hybridization",
+    "aromatic",
+    "in_ring",
+    "chirality"
+  ],
+  "atom_vocab": {
+    "element": [
+      "Al",
+      "As",
+      "Au",
+      "B",
+      "Br",
+      "C",
+      "Ca",
+      "Cl",
+      "Cu",
+      "F",
+      "Fe",
+      "H",
+      "Hg",
+      "I",
+      "K",
+      "Li",
+      "Lu",
+      "Mg",
+      "Mo",
+      "N",
+      "Na",
+      "O",
+      "P",
+      "Pt",
+      "S",
+      "Se",
+      "Si",
+      "Zn"
+    ],
+    "degree": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "formal_charge": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "num_hs": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "radical_electrons": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hybridization": [
+      "S",
+      "SP",
+      "SP2",
+      "SP3",
+      "SP3D",
+      "SP3D2",
+      "UNSPECIFIED"
+    ],
+    "aromatic": [
+      false,
+      true
+    ],
+    "in_ring": [
+      false,
+      true
+    ],
+    "chirality": [
+      "CHI_TETRAHEDRAL_CCW",
+      "CHI_TETRAHEDRAL_CW",
+      "CHI_UNSPECIFIED"
+    ]
+  },
+  "feature_dim": 71,
+  "drug_vector_dim": 32,
+  "pair_vector_dim": 16,
+  "val_threshold": 0.1454649120569229,
+  "val_metrics": {
+    "auroc": 0.6571758571442264,
+    "auprc": 0.645379997217784,
+    "threshold": 0.1454649120569229,
+    "f1": 0.6869806094182825,
+    "precision": 0.5349439171699741,
+    "recall": 0.9597523219814241,
+    "accuracy": 0.5626934984520123,
+    "n_pairs": 1292,
+    "n_documented": 646
+  },
+  "type_val_macro_auprc": 0.6886179142255779,
+  "type_val_macro_f1": 0.6614148439118175,
+  "type_val_per_type": [
+    {
+      "type": "Drug levels",
+      "documented_with_type": 345,
+      "auprc": 0.8461761101720994,
+      "auroc": 0.8299099619625403,
+      "threshold": 0.3985125422477722,
+      "f1": 0.8010825439783491
+    },
+    {
+      "type": "Bleeding",
+      "documented_with_type": 99,
+      "auprc": 0.7927059405467669,
+      "auroc": 0.9231252192860968,
+      "threshold": 0.663789689540863,
+      "f1": 0.7182320441988951
+    },
+    {
+      "type": "CNS and breathing",
+      "documented_with_type": 89,
+      "auprc": 0.6977477607211087,
+      "auroc": 0.9260081092530208,
+      "threshold": 0.6528467535972595,
+      "f1": 0.6532663316582915
+    },
+    {
+      "type": "Blood pressure",
+      "documented_with_type": 95,
+      "auprc": 0.6755478298189304,
+      "auroc": 0.9059700066864075,
+      "threshold": 0.6277589797973633,
+      "f1": 0.6568627450980392
+    },
+    {
+      "type": "Electrolytes and glucose",
+      "documented_with_type": 85,
+      "auprc": 0.8150264343925855,
+      "auroc": 0.9247771836007131,
+      "threshold": 0.7674627900123596,
+      "f1": 0.7643312101910829
+    },
+    {
+      "type": "Heart rhythm",
+      "documented_with_type": 51,
+      "auprc": 0.5443875471982119,
+      "auroc": 0.8840995221618059,
+      "threshold": 0.7455004453659058,
+      "f1": 0.52
+    },
+    {
+      "type": "Organ toxicity",
+      "documented_with_type": 19,
+      "auprc": 0.448733776729343,
+      "auroc": 0.8116343490304709,
+      "threshold": 0.8117465376853943,
+      "f1": 0.5161290322580645
+    }
+  ],
+  "app_threshold": 0.54,
+  "app_threshold_rule": "shared threshold on P(int) x P(type | int), 0.01-0.99 grid, max mean val F1 over the 7 types",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "torch_geometric": "2.8.1",
+    "rdkit": "2026.09.3"
+  },
+  "device": "cuda",
+  "test_scored_at": "2026-12-08T16:10:00",
+  "test_summary": {
+    "interaction_test_auroc": 0.6597158987433984,
+    "interaction_test_auprc": 0.6400380039753023,
+    "interaction_test_f1": 0.6729805013927577,
+    "type_test_macro_f1": 0.6212101680132809,
+    "type_test_macro_auprc": 0.6331301685836903,
+    "combined_test_macro_f1": 0.4510785396858766,
+    "source": "this notebook; the official numbers come from shared/evaluate.py on the hand-over file"
+  }
+}

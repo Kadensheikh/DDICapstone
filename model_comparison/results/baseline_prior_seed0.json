@@ -1,0 +1,217 @@
+{
+  "model": "baseline_prior",
+  "seed": 0,
+  "predictions": "baseline_prior_seed0.csv",
+  "n_rows": 2584,
+  "task_a": {
+    "val": {
+      "auroc": 0.5,
+      "auprc": 0.5,
+      "threshold": 0.5,
+      "f1": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 1.0,
+      "accuracy": 0.5,
+      "n": 1292,
+      "n_positive": 646
+    },
+    "test": {
+      "auroc": 0.5,
+      "auprc": 0.5,
+      "threshold": 0.5,
+      "f1": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 1.0,
+      "accuracy": 0.5,
+      "n": 1292,
+      "n_positive": 646
+    }
+  },
+  "task_b": {
+    "macro_f1": 0.2620478904417917,
+    "macro_auprc": 0.1660769570986289,
+    "macro_auroc": 0.5,
+    "classes_scored": 7,
+    "micro_f1": 0.28484733548264746,
+    "exact_match_accuracy": 0.0,
+    "hamming_accuracy": 0.16607695709862894,
+    "per_class": [
+      {
+        "class": "Drug levels",
+        "auroc": 0.5,
+        "auprc": 0.5185758513931888,
+        "threshold": 0.54121517,
+        "f1": 0.6829765545361876,
+        "precision": 0.5185758513931888,
+        "recall": 1.0,
+        "accuracy": 0.5185758513931888,
+        "n": 646,
+        "n_positive": 335
+      },
+      {
+        "class": "Bleeding",
+        "auroc": 0.5,
+        "auprc": 0.14551083591331268,
+        "threshold": 0.138351393,
+        "f1": 0.25405405405405407,
+        "precision": 0.14551083591331268,
+        "recall": 1.0,
+        "accuracy": 0.14551083591331268,
+        "n": 646,
+        "n_positive": 94
+      },
+      {
+        "class": "CNS and breathing",
+        "auroc": 0.5,
+        "auprc": 0.1238390092879257,
+        "threshold": 0.136029412,
+        "f1": 0.22038567493112945,
+        "precision": 0.1238390092879257,
+        "recall": 1.0,
+        "accuracy": 0.1238390092879257,
+        "n": 646,
+        "n_positive": 80
+      },
+      {
+        "class": "Blood pressure",
+        "auroc": 0.5,
+        "auprc": 0.1130030959752322,
+        "threshold": 0.13119195,
+        "f1": 0.20305980528511822,
+        "precision": 0.1130030959752322,
+        "recall": 1.0,
+        "accuracy": 0.1130030959752322,
+        "n": 646,
+        "n_positive": 73
+      },
+      {
+        "class": "Electrolytes and glucose",
+        "auroc": 0.5,
+        "auprc": 0.12848297213622292,
+        "threshold": 0.122291022,
+        "f1": 0.22770919067215367,
+        "precision": 0.12848297213622292,
+        "recall": 1.0,
+        "accuracy": 0.12848297213622292,
+        "n": 646,
+        "n_positive": 83
+      },
+      {
+        "class": "Heart rhythm",
+        "auroc": 0.5,
+        "auprc": 0.09907120743034056,
+        "threshold": 0.0961687307,
+        "f1": 0.18028169014084508,
+        "precision": 0.09907120743034056,
+        "recall": 1.0,
+        "accuracy": 0.09907120743034056,
+        "n": 646,
+        "n_positive": 64
+      },
+      {
+        "class": "Organ toxicity",
+        "auroc": 0.5,
+        "auprc": 0.034055727554179564,
+        "threshold": 0.0327012384,
+        "f1": 0.06586826347305388,
+        "precision": 0.034055727554179564,
+        "recall": 1.0,
+        "accuracy": 0.034055727554179564,
+        "n": 646,
+        "n_positive": 22
+      }
+    ]
+  },
+  "task_c": {
+    "macro_f1": 0.14566126745444544,
+    "macro_auprc": 0.08303847854931445,
+    "macro_auroc": 0.5,
+    "classes_scored": 7,
+    "per_class": [
+      {
+        "class": "Drug levels",
+        "auroc": 0.5,
+        "auprc": 0.2592879256965944,
+        "threshold": 0.270607585,
+        "f1": 0.4118008604794099,
+        "precision": 0.2592879256965944,
+        "recall": 1.0,
+        "accuracy": 0.2592879256965944,
+        "n": 1292,
+        "n_positive": 335
+      },
+      {
+        "class": "Bleeding",
+        "auroc": 0.5,
+        "auprc": 0.07275541795665634,
+        "threshold": 0.0691756965,
+        "f1": 0.13564213564213565,
+        "precision": 0.07275541795665634,
+        "recall": 1.0,
+        "accuracy": 0.07275541795665634,
+        "n": 1292,
+        "n_positive": 94
+      },
+      {
+        "class": "CNS and breathing",
+        "auroc": 0.5,
+        "auprc": 0.06191950464396285,
+        "threshold": 0.068014706,
+        "f1": 0.11661807580174927,
+        "precision": 0.06191950464396285,
+        "recall": 1.0,
+        "accuracy": 0.06191950464396285,
+        "n": 1292,
+        "n_positive": 80
+      },
+      {
+        "class": "Blood pressure",
+        "auroc": 0.5,
+        "auprc": 0.0565015479876161,
+        "threshold": 0.065595975,
+        "f1": 0.10695970695970695,
+        "precision": 0.0565015479876161,
+        "recall": 1.0,
+        "accuracy": 0.0565015479876161,
+        "n": 1292,
+        "n_positive": 73
+      },
+      {
+        "class": "Electrolytes and glucose",
+        "auroc": 0.5,
+        "auprc": 0.06424148606811146,
+        "threshold": 0.061145511,
+        "f1": 0.12072727272727272,
+        "precision": 0.06424148606811146,
+        "recall": 1.0,
+        "accuracy": 0.06424148606811146,
+        "n": 1292,
+        "n_positive": 83
+      },
+      {
+        "class": "Heart rhythm",
+        "auroc": 0.5,
+        "auprc": 0.04953560371517028,
+        "threshold": 0.04808436535,
+        "f1": 0.09439528023598821,
+        "precision": 0.04953560371517028,
+        "recall": 1.0,
+        "accuracy": 0.04953560371517028,
+        "n": 1292,
+        "n_positive": 64
+      },
+      {
+        "class": "Organ toxicity",
+        "auroc": 0.5,
+        "auprc": 0.017027863777089782,
+        "threshold": 0.0163506192,
+        "f1": 0.0334855403348554,
+        "precision": 0.017027863777089782,
+        "recall": 1.0,
+        "accuracy": 0.017027863777089782,
+        "n": 1292,
+        "n_positive": 22
+      }
+    ]
+  }
+}

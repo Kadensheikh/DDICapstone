@@ -1,0 +1,103 @@
+{
+  "config": {
+    "data_dir": "..",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "fp_bits": 2048,
+    "hidden": 256,
+    "out_dim": 128,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "neg_ratio": 1,
+    "disjoint_frac": 0.3,
+    "epochs": 500,
+    "patience": 50,
+    "log_every": 25,
+    "split_prefix": "pairsplit2",
+    "out": "results/graphsage_pair_split_matched.json"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "best_epoch": 498,
+      "n_train": 5168,
+      "n_val": 646,
+      "n_test": 646,
+      "test_pairs_touching_drug_without_train_edges": 42,
+      "val": {
+        "auroc": 0.7943021595146122,
+        "auprc": 0.7817261170100663
+      },
+      "test": {
+        "auroc": 0.7655793211858639,
+        "auprc": 0.7389604308312402
+      },
+      "test_degree_baseline": {
+        "auroc": 0.5375087463696575,
+        "auprc": 0.5390442307555681
+      }
+    },
+    {
+      "seed": 1,
+      "best_epoch": 158,
+      "n_train": 5168,
+      "n_val": 646,
+      "n_test": 646,
+      "test_pairs_touching_drug_without_train_edges": 32,
+      "val": {
+        "auroc": 0.7601973085144113,
+        "auprc": 0.736230374725904
+      },
+      "test": {
+        "auroc": 0.77183237642458,
+        "auprc": 0.7441523102382073
+      },
+      "test_degree_baseline": {
+        "auroc": 0.5400799394224041,
+        "auprc": 0.5520094494399492
+      }
+    },
+    {
+      "seed": 2,
+      "best_epoch": 436,
+      "n_train": 5168,
+      "n_val": 646,
+      "n_test": 646,
+      "test_pairs_touching_drug_without_train_edges": 38,
+      "val": {
+        "auroc": 0.786728761897459,
+        "auprc": 0.7493916308448461
+      },
+      "test": {
+        "auroc": 0.769275560965791,
+        "auprc": 0.7405692358821565
+      },
+      "test_degree_baseline": {
+        "auroc": 0.5301066817471654,
+        "auprc": 0.5333454047624024
+      }
+    }
+  ],
+  "summary": {
+    "test_auroc": {
+      "mean": 0.7688957528587449,
+      "std": 0.0025668872982975766
+    },
+    "test_auprc": {
+      "mean": 0.7412273256505347,
+      "std": 0.0021700559979802698
+    },
+    "test_degree_baseline_auroc": {
+      "mean": 0.5358984558464089,
+      "std": 0.004227784592520058
+    },
+    "test_degree_baseline_auprc": {
+      "mean": 0.54146636165264,
+      "std": 0.007809681149841231
+    }
+  }
+}

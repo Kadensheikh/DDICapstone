@@ -1,0 +1,11 @@
+interaction_class,original_edges,original_pct_of_edges,cleaned_edges,cleaned_pct_of_edges,used_in_type_task
+Drug levels,5452,54.4,3491,54.0,yes
+Bleeding,1666,16.6,905,14.0,yes
+CNS and breathing,1621,16.2,884,13.7,yes
+Blood pressure,1298,12.9,828,12.8,yes
+Electrolytes and glucose,1012,10.1,779,12.1,yes
+Heart rhythm,964,9.6,622,9.6,yes
+Organ toxicity,395,3.9,217,3.4,yes
+Allergy (anaphylaxis),17,0.2,6,0.1,no - too rare (D23)
+ALL EDGES (unique drug pairs),10027,100.0,6460,100.0,
+Edges in 2 or more classes,1731,17.3,973,15.1,

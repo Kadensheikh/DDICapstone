@@ -1,0 +1,16 @@
+seed,model,metric,point,lo,hi
+0,graphsage,auroc,0.76285,0.73663,0.78842
+0,graphsage,auprc,0.73607,0.69789,0.77694
+0,graphsage,mf1,0.72180,0.67916,0.75747
+0,gin,auroc,0.58014,0.55004,0.60990
+0,gin,auprc,0.56818,0.52964,0.61023
+0,gin,mf1,0.57983,0.53749,0.61790
+0,baseline_popularity,auroc,0.53751,0.50549,0.56838
+0,baseline_popularity,auprc,0.53904,0.50193,0.58065
+0,baseline_popularity,mf1,0.67465,0.63439,0.71118
+1,gin,auroc,0.65972,0.63080,0.68773
+1,gin,auprc,0.64004,0.59979,0.67895
+1,gin,mf1,0.62121,0.57719,0.65744
+1,baseline_popularity,auroc,0.54008,0.51065,0.56939
+1,baseline_popularity,auprc,0.55201,0.51400,0.59327
+1,baseline_popularity,mf1,0.64533,0.59143,0.69305

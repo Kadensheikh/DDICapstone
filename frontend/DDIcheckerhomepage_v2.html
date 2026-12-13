@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f8f6">
+    <title>DDI Project | Drug interaction checker</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: #172a35;
+            --muted: #647680;
+            --green: #13795b;
+            --green-dark: #0e6047;
+            --green-pale: #e8f4ef;
+            --line: #e3ebe7;
+            --surface: #ffffff;
+            --page: #f5f8f6;
+            --shadow: 0 18px 48px rgba(27, 57, 46, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--page);
+            color: var(--ink);
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.5;
+        }
+
+        button,
+        input {
+            font: inherit;
+        }
+
+        button,
+        a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .site-header {
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(6vw, calc((100vw - 1180px) / 2));
+            background: rgba(255, 255, 255, 0.9);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .brand {
+            display: inline-flex;
+            gap: 11px;
+            align-items: center;
+            color: var(--ink);
+            font-size: 17px;
+            font-weight: 750;
+            letter-spacing: -0.035em;
+            text-decoration: none;
+        }
+
+        .brand-mark {
+            width: 36px;
+            height: 36px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: var(--green);
+            color: white;
+        }
+
+        .brand-mark svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .top-nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .top-nav a {
+            color: #52646c;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: color 160ms ease;
+        }
+
+        .top-nav a:hover,
+        .top-nav a:focus-visible {
+            color: var(--green);
+        }
+
+        main {
+            width: min(100% - 40px, 1060px);
+            margin: 0 auto;
+        }
+
+        .hero {
+            padding: 66px 0 34px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 15px;
+            color: var(--green);
+            font-size: 12px;
+            font-weight: 750;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #54b58c;
+            content: "";
+        }
+
+        h1,
+        h2,
+        p {
+            margin-top: 0;
+        }
+
+        .hero h1 {
+            max-width: 720px;
+            margin: 0 auto 15px;
+            font-size: clamp(36px, 5vw, 54px);
+            line-height: 1.08;
+            letter-spacing: -0.055em;
+        }
+
+        .hero-copy {
+            max-width: 590px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .checker-card {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(280px, 0.78fr);
+            overflow: hidden;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .checker-form {
+            padding: 32px;
+        }
+
+        .card-heading {
+            margin-bottom: 25px;
+        }
+
+        .card-heading h2 {
+            margin-bottom: 6px;
+            font-size: 20px;
+            letter-spacing: -0.025em;
+        }
+
+        .card-heading p {
+            margin-bottom: 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .drug-fields {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 32px minmax(0, 1fr);
+            gap: 13px;
+            align-items: end;
+        }
+
+        .field label {
+            display: block;
+            margin-bottom: 8px;
+            color: #344a53;
+            font-size: 13px;
+            font-weight: 650;
+        }
+
+        .field input,
+        .directory-search input {
+            width: 100%;
+            min-width: 0;
+            height: 48px;
+            padding: 0 14px;
+            border: 1px solid #dbe5e0;
+            border-radius: 9px;
+            outline: none;
+            background: #fff;
+            color: var(--ink);
+            transition: border-color 160ms ease, box-shadow 160ms ease;
+        }
+
+        .field input::placeholder,
+        .directory-search input::placeholder {
+            color: #9aa8ad;
+        }
+
+        .field input:focus,
+        .directory-search input:focus {
+            border-color: #57a989;
+            box-shadow: 0 0 0 3px rgba(19, 121, 91, 0.1);
+        }
+
+        .plus-mark {
+            width: 32px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            color: #8a9a9d;
+            font-size: 20px;
+        }
+
+        .check-button {
+            width: 100%;
+            min-height: 49px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 9px;
+            margin-top: 21px;
+            border: 0;
+            border-radius: 9px;
+            background: var(--green);
+            color: #fff;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 160ms ease, transform 160ms ease;
+        }
+
+        .check-button:hover {
+            background: var(--green-dark);
+        }
+
+        .check-button:active {
+            transform: translateY(1px);
+        }
+
+        .check-button:focus-visible,
+        .directory-search button:focus-visible {
+            outline: 3px solid rgba(19, 121, 91, 0.25);
+            outline-offset: 3px;
+        }
+
+        .check-button svg {
+            width: 17px;
+            height: 17px;
+        }
+
+        .result-panel {
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 32px;
+            background: #f7faf8;
+            border-left: 1px solid var(--line);
+        }
+
+        .result-icon {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 15px;
+            border-radius: 13px;
+            background: var(--green-pale);
+            color: var(--green);
+        }
+
+        .result-icon svg {
+            width: 23px;
+            height: 23px;
+        }
+
+        .result-panel h2 {
+            margin-bottom: 7px;
+            font-size: 17px;
+            letter-spacing: -0.02em;
+        }
+
+        .result-panel p {
+            margin-bottom: 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .result-panel.is-result {
+            justify-content: flex-start;
+        }
+
+        .result-pair {
+            margin-bottom: 12px !important;
+            color: var(--green-dark) !important;
+            font-size: 13px !important;
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        .notice {
+            display: flex;
+            align-items: flex-start;
+            gap: 11px;
+            margin-top: 20px;
+            padding: 13px 15px;
+            border: 1px solid #e8e4d7;
+            border-radius: 10px;
+            background: #fbfaf6;
+            color: #6d6754;
+            font-size: 12px;
+        }
+
+        .notice svg {
+            flex: 0 0 16px;
+            width: 16px;
+            height: 16px;
+            margin-top: 1px;
+            color: #a48a43;
+        }
+
+        .directory-section {
+            padding: 62px 0 78px;
+            scroll-margin-top: 30px;
+        }
+
+        .directory-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 24px;
+            margin-bottom: 20px;
+        }
+
+        .directory-top .eyebrow {
+            margin-bottom: 8px;
+        }
+
+        .directory-top h2 {
+            margin-bottom: 5px;
+            font-size: 25px;
+            letter-spacing: -0.04em;
+        }
+
+        .directory-top p {
+            margin-bottom: 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .directory-search {
+            width: min(100%, 300px);
+            display: flex;
+            gap: 8px;
+        }
+
+        .directory-search input {
+            height: 43px;
+            font-size: 13px;
+        }
+
+        .directory-search button {
+            flex: 0 0 44px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: #fff;
+            color: #52646c;
+            cursor: pointer;
+        }
+
+        .directory-search button:hover {
+            border-color: #bad8ca;
+            color: var(--green);
+        }
+
+        .directory-search button svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .directory-empty {
+            min-height: 176px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            border: 1px dashed #cfdcd5;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.56);
+            text-align: center;
+        }
+
+        .directory-empty-icon {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 10px;
+            border-radius: 12px;
+            background: #edf3ef;
+            color: #688477;
+        }
+
+        .directory-empty-icon svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .directory-empty h3 {
+            margin: 0 0 4px;
+            font-size: 15px;
+        }
+
+        .directory-empty p {
+            max-width: 370px;
+            margin: 0;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* ---- Added for the data-driven checker (Step 5) ---- */
+        .model-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 18px;
+            color: #344a53;
+            font-size: 13px;
+            font-weight: 650;
+        }
+
+        .model-row select {
+            height: 36px;
+            padding: 0 10px;
+            border: 1px solid #dbe5e0;
+            border-radius: 8px;
+            background: #fff;
+            color: var(--ink);
+            font: inherit;
+            font-weight: 500;
+        }
+
+        .check-button:disabled {
+            background: #9cbfb2;
+            cursor: wait;
+        }
+
+        .result-panel.is-warning .result-icon {
+            background: #fdf1e4;
+            color: #b4641c;
+        }
+
+        .result-panel.is-documented .result-icon {
+            background: #fbe9e9;
+            color: #b23b3b;
+        }
+
+        .result-score {
+            margin: 14px 0 4px !important;
+            color: var(--ink) !important;
+            font-size: 14px !important;
+        }
+
+        .result-score strong {
+            font-size: 26px;
+            letter-spacing: -0.03em;
+        }
+
+        .class-list {
+            display: grid;
+            gap: 8px;
+            margin: 14px 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .class-list li {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 9px 12px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: #fff;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .class-list li span:last-child {
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .result-note {
+            margin-top: 14px !important;
+            font-size: 12px !important;
+        }
+
+        .suggestions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 10px;
+        }
+
+        .chip {
+            padding: 5px 10px;
+            border: 1px solid #cfe3d9;
+            border-radius: 999px;
+            background: var(--green-pale);
+            color: var(--green-dark);
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .chip:hover {
+            border-color: var(--green);
+        }
+
+        .directory-count {
+            margin: 0 0 12px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .directory-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 8px;
+            max-height: 520px;
+            overflow-y: auto;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .directory-list button {
+            width: 100%;
+            height: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #fff;
+            color: var(--ink);
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .directory-list button:hover {
+            border-color: #bad8ca;
+        }
+
+        .directory-list .drug-name {
+            display: block;
+            font-size: 14px;
+            font-weight: 650;
+            overflow-wrap: anywhere;
+        }
+
+        .directory-list .drug-aliases {
+            display: block;
+            margin-top: 2px;
+            color: var(--muted);
+            font-size: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        /* ---- v2: medication list, all-class dropdown, drug profile ---- */
+        .extra-drugs {
+            display: grid;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .extra-field {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 44px;
+            gap: 8px;
+            align-items: end;
+        }
+
+        .icon-button {
+            height: 48px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: #fff;
+            color: #52646c;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .icon-button:hover {
+            border-color: #e0b4b4;
+            color: #b23b3b;
+        }
+
+        .add-drug {
+            margin-top: 12px;
+            padding: 0;
+            border: 0;
+            background: none;
+            color: var(--green);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .add-drug:hover {
+            color: var(--green-dark);
+            text-decoration: underline;
+        }
+
+        .add-drug:disabled {
+            color: #9aa8ad;
+            cursor: default;
+            text-decoration: none;
+        }
+
+        .score-details {
+            margin-top: 14px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .score-details summary {
+            padding: 10px 12px;
+            color: var(--green-dark);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .score-details-body {
+            padding: 0 12px 12px;
+        }
+
+        .score-details-body p {
+            margin: 0 0 10px !important;
+            font-size: 12px !important;
+        }
+
+        .score-list {
+            display: grid;
+            gap: 7px;
+            margin: 0 0 10px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .score-row {
+            display: grid;
+            grid-template-columns: 150px minmax(0, 1fr) 28px;
+            gap: 10px;
+            align-items: center;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .score-row.is-flagged {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        .score-bar {
+            position: relative;
+            height: 8px;
+            border-radius: 4px;
+            background: #edf1ef;
+        }
+
+        .score-bar::after {
+            position: absolute;
+            top: -3px;
+            bottom: -3px;
+            left: var(--threshold);
+            width: 2px;
+            background: #8a9a9d;
+            content: "";
+        }
+
+        .score-fill {
+            display: block;
+            height: 100%;
+            border-radius: 4px;
+            background: #a9c9bc;
+        }
+
+        .score-row.is-flagged .score-fill {
+            background: #d08a3c;
+        }
+
+        .score-value {
+            text-align: right;
+        }
+
+        .pair-list {
+            display: grid;
+            gap: 10px;
+            margin: 16px 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .pair-card {
+            padding: 12px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .pair-card-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .pair-card .pair-detail {
+            margin: 4px 0 0 !important;
+            font-size: 13px !important;
+        }
+
+        .pair-card .score-details {
+            margin-top: 10px;
+        }
+
+        .tag {
+            flex: 0 0 auto;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: #edf1ef;
+            color: #52646c;
+            font-size: 11px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .tag.is-documented {
+            background: #fbe9e9;
+            color: #b23b3b;
+        }
+
+        .tag.is-predicted {
+            background: #fdf1e4;
+            color: #a85a16;
+        }
+
+        .drug-profile {
+            margin-bottom: 22px;
+            padding: 24px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            scroll-margin-top: 20px;
+        }
+
+        .profile-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        .profile-head h3 {
+            margin: 0 0 2px;
+            font-size: 22px;
+            letter-spacing: -0.03em;
+        }
+
+        .profile-head p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .profile-actions {
+            display: flex;
+            gap: 8px;
+            flex: 0 0 auto;
+        }
+
+        .small-button {
+            height: 36px;
+            padding: 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #fff;
+            color: #344a53;
+            font-size: 13px;
+            font-weight: 650;
+            cursor: pointer;
+        }
+
+        .small-button.is-primary {
+            border-color: var(--green);
+            background: var(--green);
+            color: #fff;
+        }
+
+        .profile-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .profile-columns h4 {
+            margin: 0 0 4px;
+            font-size: 15px;
+        }
+
+        .profile-columns .profile-note {
+            margin: 0 0 10px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .profile-list {
+            display: grid;
+            gap: 6px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .profile-list button {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #fff;
+            color: var(--ink);
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .profile-list button:hover {
+            border-color: #bad8ca;
+        }
+
+        .profile-list .item-name {
+            display: block;
+            font-size: 14px;
+            font-weight: 650;
+        }
+
+        .profile-list .item-meta {
+            display: block;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .profile-more summary {
+            margin-top: 8px;
+            color: var(--green-dark);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .profile-more .profile-list {
+            margin-top: 8px;
+        }
+
+        @media (max-width: 760px) {
+            .profile-columns {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-head {
+                flex-direction: column;
+            }
+
+            .score-row {
+                grid-template-columns: 110px minmax(0, 1fr) 28px;
+            }
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        .site-footer {
+            padding: 20px;
+            border-top: 1px solid var(--line);
+            color: #77868b;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        @media (max-width: 760px) {
+            .site-header {
+                height: 66px;
+                padding: 0 22px;
+            }
+
+            .top-nav {
+                gap: 17px;
+            }
+
+            .top-nav a {
+                font-size: 12px;
+            }
+
+            main {
+                width: min(100% - 32px, 540px);
+            }
+
+            .hero {
+                padding: 48px 0 27px;
+            }
+
+            .hero-copy {
+                font-size: 14px;
+            }
+
+            .checker-card {
+                grid-template-columns: 1fr;
+            }
+
+            .checker-form {
+                padding: 25px 22px;
+            }
+
+            .result-panel {
+                min-height: 0;
+                padding: 24px 22px;
+                border-top: 1px solid var(--line);
+                border-left: 0;
+            }
+
+            .directory-section {
+                padding: 48px 0 58px;
+            }
+
+            .directory-top {
+                align-items: stretch;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .directory-search {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .brand {
+                gap: 8px;
+                font-size: 15px;
+            }
+
+            .brand-mark {
+                width: 32px;
+                height: 32px;
+            }
+
+            .top-nav {
+                gap: 12px;
+            }
+
+            .top-nav a {
+                font-size: 11px;
+            }
+
+            .drug-fields {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .plus-mark {
+                width: 100%;
+                height: 14px;
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="DDI Project home">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M8.2 4.8a4.8 4.8 0 0 0 0 9.6h2.1V4.8H8.2Z" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M15.8 19.2a4.8 4.8 0 0 0 0-9.6h-2.1v9.6h2.1Z" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="m9.5 13.1 5-2.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+            </span>
+            <span>DDI Project</span>
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+            <a href="#checker">Interaction checker</a>
+            <a href="#drug-directory">Drug directory</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <p class="eyebrow">Drug interaction reference</p>
+            <h1 id="page-title">Know how your medications work together.</h1>
+            <p class="hero-copy">Check a pair of drugs for potential interactions. Enter two medications below to get started.</p>
+        </section>
+
+        <section class="checker-card" id="checker" aria-label="Drug interaction checker">
+            <form class="checker-form" id="interaction-form">
+                <div class="card-heading">
+                    <h2>Check an interaction</h2>
+                    <p>Add two drugs to see their interaction status.</p>
+                </div>
+                <div class="model-row">
+                    <label for="model-select">Model</label>
+                    <select id="model-select"></select>
+                </div>
+                <div class="drug-fields">
+                    <div class="field">
+                        <label for="drug-one">First drug</label>
+                        <input id="drug-one" name="drugOne" type="text" placeholder="e.g. Warfarin" list="drug-options" autocomplete="off" required>
+                    </div>
+                    <span class="plus-mark" aria-hidden="true">+</span>
+                    <div class="field">
+                        <label for="drug-two">Second drug</label>
+                        <input id="drug-two" name="drugTwo" type="text" placeholder="e.g. Norvasc" list="drug-options" autocomplete="off" required>
+                    </div>
+                </div>
+                <div class="extra-drugs" id="extra-drugs"></div>
+                <button class="add-drug" id="add-drug" type="button">+ Add another drug</button>
+                <datalist id="drug-options"></datalist>
+                <button class="check-button" id="check-button" type="submit" disabled>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
+                        <path d="m16 16 4.4 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                    Check interaction
+                </button>
+                <div class="notice" role="note">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 3.5 21 20H3l9-16.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                        <path d="M12 9v4.5m0 3h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                    </svg>
+                    <span>This tool is for informational purposes only. It is not to be used for any diagnostic pruposes. Contract your healthcare provider for medical advice.</span>
+                </div>
+            </form>
+
+            <section class="result-panel" id="result-panel" aria-live="polite" aria-atomic="true">
+                <span class="result-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M8.2 4.8a4.8 4.8 0 0 0 0 9.6h2.1V4.8H8.2Z" stroke="currentColor" stroke-width="1.7"/>
+                        <path d="M15.8 19.2a4.8 4.8 0 0 0 0-9.6h-2.1v9.6h2.1Z" stroke="currentColor" stroke-width="1.7"/>
+                    </svg>
+                </span>
+                <h2 id="result-title">Your results will appear here</h2>
+                <p id="result-message">Loading the drug database…</p>
+                <div id="result-extra"></div>
+            </section>
+        </section>
+
+        <section class="directory-section" id="drug-directory" aria-labelledby="directory-title">
+            <div class="directory-top">
+                <div>
+                    <p class="eyebrow">Explore the database</p>
+                    <h2 id="directory-title">Drug directory</h2>
+                    <p>Browse drugs available in the interaction checker. Click a drug to see its interactions.</p>
+                </div>
+                <form class="directory-search" id="directory-form" role="search">
+                    <input id="directory-query" type="search" aria-label="Search the drug directory" placeholder="Search drugs">
+                    <button type="submit" aria-label="Search drugs">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
+                            <path d="m16 16 4.4 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+            <section class="drug-profile" id="drug-profile" aria-live="polite" hidden></section>
+            <div class="directory-empty" id="directory-empty" aria-live="polite">
+                <span class="directory-empty-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M8.2 4.8a4.8 4.8 0 0 0 0 9.6h2.1V4.8H8.2Z" stroke="currentColor" stroke-width="1.7"/>
+                        <path d="M15.8 19.2a4.8 4.8 0 0 0 0-9.6h-2.1v9.6h2.1Z" stroke="currentColor" stroke-width="1.7"/>
+                    </svg>
+                </span>
+                <h3 id="directory-empty-title">Loading drugs…</h3>
+                <p id="directory-empty-message">The drug directory appears once the data files have loaded.</p>
+            </div>
+            <p class="directory-count" id="directory-count" hidden></p>
+            <ul class="directory-list" id="directory-list" hidden></ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">DDI Project · Drug interaction information</footer>
+
+    <script>
+        // Configuration
+        const DATA_DIR = "json_category/graphSage/";
+
+        // One entry per model. To add the partner's model, copy the line and point
+        // "file" at his JSON.
+        const MODELS = [
+            { id: "graphsage", label: "GraphSAGE", file: "json_category/graphSage/ddi_graphsage.json" },
+            // { id: "catboost", label: "CatBoost", file: "json_category/catBoost/ddi_catboost.json" },
+        ];
+
+        const DISCLAIMER = "This does not mean the pair is safe: the model can miss interactions. " +
+            "Always check with a pharmacist or doctor.";
+
+        // page elements
+        const interactionForm = document.querySelector("#interaction-form");
+        const drugOneInput = document.querySelector("#drug-one");
+        const drugTwoInput = document.querySelector("#drug-two");
+        const checkButton = document.querySelector("#check-button");
+        const modelSelect = document.querySelector("#model-select");
+        const drugOptions = document.querySelector("#drug-options");
+        const resultPanel = document.querySelector("#result-panel");
+        const resultTitle = document.querySelector("#result-title");
+        const resultMessage = document.querySelector("#result-message");
+        const resultExtra = document.querySelector("#result-extra");
+        const directoryForm = document.querySelector("#directory-form");
+        const directoryQuery = document.querySelector("#directory-query");
+        const directoryEmpty = document.querySelector("#directory-empty");
+        const directoryEmptyTitle = document.querySelector("#directory-empty-title");
+        const directoryEmptyMessage = document.querySelector("#directory-empty-message");
+        const directoryCount = document.querySelector("#directory-count");
+        const directoryList = document.querySelector("#directory-list");
+        const extraDrugs = document.querySelector("#extra-drugs");
+        const addDrugButton = document.querySelector("#add-drug");
+        const drugProfile = document.querySelector("#drug-profile");
+
+        // State (filled in once the JSON files load)
+        let drugs = [];                 // drugs.json: index in this array = row = model row
+        let documented = {};            // "i-j" (i < j) -> list of true class names
+        const nameToRow = new Map();    // lower-case name or alias -> row
+        const modelCache = new Map();   // model id -> parsed model JSON (load each file once)
+        let model = null;               // the model JSON in use
+        let modelInfo = MODELS[0];      // its MODELS entry
+        let lastCheck = null;           // last checked drugs [{ row, typed, label }], re-shown when the model changes
+
+        // Helper functions
+        function el(tag, props = {}, ...children) {
+            const node = document.createElement(tag);
+            Object.assign(node, props);
+            node.append(...children);
+            return node;
+        }
+
+        // "  NORVASC " -> "norvasc", so typing is case- and space-insensitive.
+        function normalize(text) {
+            return text.trim().toLowerCase().replace(/\s+/g, " ");
+        }
+
+        async function loadJSON(path) {
+            const response = await fetch(path);
+            if (!response.ok) {
+                throw new Error(`${path}: HTTP ${response.status}`);
+            }
+            return response.json();
+        }
+
+        // Write a message into the result panel.
+        // tone: "" (neutral), "is-warning" (predicted) or "is-documented".
+        function showResult({ title, message, pair = "", tone = "", extra = [], isResult = true }) {
+            resultPanel.classList.toggle("is-result", isResult);
+            resultPanel.classList.remove("is-warning", "is-documented");
+            if (tone) {
+                resultPanel.classList.add(tone);
+            }
+
+            let pairLine = resultPanel.querySelector(".result-pair");
+            if (!pairLine) {
+                pairLine = el("p", { className: "result-pair" });
+                resultTitle.before(pairLine);
+            }
+            pairLine.textContent = pair;
+            pairLine.hidden = !pair;
+
+            resultTitle.textContent = title;
+            resultMessage.textContent = message;
+            resultExtra.replaceChildren(...extra);
+        }
+
+        // Drug name lookup
+        function buildNameIndex() {
+            drugs.forEach((drug, row) => {
+                for (const name of [drug.name, ...drug.aliases]) {
+                    nameToRow.set(normalize(name), row);
+                }
+            });
+        }
+
+        // Returns { row, exact } for a match, or { suggestions: [rows] } if none.
+        function findDrug(text) {
+            const query = normalize(text);
+            if (nameToRow.has(query)) {
+                return { row: nameToRow.get(query), exact: true };
+            }
+
+            // No exact match: look for names/aliases that contain what was typed.
+            const matches = new Set();
+            for (const [name, row] of nameToRow) {
+                if (name.includes(query)) {
+                    matches.add(row);
+                }
+            }
+            if (matches.size === 1) {
+                return { row: [...matches][0], exact: false };
+            }
+
+            // Several (or zero) candidates: suggest the closest ones. Rank 0 = the
+            // drug's name starts with the query, 1 = a brand/alias does, 2 = contains it.
+            const rank = (row) => {
+                if (normalize(drugs[row].name).startsWith(query)) return 0;
+                return drugs[row].aliases.some((alias) => normalize(alias).startsWith(query)) ? 1 : 2;
+            };
+            const suggestions = [...matches].sort((a, b) =>
+                rank(a) - rank(b) || drugs[a].name.length - drugs[b].name.length);
+            return { suggestions: suggestions.slice(0, 6) };
+        }
+
+        // Autocomplete list shared by both inputs. Brand names show the drug they map to.
+        function fillDatalist() {
+            const seen = new Set();
+            const options = [];
+            for (const drug of drugs) {
+                for (const name of [drug.name, ...drug.aliases]) {
+                    const key = normalize(name);
+                    if (seen.has(key)) {
+                        continue;
+                    }
+                    seen.add(key);
+                    const option = new Option(name);
+                    if (key !== normalize(drug.name)) {
+                        option.label = drug.name;
+                    }
+                    options.push(option);
+                }
+            }
+            drugOptions.replaceChildren(...options);
+        }
+
+
+        // Pairs are stored once i < j in upper-triangle order, so the pair's
+        // position is: rows above i hold i*n - i*(i+1)/2 pairs, then (j - i - 1).
+        function pairIndex(a, b) {
+            const i = Math.min(a, b);
+            const j = Math.max(a, b);
+            const n = drugs.length;
+            return i * n - (i * (i + 1)) / 2 + (j - i - 1);
+        }
+
+        // Returns { interaction, classes: [{ name, score }] } with scores 0-100.
+        function getScores(a, b) {
+            const start = pairIndex(a, b) * model.values_per_pair;
+            return {
+                interaction: model.scores[start],
+                classes: model.classes.map((name, k) => ({ name, score: model.scores[start + 1 + k] })),
+            };
+        }
+
+        // Catch a model file that doesn't match drugs.json (e.g. different drug order).
+        function checkModelFormat(candidate) {
+            const n = drugs.length;
+            const expected = (n * (n - 1) / 2) * candidate.values_per_pair;
+            if (candidate.n_drugs !== n || candidate.scores.length !== expected) {
+                throw new Error(`Model file has ${candidate.n_drugs} drugs / ${candidate.scores.length} scores; ` +
+                    `expected ${n} drugs / ${expected} scores.`);
+            }
+        }
+
+        // =====================================================================
+        // 7. Checking drugs: one pair, or every pair in a medication list
+        // =====================================================================
+        const MAX_DRUGS = 6;    // 6 drugs = 15 pairs; more gets hard to read
+
+        // All drug inputs in order: the two fixed ones, then any added ones.
+        function drugInputs() {
+            return [drugOneInput, drugTwoInput, ...extraDrugs.querySelectorAll("input")];
+        }
+
+        // "+ Add another drug": a new labelled input with a remove (×) button.
+        function addDrugField() {
+            const number = drugInputs().length + 1;
+            const id = `drug-extra-${Date.now()}`;
+            const input = el("input", { id, type: "text", placeholder: "e.g. Simvastatin", autocomplete: "off" });
+            input.setAttribute("list", "drug-options");
+            const field = el("div", { className: "extra-field" },
+                el("div", { className: "field" }, el("label", { htmlFor: id, textContent: `Drug ${number}` }), input),
+                el("button", {
+                    type: "button",
+                    className: "icon-button",
+                    textContent: "×",
+                    title: "Remove this drug",
+                    onclick: () => {
+                        field.remove();
+                        updateDrugFields();
+                    },
+                }));
+            field.querySelector("button").setAttribute("aria-label", "Remove this drug");
+            extraDrugs.append(field);
+            updateDrugFields();
+            input.focus();
+        }
+
+        // Renumber the added fields and stop at MAX_DRUGS.
+        function updateDrugFields() {
+            extraDrugs.querySelectorAll("label").forEach((label, k) => {
+                label.textContent = `Drug ${k + 3}`;
+            });
+            const count = drugInputs().length;
+            addDrugButton.disabled = count >= MAX_DRUGS;
+            addDrugButton.textContent = count >= MAX_DRUGS ? `Up to ${MAX_DRUGS} drugs` : "+ Add another drug";
+        }
+
+        function suggestionChips(rows, input) {
+            return el("div", { className: "suggestions" }, ...rows.map((row) =>
+                el("button", {
+                    type: "button",
+                    className: "chip",
+                    textContent: drugs[row].name,
+                    onclick: () => {
+                        input.value = drugs[row].name;
+                        interactionForm.requestSubmit();
+                    },
+                })
+            ));
+        }
+
+        // "Norvasc" -> "Norvasc (Amlodipine)" so the user sees which drug was used.
+        function pairLabel(typed, row, exact) {
+            const name = drugs[row].name;
+            return exact && normalize(typed) !== normalize(name) ? `${typed.trim()} (${name})` : name;
+        }
+
+        // Resolve every filled-in input to a drug row, then show the result.
+        function checkDrugs() {
+            const inputs = drugInputs().filter((input) => input.value.trim());
+            const found = [];
+            for (const input of inputs) {
+                const match = findDrug(input.value);
+                if (match.row === undefined) {
+                    const hasSuggestions = match.suggestions.length > 0;
+                    showResult({
+                        title: "Drug not found",
+                        message: `We couldn't find "${input.value.trim()}" in the database.` +
+                            (hasSuggestions ? " Did you mean:" : " Try the drug directory below."),
+                        extra: hasSuggestions ? [suggestionChips(match.suggestions, input)] : [],
+                    });
+                    return;
+                }
+                found.push({ row: match.row, typed: input.value.trim(), label: pairLabel(input.value, match.row, match.exact) });
+            }
+
+            // The same drug twice (also brand + generic, e.g. Norvasc + Amlodipine).
+            for (let x = 0; x < found.length; x++) {
+                for (let y = x + 1; y < found.length; y++) {
+                    if (found[x].row === found[y].row) {
+                        showResult({
+                            title: "Pick different drugs",
+                            message: normalize(found[x].typed) === normalize(found[y].typed)
+                                ? `You entered "${found[x].typed}" twice.`
+                                : `"${found[x].typed}" and "${found[y].typed}" are the same drug (${drugs[found[x].row].name}) in our database.`,
+                        });
+                        return;
+                    }
+                }
+            }
+
+            lastCheck = found;
+            showCheckResult();
+        }
+
+        // Everything the page needs to know about one pair.
+        // status: "documented" (in the FDA label data), "predicted" (a class >= threshold) or "none".
+        function pairStatus(a, b) {
+            const key = `${Math.min(a, b)}-${Math.max(a, b)}`;
+            const scores = getScores(a, b);
+            const flagged = scores.classes
+                .filter((c) => c.score >= model.threshold)
+                .sort((x, y) => y.score - x.score);
+            const documentedClasses = documented[key];   // undefined when not documented
+            const status = documentedClasses ? "documented" : flagged.length ? "predicted" : "none";
+            return { status, documentedClasses, scores, flagged };
+        }
+
+        // The collapsible "all 7 interaction types" list: one bar per class,
+        // with a line at the threshold. Classes at or above it are highlighted.
+        function scoreDetails(info) {
+            const threshold = model.threshold;
+            const list = el("ul", { className: "score-list" }, ...info.scores.classes.map((c) => {
+                const fill = el("span", { className: "score-fill" });
+                fill.style.width = `${c.score}%`;
+                return el("li", { className: c.score >= threshold ? "score-row is-flagged" : "score-row" },
+                    el("span", { textContent: c.name }),
+                    el("span", { className: "score-bar" }, fill),
+                    el("span", { className: "score-value", textContent: c.score }));
+            }));
+            list.style.setProperty("--threshold", `${threshold}%`);
+
+            const note = info.status === "documented"
+                ? "Most documented pairs were used to train the model, so high scores here are expected; they don't measure accuracy."
+                : `The line marks ${threshold}: types at or above it are shown as possible interactions.`;
+
+            return el("details", { className: "score-details" },
+                el("summary", {
+                    textContent: info.status === "documented"
+                        ? `Show the ${modelInfo.label} model's scores`
+                        : "Show all 7 interaction types",
+                }),
+                el("div", { className: "score-details-body" },
+                    el("p", { textContent: `Interaction risk score: ${info.scores.interaction} / 100` }),
+                    list,
+                    el("p", { textContent: note })));
+        }
+
+        function showCheckResult() {
+            if (lastCheck.length === 2) {
+                showSinglePair(lastCheck[0], lastCheck[1]);
+            } else {
+                showMedicationList(lastCheck);
+            }
+        }
+
+        // ---- Two drugs: the main result (unchanged) + the dropdown ----
+        function showSinglePair(one, two) {
+            const pair = `${one.label} + ${two.label}`;
+            const info = pairStatus(one.row, two.row);
+
+            if (info.status === "documented") {
+                const classes = info.documentedClasses;
+                showResult({
+                    pair,
+                    tone: "is-documented",
+                    title: "Documented interaction",
+                    message: "This pair is listed as interacting in the FDA drug label (DailyMed) data.",
+                    extra: [
+                        el("ul", { className: "class-list" }, ...(classes.length
+                            ? classes.map((name) => el("li", {}, el("span", { textContent: name })))
+                            : [el("li", {}, el("span", { textContent: "Type outside our 7 categories (e.g. allergy)" }))])),
+                        el("p", { className: "result-note", textContent: "Source: documented label data, not a model prediction." }),
+                        scoreDetails(info),
+                    ],
+                });
+            } else if (info.status === "predicted") {
+                showResult({
+                    pair,
+                    tone: "is-warning",
+                    title: "Possible interaction predicted",
+                    message: `Not found in the FDA label data. The ${modelInfo.label} model flags these interaction types:`,
+                    extra: [
+                        el("p", { className: "result-score" },
+                            "Interaction risk score ", el("strong", { textContent: info.scores.interaction }), " / 100"),
+                        el("ul", { className: "class-list" }, ...info.flagged.map((c) =>
+                            el("li", {},
+                                el("span", { textContent: c.name }),
+                                el("span", { textContent: `risk score ${c.score}` }))
+                        )),
+                        scoreDetails(info),
+                        el("p", {
+                            className: "result-note",
+                            textContent: `Risk scores (0–100) rank pairs; they are not the chance of an interaction. ` +
+                                `Types are shown at a risk score of ${model.threshold} or higher. ${DISCLAIMER}`,
+                        }),
+                    ],
+                });
+            } else {
+                showResult({
+                    pair,
+                    title: "No interaction predicted",
+                    message: `Not found in the FDA label data, and no interaction type reaches a risk score of ${model.threshold} ` +
+                        `in the ${modelInfo.label} model.`,
+                    extra: [
+                        scoreDetails(info),
+                        el("p", { className: "result-note", textContent: DISCLAIMER }),
+                    ],
+                });
+            }
+        }
+
+        // ---- Three or more drugs: every pair, riskiest first ----
+        function showMedicationList(found) {
+            const pairs = [];
+            for (let x = 0; x < found.length; x++) {
+                for (let y = x + 1; y < found.length; y++) {
+                    pairs.push({ one: found[x], two: found[y], info: pairStatus(found[x].row, found[y].row) });
+                }
+            }
+
+            // Documented first, then predicted, then none; within a group, higher risk score first.
+            const order = { documented: 0, predicted: 1, none: 2 };
+            pairs.sort((p, q) => order[p.info.status] - order[q.info.status] ||
+                q.info.scores.interaction - p.info.scores.interaction);
+
+            const count = (status) => pairs.filter((p) => p.info.status === status).length;
+            const nDocumented = count("documented");
+            const nPredicted = count("predicted");
+            const nNone = count("none");
+            const tagText = { documented: "Documented", predicted: "Predicted", none: "No interaction predicted" };
+
+            const cards = pairs.map(({ one, two, info }) => {
+                let detail;
+                if (info.status === "documented") {
+                    detail = info.documentedClasses.length
+                        ? info.documentedClasses.join(", ")
+                        : "Type outside our 7 categories (e.g. allergy)";
+                } else if (info.status === "predicted") {
+                    detail = `Interaction risk score ${info.scores.interaction} · ` +
+                        info.flagged.map((c) => `${c.name} ${c.score}`).join(", ");
+                } else {
+                    detail = `No type reaches ${model.threshold}`;
+                }
+                return el("li", { className: "pair-card" },
+                    el("div", { className: "pair-card-head" },
+                        el("span", { textContent: `${one.label} + ${two.label}` }),
+                        el("span", { className: `tag is-${info.status}`, textContent: tagText[info.status] })),
+                    el("p", { className: "pair-detail", textContent: detail }),
+                    scoreDetails(info));
+            });
+
+            showResult({
+                pair: found.map((f) => f.label).join(" + "),
+                tone: nDocumented ? "is-documented" : nPredicted ? "is-warning" : "",
+                title: `${found.length} drugs · ${pairs.length} pairs checked`,
+                message: `${nDocumented} documented, ${nPredicted} predicted, ${nNone} with no interaction predicted.`,
+                extra: [
+                    el("ul", { className: "pair-list" }, ...cards),
+                    el("p", {
+                        className: "result-note",
+                        textContent: `Documented = FDA label data. Predicted = ${modelInfo.label} risk score of ${model.threshold} ` +
+                            `or higher (risk scores rank pairs; they are not chances). ${DISCLAIMER}`,
+                    }),
+                ],
+            });
+        }
+
+        interactionForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            if (!model || drugInputs().filter((input) => input.value.trim()).length < 2) {
+                return;
+            }
+            checkDrugs();
+        });
+
+        addDrugButton.addEventListener("click", addDrugField);
+
+        // Switching models: load its file once, then redo the last check and profile.
+        modelSelect.addEventListener("change", async () => {
+            const chosen = MODELS.find((m) => m.id === modelSelect.value);
+            checkButton.disabled = true;
+            showResult({ title: `Loading ${chosen.label}…`, message: "Loading the model's scores.", isResult: false });
+            try {
+                const loaded = await loadModel(chosen);
+                checkModelFormat(loaded);
+                model = loaded;
+                modelInfo = chosen;
+                if (lastCheck) {
+                    showCheckResult();
+                } else {
+                    showResult({ title: "Your results will appear here", message: "Enter two drugs to check their interaction.", isResult: false });
+                }
+                if (profileRow !== null) {
+                    showProfile(profileRow, false);
+                }
+            } catch (error) {
+                console.error(error);
+                showResult({ tone: "is-warning", title: `Couldn't load ${chosen.label}`, message: error.message });
+            } finally {
+                checkButton.disabled = false;
+            }
+        });
+
+        async function loadModel(entry) {
+            if (!modelCache.has(entry.id)) {
+                modelCache.set(entry.id, await loadJSON(entry.file));
+            }
+            return modelCache.get(entry.id);
+        }
+
+       
+        // 8. Drug directory and drug profile
+        
+        let sortedRows = [];        // rows in alphabetical order of display name
+        let documentedByRow = [];   
+        let profileRow = null;      
+
+        function byName(a, b) {
+            return drugs[a].name.localeCompare(drugs[b].name, undefined, { sensitivity: "base", ignorePunctuation: true });
+        }
+
+        // documented.json is keyed by pair; the profile needs "all partners of one drug".
+        function buildDocumentedIndex() {
+            documentedByRow = drugs.map(() => []);
+            for (const [key, classes] of Object.entries(documented)) {
+                const [i, j] = key.split("-").map(Number);
+                documentedByRow[i].push({ other: j, classes });
+                documentedByRow[j].push({ other: i, classes });
+            }
+            documentedByRow.forEach((list) => list.sort((p, q) => byName(p.other, q.other)));
+        }
+
+        // The drug's undocumented partners with the highest interaction risk score,
+        function topPredicted(row, count = 10) {
+            const partners = [];
+            for (let other = 0; other < drugs.length; other++) {
+                if (other === row || `${Math.min(row, other)}-${Math.max(row, other)}` in documented) {
+                    continue;
+                }
+                partners.push({ other, info: pairStatus(row, other) });
+            }
+            partners.sort((p, q) => q.info.scores.interaction - p.info.scores.interaction ||
+                Math.max(...q.info.scores.classes.map((c) => c.score)) - Math.max(...p.info.scores.classes.map((c) => c.score)));
+            return {
+                top: partners.slice(0, count),
+                flaggedCount: partners.filter((p) => p.info.status === "predicted").length,
+            };
+        }
+
+        // Put a pair from bank into the checker and run it.
+        function checkPairFromProfile(row, other) {
+            extraDrugs.replaceChildren();
+            updateDrugFields();
+            drugOneInput.value = drugs[row].name;
+            drugTwoInput.value = drugs[other].name;
+            interactionForm.requestSubmit();
+            document.querySelector("#checker").scrollIntoView();
+        }
+
+        function profileItem(row, other, meta) {
+            return el("li", {}, el("button", {
+                type: "button",
+                title: "Check this pair",
+                onclick: () => checkPairFromProfile(row, other),
+            },
+                el("span", { className: "item-name", textContent: drugs[other].name }),
+                el("span", { className: "item-meta", textContent: meta })));
+        }
+
+        function showProfile(row, scroll = true) {
+            profileRow = row;
+            const drug = drugs[row];
+            const nameKey = normalize(drug.name);
+            const aliases = [...new Set(drug.aliases.filter((alias) => normalize(alias) !== nameKey))];
+
+            // Documented partners main first 10 shown, the rest behind "Show all".
+            const docs = documentedByRow[row];
+            const docItem = (d) => profileItem(row, d.other, d.classes.length ? d.classes.join(", ") : "Type outside our 7 categories");
+            const docBlock = [el("ul", { className: "profile-list" }, ...docs.slice(0, 10).map(docItem))];
+            if (docs.length > 10) {
+                docBlock.push(el("details", { className: "profile-more" },
+                    el("summary", { textContent: `Show ${docs.length - 10} more` }),
+                    el("ul", { className: "profile-list" }, ...docs.slice(10).map(docItem))));
+            }
+
+           
+            const { top, flaggedCount } = topPredicted(row);
+            const predicted = top.map(({ other, info }) => profileItem(row, other,
+                `Interaction risk score ${info.scores.interaction}` +
+                (info.flagged.length ? ` · ${info.flagged.map((c) => `${c.name} ${c.score}`).join(", ")}` : "")));
+
+            drugProfile.replaceChildren(
+                el("div", { className: "profile-head" },
+                    el("div", {},
+                        el("h3", { textContent: drug.name }),
+                        el("p", { textContent: aliases.length ? `Also known as: ${aliases.join(", ")}` : "No other names in the data." })),
+                    el("div", { className: "profile-actions" },
+                        el("button", { type: "button", className: "small-button is-primary", textContent: "Add to checker", onclick: () => addToChecker(drug.name) }),
+                        el("button", { type: "button", className: "small-button", textContent: "Close", onclick: closeProfile }))),
+                el("div", { className: "profile-columns" },
+                    el("div", {},
+                        el("h4", { textContent: `Documented interactions (${docs.length})` }),
+                        el("p", { className: "profile-note", textContent: "From the FDA drug label (DailyMed) data. Click one to check the pair." }),
+                        ...docBlock),
+                    el("div", {},
+                        el("h4", { textContent: "Highest predicted risk, not documented" }),
+                        el("p", {
+                            className: "profile-note",
+                            textContent: `${modelInfo.label} model: ${flaggedCount.toLocaleString()} undocumented partners have an interaction type ` +
+                                `at ${model.threshold} or higher; these are the 10 with the highest interaction risk score (ties shown in no particular order). ` +
+                                "Model hypotheses, not confirmed interactions.",
+                        }),
+                        el("ul", { className: "profile-list" }, ...predicted))));
+            drugProfile.hidden = false;
+            if (scroll) {
+                drugProfile.scrollIntoView();
+            }
+        }
+
+        function closeProfile() {
+            profileRow = null;
+            drugProfile.hidden = true;
+        }
+
+        function renderDirectory(text) {
+            const query = normalize(text);
+            const rows = sortedRows.filter((row) => !query ||
+                [drugs[row].name, ...drugs[row].aliases].some((name) => normalize(name).includes(query)));
+
+            directoryList.replaceChildren(...rows.map((row) => {
+                const drug = drugs[row];
+                const nameKey = normalize(drug.name);
+                const others = [...new Set(drug.aliases.filter((alias) => normalize(alias) !== nameKey))];
+                const aliasText = others.length > 4
+                    ? `${others.slice(0, 4).join(", ")} +${others.length - 4} more`
+                    : others.join(", ");
+                return el("li", {}, el("button", {
+                    type: "button",
+                    title: "See this drug's interactions",
+                    onclick: () => showProfile(row),
+                },
+                    el("span", { className: "drug-name", textContent: drug.name }),
+                    ...(aliasText ? [el("span", { className: "drug-aliases", textContent: aliasText })] : [])));
+            }));
+
+            const total = drugs.length.toLocaleString();
+            directoryCount.textContent = query
+                ? `Showing ${rows.length.toLocaleString()} of ${total} drugs matching "${text.trim()}".`
+                : `${total} drugs.`;
+            directoryCount.hidden = false;
+            directoryList.hidden = rows.length === 0;
+            directoryEmpty.hidden = rows.length > 0;
+            if (rows.length === 0) {
+                directoryEmptyTitle.textContent = "No matching drugs";
+                directoryEmptyMessage.textContent = `No drug name or brand name contains "${text.trim()}".`;
+            }
+        }
+
+        // Fill the first empty checker field (or the last one) and jump up.
+        function addToChecker(name) {
+            const inputs = drugInputs();
+            const input = inputs.find((field) => !field.value.trim()) || inputs[inputs.length - 1];
+            input.value = name;
+            document.querySelector("#checker").scrollIntoView();
+            input.focus();
+        }
+
+        directoryForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            renderDirectory(directoryQuery.value);
+        });
+        directoryQuery.addEventListener("input", () => renderDirectory(directoryQuery.value));
+
+        // =====================================================================
+        // 9. Start-up: load the three JSON files in parallel
+        // =====================================================================
+        async function init() {
+            for (const entry of MODELS) {
+                modelSelect.add(new Option(entry.label, entry.id));
+            }
+            try {
+                const [drugFile, documentedFile, firstModel] = await Promise.all([
+                    loadJSON(DATA_DIR + "drugs.json"),
+                    loadJSON(DATA_DIR + "documented.json"),
+                    loadModel(MODELS[0]),
+                ]);
+                drugs = drugFile.drugs;
+                documented = documentedFile.pairs;
+                checkModelFormat(firstModel);
+                model = firstModel;
+
+                buildNameIndex();
+                fillDatalist();
+                buildDocumentedIndex();
+                sortedRows = drugs.map((_, row) => row).sort(byName);
+                renderDirectory("");
+
+                checkButton.disabled = false;
+                showResult({
+                    title: "Your results will appear here",
+                    message: "Enter two drugs (generic or brand names) to check their interaction.",
+                    isResult: false,
+                });
+            } catch (error) {
+                console.error(error);
+                showResult({
+                    tone: "is-warning",
+                    title: "Couldn't load the drug data",
+                    message: "Open this page through a local server: in the FrontEnd folder run " +
+                        "\"python -m http.server\", then go to http://localhost:8000/DDIcheckerhomepage.html. " +
+                        `(Details: ${error.message})`,
+                });
+                directoryEmptyTitle.textContent = "Drug data not loaded";
+                directoryEmptyMessage.textContent = "See the message in the checker above.";
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>

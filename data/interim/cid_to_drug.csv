@@ -1,0 +1,1686 @@
+cid,cid_title,drug_id,rule,flag,in_isomer_group
+119,Gamma-Aminobutyric Acid,119,self,,False
+175,Acetate,175,counter_ion_kept,,False
+197,"Adenosine 5'-(trihydrogen pyrophosphate), sodium salt (1:3)",197,self,,False
+222,Ammonia,222,no_parent_kept,,False
+305,Choline,305,self,,False
+311,Citric Acid,311,self,,False
+323,Coumarin,323,self,,False
+338,Salicylic Acid,338,self,,False
+444,Bupropion,444,self,,False
+612,Lactic Acid,612,self,,False
+681,Dopamine,681,self,,False
+727,Hexachlorocyclohexane,727,self,,False
+750,Glycine,750,self,,False
+774,Histamine,774,self,,False
+795,Imidazole,795,self,,False
+807,Iodine,807,no_parent_kept,,False
+888,Magnesium Cation,888,no_parent_kept,,False
+936,Nicotinamide,936,self,,False
+938,Nicotinic Acid,938,self,,False
+943,Nitrate,943,no_parent_kept,,False
+946,Nitrite,946,no_parent_kept,,False
+948,Nitrous Oxide,948,no_parent_kept,,False
+1030,Propylene Glycol,1030,self,,False
+1046,Pyrazinamide,1046,self,,False
+1054,Pyridoxine,1054,self,,False
+1061,Phosphate,1061,no_parent_kept,,False
+1117,Sulfate Ion,1117,no_parent_kept,,False
+1130,Thiamine,1130,self,,False
+1175,Uric Acid,1175,self,,False
+1176,Urea,1176,self,,False
+1188,Xanthine,1188,self,,False
+1254,Menthol,1254,self,,False
+1355,1-(3-Chlorophenyl)piperazine,1355,self,,False
+1727,4-Aminopyridine,1727,self,,False
+1775,Phenytoin,1775,self,,False
+1935,Tacrine,1935,self,,False
+1978,Acebutolol,1978,self,,False
+1983,Acetaminophen,1983,self,,False
+1986,Acetazolamide,1986,self,,False
+2082,Albendazole,2082,self,,False
+2083,Salbutamol,2083,self,,True
+2092,Alfuzosin,2092,self,,False
+2099,Alosetron,2099,self,,False
+2116,DL-alpha-Tocopherol,2116,self,,True
+2118,Alprazolam,2118,self,,False
+2123,Altretamine,2123,self,,False
+2130,Amantadine,2130,self,,False
+2140,Diatrizoate,2140,self,,False
+2145,Aminoglutethimide,2145,self,,False
+2148,p-Aminohippuric acid,2148,self,,False
+2153,Theophylline,2153,self,,False
+2157,Amiodarone,2157,self,,False
+2159,Amisulpride,2159,self,,False
+2160,Amitriptyline,2160,self,,False
+2162,Amlodipine,2162,self,,True
+2164,Amobarbital,2164,self,,False
+2170,Amoxapine,2170,self,,False
+2187,Anastrozole,2187,self,,False
+2206,Antipyrine,2206,self,,False
+2216,Apraclonidine,2216,self,,False
+2244,Aspirin,2244,self,,False
+2247,Astemizole,2247,self,,False
+2249,Atenolol,2249,self,,False
+2265,Azathioprine,2265,self,,False
+2267,Azelastine,2267,self,,False
+2284,Baclofen,2284,self,,False
+2315,Bendroflumethiazide,2315,self,,False
+2337,Benzocaine,2337,self,,False
+2351,Bepridil,2351,self,,False
+2375,Bicalutamide,2375,self,,False
+2405,Bisoprolol,2405,self,,False
+2435,Brimonidine,2435,self,,False
+2471,Bumetanide,2471,self,,False
+2474,Bupivacaine (USAN:INN:BAN),2474,self,,False
+2477,Buspirone,2477,self,,False
+2478,Busulfan,2478,self,,False
+2479,Butabarbital,2479,self,,False
+2481,Butalbital,2481,self,,False
+2520,Verapamil,2520,self,,False
+2537,Camphor,2537,self,,False
+2540,Candesartan Cilexetil,2540,self,,False
+2541,Candesartan,2541,self,,False
+2554,Carbamazepine,2554,self,,False
+2576,Carisoprodol,2576,self,,False
+2578,Carmustine,2578,self,,False
+2585,Carvedilol,2585,self,,False
+2662,Celecoxib,2662,self,,False
+2678,Cetirizine,2678,self,,True
+2707,Chloral Hydrate,2707,self,,False
+2712,"7-Chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4H-1,4-benzodiazepin-4-ol",2712,self,,False
+2719,Chloroquine,2719,self,,False
+2720,Chlorothiazide,2720,self,,False
+2725,(+-)-Chlorpheniramine,2725,self,,False
+2726,Chlorpromazine,2726,self,,False
+2727,Chlorpropamide,2727,self,,False
+2732,Chlorthalidone,2732,self,,False
+2754,Cilostazol,2754,self,,False
+2756,Cimetidine,2756,self,,False
+2764,Ciprofloxacin,2764,self,,False
+2771,Citalopram,2771,self,,True
+2784,Clidinium,2784,self,,False
+2789,Clobazam,2789,self,,False
+2796,Clofibrate,2796,self,,False
+2801,Clomipramine,2801,self,,False
+2802,Clonazepam,2802,self,,False
+2803,Clonidine,2803,self,,False
+2809,Clorazepate,2809,self,,False
+2812,Clotrimazole,2812,self,,False
+2895,Cyclobenzaprine,2895,self,,False
+2907,Cyclophosphamide,2907,self,,False
+2955,Dapsone,2955,self,,False
+2966,Debrisoquine,2966,self,,False
+2995,Desipramine,2995,self,,False
+2997,Nordiazepam,2997,self,,False
+3007,Amphetamine,3007,self,,True
+3009,Eflornithine,3009,self,,False
+3016,Diazepam,3016,self,,False
+3019,Diazoxide,3019,self,,False
+3033,Diclofenac,3033,self,,False
+3038,Dichlorphenamide,3038,self,,False
+3059,Diflunisal,3059,self,,False
+3080,Dimercaprol,3080,self,,False
+3108,Dipyridamole,3108,self,,False
+3114,Disopyramide,3114,self,,False
+3117,Disulfiram,3117,self,,False
+3121,Valproic Acid,3121,self,,False
+3152,Donepezil,3152,self,,False
+3156,Doxapram,3156,self,,False
+3157,Doxazosin,3157,self,,False
+3158,Doxepin,3158,self,,True
+3168,Droperidol,3168,self,,False
+3198,Econazole,3198,self,,False
+3202,Edrophonium,3202,self,,False
+3226,Enflurane,3226,self,,False
+3229,Enoxacin,3229,self,,False
+3261,Estazolam,3261,self,,False
+3278,Ethacrynic Acid,3278,self,,False
+3291,Ethosuximide,3291,self,,False
+3308,Etodolac,3308,self,,False
+3331,Felbamate,3331,self,,False
+3333,Felodipine,3333,self,,False
+3337,Fenfluramine,3337,self,,False
+3339,Fenofibrate,3339,self,,False
+3342,Fenoprofen,3342,self,,False
+3345,Fentanyl,3345,self,,False
+3348,Fexofenadine,3348,self,,False
+3356,Flecainide,3356,self,,False
+3365,Fluconazole,3365,self,,False
+3366,Flucytosine,3366,self,,False
+3373,Flumazenil,3373,self,,False
+3385,5-Fluorouracil,3385,self,,False
+3386,Fluoxetine,3386,self,,False
+3393,Flurazepam,3393,self,,False
+3394,Flurbiprofen,3394,self,,False
+3397,Flutamide,3397,self,,False
+3410,Formoterol,3410,self,,True
+3415,Foscarnet,3415,self,,False
+3440,Furosemide,3440,self,,False
+3446,Gabapentin,3446,self,,False
+3463,Gemfibrozil,3463,self,,False
+3467,Gentamicin,3467,self,,False
+3476,"1H-Pyrrole-1-carboxamide, 3-ethyl-2,5-dihydro-4-methyl-N-2-4-(trans-4-methylcyclohexyl)aminocarbonylaminosulfonylphenylethyl-2-oxo-",3476,self,,False
+3478,Glipizide,3478,self,,False
+3487,Glutethimide,3487,self,,False
+3488,Glibenclamide,3488,self,,False
+3516,Guaifenesin,3516,self,,False
+3518,Guanethidine,3518,self,,False
+3519,Guanfacine,3519,self,,False
+3559,Haloperidol,3559,self,,False
+3562,Halothane,3562,self,,False
+3639,Hydrochlorothiazide,3639,self,,False
+3647,Hydroflumethiazide,3647,self,,False
+3652,Hydroxychloroquine,3652,self,,False
+3657,Hydroxyurea,3657,self,,False
+3672,"Ibuprofen, (+-)-",3672,self,,False
+3675,Phenelzine,3675,self,,False
+3676,Lidocaine,3676,self,,False
+3690,Ifosfamide,3690,self,,False
+3696,Imipramine,3696,self,,False
+3715,Indomethacin,3715,self,,False
+3736,Iopromide,3736,self,,False
+3749,Irbesartan,3749,self,,False
+3759,Isocarboxazid,3759,self,,False
+3763,Isoflurane,3763,self,,False
+3767,Isoniazid,3767,self,,False
+3779,Isoproterenol,3779,self,,False
+3784,Isradipine,3784,self,,False
+3821,Ketamine,3821,self,,True
+3825,Ketoprofen,3825,self,,False
+3826,Ketorolac,3826,self,,False
+3869,Labetalol,3869,self,,False
+3878,Lamotrigine,3878,self,,False
+3883,Lansoprazole,3883,self,,True
+3893,Lauric Acid,3893,self,,False
+3899,Leflunomide,3899,self,,False
+3902,Letrozole,3902,self,,False
+3948,Lomefloxacin,3948,self,,False
+3955,Loperamide,3955,self,,False
+3957,Loratadine,3957,self,,False
+3958,Lorazepam,3958,self,,False
+3961,Losartan,3961,self,,False
+3964,Loxapine,3964,self,,False
+4011,Maprotiline,4011,self,,False
+4030,Mebendazole,4030,self,,False
+4034,Meclizine,4034,self,,False
+4037,Meclofenamic Acid,4037,self,,False
+4038,Meclofenamate Sodium,4037,salt_parent,,False
+4044,Mefenamic Acid,4044,self,,False
+4046,Mefloquine,40692,isomer_merged,,True
+4054,Memantine,4054,self,,False
+4058,Meperidine,4058,self,,False
+4062,Mepivacaine,4062,self,,False
+4064,Meprobamate,4064,self,,False
+4075,5-Aminosalicylic Acid,4075,self,,False
+4078,Mesoridazine,4078,self,,False
+4091,Metformin,4091,self,,False
+4095,Methadone,4095,self,,False
+4096,Methamidophos,4096,self,,False
+4100,Methazolamide,4100,self,,False
+4101,Hexamethylenetetramine,4101,self,,False
+4107,Methocarbamol,4107,self,,False
+4114,8-Methoxypsoralen,4114,self,,False
+4158,Methylphenidate,4158,self,,True
+4168,Metoclopramide,4168,self,,False
+4170,Metolazone,4170,self,,False
+4171,Metoprolol,4171,self,,False
+4173,Metronidazole,4173,self,,False
+4178,Mexiletine,4178,self,,False
+4189,Miconazole,4189,self,,False
+4192,Midazolam,4192,self,,False
+4195,Midodrine,4195,self,,False
+4205,Mirtazapine,4205,self,,False
+4211,Mitotane,4211,self,,False
+4212,Mitoxantrone,4212,self,,False
+4235,Moclobemide,4235,self,,False
+4236,Modafinil,4236,self,,True
+4409,Nabumetone,4409,self,,False
+4421,Nalidixic Acid,4421,self,,False
+4440,Naratriptan,4440,self,,False
+4449,Nefazodone,4449,self,,False
+4463,Nevirapine,4463,self,,False
+4474,Nicardipine,4474,self,,False
+4485,Nifedipine,4485,self,,False
+4493,Nilutamide,4493,self,,False
+4497,Nimodipine,4497,self,,False
+4499,Nisoldipine,4499,self,,False
+4510,Nitroglycerin,4510,self,,False
+4513,Nizatidine,4513,self,,False
+4539,Norfloxacin,4539,self,,False
+4543,Nortriptyline,4543,self,,False
+4583,Ofloxacin,4583,self,,True
+4594,Omeprazole,4594,self,,True
+4595,Ondansetron,4595,self,,False
+4614,Oxaprozin,4614,self,,False
+4616,Oxazepam,4616,self,,False
+4634,Oxybutynin,4634,self,,False
+4636,Oxymetazoline,4636,self,,False
+4649,4-Aminosalicylic Acid,4649,self,,False
+4674,Pamidronic Acid,4674,self,,False
+4679,Pantoprazole,4679,self,,False
+4680,Papaverine,4680,self,,False
+4735,Pentamidine,4735,self,,False
+4737,Pentobarbital,4737,self,,False
+4740,Pentoxifylline,4740,self,,False
+4748,Perphenazine,4748,self,,False
+4763,Phenobarbital,4763,self,,False
+4768,Phenoxybenzamine,4768,self,,False
+4771,Phentermine,4771,self,,False
+4781,Phenylbutazone,4781,self,,False
+4810,Moxonidine,4810,self,,False
+4828,Pindolol,4828,self,,False
+4829,Pioglitazone,4829,self,,False
+4873,Potassium Chloride,4873,no_parent_kept,,False
+4875,Potassium Iodide,4875,no_parent_kept,,False
+4891,Praziquantel,4891,self,,False
+4893,Prazosin,4893,self,,False
+4906,Prilocaine,4906,self,,False
+4908,Primaquine,4908,self,,False
+4909,Primidone,4909,self,,False
+4911,Probenecid,4911,self,,False
+4912,Probucol,4912,self,,False
+4913,Procainamide,4913,self,,False
+4914,Procaine,4914,self,,False
+4919,Procyclidine,4919,self,,False
+4927,Promethazine,4927,self,,False
+4932,Propafenone,4932,self,,False
+4934,Propantheline,4934,self,,False
+4943,Propofol,4943,self,,False
+4946,Propranolol,4946,self,,False
+4976,Protriptyline,4976,self,,False
+4991,Pyridostigmine,4991,self,,False
+4993,Pyrimethamine,4993,self,,False
+5002,Quetiapine,5002,self,,False
+5029,Rabeprazole,5029,self,,False
+5035,Raloxifene,5035,self,,False
+5071,Rimantadine,5071,self,,False
+5073,Risperidone,5073,self,,False
+5078,Rizatriptan,5078,self,,False
+5090,Rofecoxib,5090,self,,False
+5095,Ropinirole,5095,self,,False
+5152,Salmeterol,5152,self,,False
+5161,Salsalate,5161,self,,False
+5193,Secobarbital,5193,self,,False
+5202,Serotonin,5202,self,,False
+5206,Sevoflurane,5206,self,,False
+5243,Picosulfuric acid,5243,self,,False
+5253,Sotalol,5253,self,,False
+5291,Imatinib,5291,self,,False
+5311,Vorinostat,5311,self,,False
+5314,Succinylcholine,5314,self,,False
+5328,Sulfamethizole,5328,self,,False
+5329,Sulfamethoxazole,5329,self,,False
+5335,Sulfaphenazole,5335,self,,False
+5339,Sulfasalazine,5339,self,,False
+5342,Sulfinpyrazone,5342,self,,False
+5344,Sulfisoxazole,5344,self,,False
+5358,Sumatriptan,5358,self,,False
+5379,Gatifloxacin,5379,self,,False
+5381,Tazarotene,5381,self,,False
+5391,Temazepam,5391,self,,False
+5394,Temozolomide,5394,self,,False
+5401,Terazosin,5401,self,,False
+5403,Terbutaline,5403,self,,False
+5405,Terfenadine,5405,self,,False
+5411,Tetracaine,5411,self,,False
+5426,Thalidomide,5426,self,,False
+5430,Thiabendazole,5430,self,,False
+5452,Thioridazine,5452,self,,False
+5472,Ticlopidine,5472,self,,False
+5479,Tinidazole,5479,self,,False
+5487,Tizanidine,5487,self,,False
+5503,Tolazamide,5503,self,,False
+5505,Tolbutamide,5505,self,,False
+5509,Tolmetin,5509,self,,False
+5526,4-(Aminomethyl)cyclohexanecarboxylic acid,5526,self,,False
+5530,Tranylcypromine,5530,self,,True
+5533,Trazodone,5533,self,,False
+5546,Triamterene,5546,self,,False
+5556,Triazolam,5556,self,,False
+5577,Trimethobenzamide,5577,self,,False
+5578,Trimethoprim,5578,self,,False
+5593,Tropicamide,5593,self,,False
+5610,Tyramine,5610,self,,False
+5625,Delavirdine,5625,self,,False
+5656,Venlafaxine,5656,self,,False
+5665,Vigabatrin,5665,self,,False
+5666,Viloxazine,5666,self,,False
+5717,Zafirlukast,5717,self,,False
+5719,Zaleplon,5719,self,,False
+5732,Zolpidem,5732,self,,False
+5734,Zonisamide,5734,self,,False
+5735,Zopiclone,969472,isomer_merged,,True
+5741,Donepezil Hydrochloride,3152,salt_parent,,False
+5743,Dexamethasone,5743,self,,False
+5744,Hydrocortisone Acetate,5744,self,,False
+5745,Cortisone Acetate,5745,self,,False
+5750,Meperidine Hydrochloride,4058,salt_parent,,False
+5754,Cortisol,5754,self,,False
+5755,Prednisolone,5755,self,,False
+5756,Estriol,5756,self,,False
+5757,Estradiol,5757,self,,False
+5770,Reserpine,5770,self,,False
+5773,Cephaloridine,5774,salt_parent,,False
+5780,Sorbitol,5780,self,isomer_ambiguous,True
+5793,D-Glucose,5793,self,,True
+5795,Procaine Hydrochloride,4914,salt_parent,,False
+5799,Triethylenemelamine,5799,self,,False
+5815,Epinephrine Bitartrate,5816,fragment_match,,False
+5816,Epinephrine,5816,self,,False
+5819,Thyroxine,5819,self,,True
+5825,Dextroamphetamine Sulfate,5826,fragment_match,,True
+5826,Dextroamphetamine,5826,self,,True
+5832,Norethisterone Acetate,5832,self,,False
+5833,Spironolactone,5833,self,,False
+5839,Aldosterone,5839,self,,False
+5852,Penicillamine,5852,self,,False
+5865,Prednisone,5865,self,,False
+5870,Estrone,5870,self,,False
+5877,Methylprednisolone Acetate,5877,self,,False
+5878,Oxandrolone,5878,self,,False
+5892,Nadide,5893,salt_parent,,False
+5904,Penicillin G,5904,self,,False
+5920,Liothyronine,5920,self,,False
+5950,L-Alanine,5950,self,,False
+5951,L-Serine,5951,self,,False
+5959,Chloramphenicol,5959,self,,False
+5962,L-Lysine,5962,self,,False
+5978,Vincristine,5978,self,,False
+5991,Ethinylestradiol,5991,self,,False
+5994,Progesterone,5994,self,,False
+5997,Cholesterol,5997,self,,False
+6000,Tubocurarine,6000,self,,False
+6005,Apomorphine,6005,self,,False
+6010,Methyltestosterone,6010,self,,False
+6013,Testosterone,6013,self,,False
+6014,Promethazine Hydrochloride,4927,salt_parent,,False
+6018,Tetrabenazine,6018,self,,True
+6019,Pyridoxine Hydrochloride,1054,salt_parent,,False
+6024,Cephalothin,6024,self,,False
+6029,Uridine,6029,self,,False
+6032,Kanamycin,6032,self,,False
+6041,Phenylephrine,6041,self,,False
+6047,Levodopa,6047,self,,False
+6055,Amphetamine Sulfate,3007,fragment_match,,True
+6057,L-Tyrosine,6057,self,,False
+6082,Methoxamine,6082,self,,False
+6099,Methylene Blue,4139,salt_parent,,False
+6106,L-Leucine,6106,self,,False
+6112,Lipoic acid,6112,self,,False
+6116,Calcium Acetate,6116,counter_ion_kept,,False
+6135,Primaquine Diphosphate,4908,salt_parent,,False
+6137,L-Methionine,6137,self,,False
+6140,L-Phenylalanine,6140,self,,False
+6167,Colchicine,6167,self,,False
+6196,Oxacillin,6196,self,,False
+6230,Norethindrone,6230,self,,False
+6249,Ampicillin,6249,self,,False
+6251,Mannitol,6251,self,,True
+6253,Cytarabine,6253,self,,False
+6274,L-Histidine,6274,self,,False
+6279,Medroxyprogesterone Acetate,6279,self,,False
+6287,L-Valine,6287,self,,False
+6288,L-Threonine,6288,self,,False
+6300,Methandrostenolone,6300,self,,False
+6305,L-Tryptophan,6305,self,,False
+6306,L-Isoleucine,6306,self,,False
+6314,Lidocaine Hydrochloride,3676,salt_parent,,False
+6322,L-Arginine,6322,self,,False
+6351,Cyclopropane,6351,self,,False
+6385,Tert-Butylamine,6385,self,,False
+6407,Chloral,6407,self,,False
+6436,Triamcinolone Acetonide,6436,self,,False
+6468,Phencyclidine,6468,self,,False
+6503,Tris(hydroxymethyl)aminomethane,6503,self,,False
+6518,Pentaerythritol Tetranitrate,6518,self,,False
+6613,Pantothenic Acid,6613,self,,False
+6646,Homatropine Methylbromide,3622,salt_parent,,False
+6662,Sulfisoxazole Acetyl,6662,self,,False
+6741,Methylprednisolone,6741,self,,False
+7028,Pseudoephedrine,7028,self,,True
+7029,Diethylpropion,7029,self,,False
+7108,Phenothiazine,7108,self,,False
+7176,Isobutamben,7176,self,,False
+7550,Pyridostigmine Bromide,4991,salt_parent,,False
+8053,Isoamyl Nitrite,8053,self,,False
+8113,Diethanolamine,8113,self,,False
+8223,Ergotamine,8223,self,,False
+8226,Methylergometrine,8226,self,,False
+8228,Imipramine Hydrochloride,3696,salt_parent,,False
+8271,Mephobarbital,8271,self,,False
+8361,Phenyl Salicylate,8361,self,,False
+8378,Neomycin,8378,self,,False
+8695,Tetracaine Hydrochloride,5411,salt_parent,,False
+8730,D-Thyroxine,8730,self,isomer_ambiguous,True
+8980,Diphenhydramine Hydrochloride,3100,salt_parent,,False
+8982,Nafcillin,8982,self,,False
+9270,Ethynodiol Diacetate,9270,self,,False
+9280,Methylphenidate Hydrochloride,4158,salt_parent,,True
+9294,Ephedrine,9294,self,,True
+9403,Estradiol Cypionate,9403,self,,False
+9416,Testosterone Enanthate,9416,self,,False
+9433,Aminophylline,2153,salt_parent,,False
+9470,alpha-((2-Pyridinylamino)methyl)benzenemethanol,9470,self,,False
+9581,Pseudoephedrine Hydrochloride,7028,salt_parent,,True
+9651,(-)-Galantamine,9651,self,,False
+9700,5'-Thymidylic acid,9700,self,,False
+9787,Ergotamine Tartrate,8223,salt_parent,,False
+9916,Chlordiazepoxide hydrochloride,2712,salt_parent,,False
+10100,Propoxyphene,10100,self,,False
+10112,Calcium Carbonate,10112,counter_ion_kept,,False
+10133,Chenodeoxycholic Acid,10133,self,,False
+10297,Phenylpropanolamine,10297,self,,False
+10413,4-Hydroxybutyric Acid,10413,self,,False
+10531,Dihydroergotamine,10531,self,,False
+10762,Thiamine Nitrate,1130,salt_parent,,False
+10836,Methamphetamine,10836,self,,False
+10917,(-)-Carnitine,10918,salt_parent,,False
+11029,Magnesium Carbonate,11029,counter_ion_kept,,False
+11065,Amitriptyline Hydrochloride,2160,salt_parent,,False
+11125,Lithium Carbonate,11125,counter_ion_kept,,False
+11333,Lactulose,11333,self,,False
+11683,Megestrol Acetate,11683,self,,False
+11693,Glycopyrrolate,3494,salt_parent,,False
+12559,Erythromycin Stearate,12560,salt_parent,,False
+12560,Erythromycin,12560,self,,False
+12597,Isosorbide,12597,self,,False
+12947,Hydroxychloroquine Sulfate,3652,salt_parent,,False
+13109,Levonorgestrel,13109,self,,False
+13342,Vinblastine,13342,self,,False
+13505,Diphenoxylate,13505,self,,False
+13791,Estradiol Valerate,13791,self,,False
+13810,Fentanyl Citrate,3345,fragment_match,,False
+14052,Ethambutol,14052,self,,False
+14184,Methadone Hydrochloride,4095,salt_parent,,False
+14219,Metformin Hydrochloride,4091,salt_parent,,False
+14792,Magnesium Oxide,14792,no_parent_kept,,False
+14888,Arsenic Trioxide,14888,no_parent_kept,,False
+14969,Vancomycin,14969,self,,False
+14982,Glycyrrhizin,14982,self,,False
+14985,alpha-Tocopherol,2116,isomer_merged,,True
+15130,Levomethadyl Acetate,15130,self,,False
+15165,Rimantadine Hydrochloride,5071,salt_parent,,False
+15459,Metaxalone,15459,self,,False
+15851,Ketamine Hydrochloride,3821,salt_parent,,True
+16078,Tetrahydrocannabinol,16078,self,,False
+16230,Amiloride hydrochloride anhydrous,16231,salt_parent,,False
+16231,Amiloride,16231,self,,False
+16362,Pimozide,16362,self,,False
+16961,Dexamethasone Sodium Phosphate,9400,salt_parent,,False
+18283,Stavudine,18283,self,,False
+18340,Midodrine Hydrochloride,4195,salt_parent,,False
+18381,Dicloxacillin,18381,self,,False
+19004,Clidinium Bromide,2784,salt_parent,,False
+19090,Megestrol,19090,self,,False
+19493,"(1R,2S)-Tranylcypromine",5530,manual_merge,,True
+19649,Streptomycin,19649,self,,False
+19660,Carbonate Ion,19660,counter_ion_kept,,False
+20039,Dideoxyadenosine,20039,self,,False
+20179,Clonidine Hydrochloride,2803,salt_parent,,False
+20824,Carbenicillin,20824,self,,False
+21467,Mexiletine Hydrochloride,4178,salt_parent,,False
+22297,Isometheptene,22297,self,,False
+22318,Gold Sodium Thiomalate,22318,counter_ion_kept,,False
+22419,Olsalazine,22419,self,,False
+22576,Cyclobenzaprine Hydrochloride,2895,salt_parent,,False
+23925,Iron,23925,no_parent_kept,,False
+23932,Molybdenum,23932,no_parent_kept,,False
+23978,Copper,23978,no_parent_kept,,False
+23994,Zinc,23994,no_parent_kept,,False
+24011,Selenium sulfide (SeS),24011,no_parent_kept,,False
+24083,Sulfuric acid magnesium salt (1:1),24083,no_parent_kept,,False
+24203,"Sodium Phosphate, Dibasic",24203,no_parent_kept,,False
+24261,Silica,24261,no_parent_kept,,False
+24436,Sodium Sulfate,24436,no_parent_kept,,False
+24450,"Potassium Phosphate, Dibasic",24450,no_parent_kept,,False
+24485,Mercuric Iodide,24485,no_parent_kept,,False
+24507,Potassium Sulfate,24507,no_parent_kept,,False
+24706,Ethinyl estradiol; norgestrel,24706,no_parent_kept,combination,False
+24843,Magnesium Sulfate Heptahydrate,24843,no_parent_kept,,False
+24856,Potassium Alum,24856,no_parent_kept,,False
+24904,Imipramine Pamoate,3696,fragment_match,,False
+25249,Stanozolol,25249,self,,False
+26098,Azapropazone,26098,self,,False
+26757,Selegiline,26757,self,,False
+26758,Selegiline Hydrochloride,26757,salt_parent,,False
+26879,Levamisole,26879,self,,False
+27447,Cephalexin,27447,self,,False
+27661,Isosorbide Mononitrate,27661,self,,False
+28417,Danazol,28417,self,,False
+28486,Lithium Cation,28486,no_parent_kept,,False
+30323,Daunorubicin,30323,self,,False
+30667,Lofexidine Hydrochloride,30668,salt_parent,,False
+30668,Lofexidine,30668,self,,False
+31100,Bromocriptine Mesylate,31101,salt_parent,,False
+31101,Bromocriptine,31101,self,,False
+31264,Paraldehyde,31264,self,,False
+31307,Triamcinolone,31307,self,,False
+31378,Fludrocortisone,31378,self,,False
+31703,Doxorubicin,31703,self,,True
+32169,Articaine Hydrochloride,32170,salt_parent,,False
+32170,Articaine,32170,self,,False
+32756,Dermatan Sulfate,3032806,salt_parent,,False
+33255,Cefazolin,33255,self,,False
+33613,Amoxicillin,33613,self,,False
+33624,Timolol,33624,self,,False
+33741,Tramadol,33741,self,,False
+34312,Oxcarbazepine,34312,self,,False
+34359,Carbidopa,34359,self,,False
+34633,Moricizine,34633,self,,False
+34755,S-Adenosylmethionine,34756,salt_parent,,False
+35370,Zidovudine,35370,self,,False
+36294,Tobramycin,36294,self,,False
+36314,Paclitaxel,36314,self,,False
+36431,Buspirone Hydrochloride,2477,salt_parent,,False
+36462,Etoposide,36462,self,,False
+36708,Propafenone Hydrochloride,4932,salt_parent,,False
+36811,Dobutamine,36811,self,,False
+36921,Ticarcillin,36921,self,,False
+37393,Halofantrine,37393,self,,False
+37542,Ribavirin,37542,self,,False
+37768,Amikacin,37768,self,,False
+38853,Methyldopa,38853,self,,False
+38945,Tocainide,38945,self,,False
+39042,Bezafibrate,39042,self,,False
+39147,Nadolol,39147,self,,False
+39186,Diltiazem,39186,self,,False
+39765,Vecuronium,39765,self,,False
+39859,Albuterol Sulfate,2083,salt_parent,,True
+40127,Carteolol Hydrochloride,2583,salt_parent,,False
+40632,Pirfenidone,40632,self,,False
+40973,Desogestrel,40973,self,,False
+41022,Flecainide Acetate,3356,salt_parent,,False
+41114,Nicardipine Hydrochloride,4474,salt_parent,,False
+41693,Sufentanil,41693,self,,False
+41781,Torasemide,41781,self,,False
+41867,Epirubicin,41867,self,,True
+42113,Desflurane,42113,self,,False
+43032,Midazolam Hydrochloride,4192,salt_parent,,False
+43672,Piperacillin,43672,self,,False
+43815,Paroxetine,43815,self,,False
+44093,Captopril,44093,self,,False
+44187,Cefoperazone,44187,self,,False
+44561,Foscarnet Sodium,3415,salt_parent,,False
+47319,Atracurium,47319,self,isomer_ambiguous,True
+47576,Ketoconazole,47576,self,,False
+47909,Zantac,3001055,manual_merge,,True
+50963,Cimetidine Hydrochloride,2756,salt_parent,,False
+51039,Cefaclor,51039,self,,False
+51081,Pefloxacin,51081,self,,False
+51263,Alfentanil,51263,self,,False
+51763,Apraclonidine Hydrochloride,2216,salt_parent,,False
+52919,Haloperidol Decanoate,52919,self,,False
+53025,Cefotetan,53025,self,,False
+53232,Lovastatin,53232,self,,False
+54360,Azelastine Hydrochloride,2267,salt_parent,,False
+54405,Brimonidine Tartrate,2435,fragment_match,,False
+54454,Simvastatin,54454,self,,False
+54687,Pravastatin,54687,self,,False
+54840,Atomoxetine Hydrochloride,54841,salt_parent,,False
+54841,Atomoxetine,54841,self,,False
+54889,Moexipril Hydrochloride,91270,salt_parent,,False
+54891,Quinapril Hydrochloride,54892,salt_parent,,False
+54892,Quinapril,54892,self,,False
+54900,Raloxifene Hydrochloride,5035,salt_parent,,False
+54911,Nefazodone Hydrochloride,4449,salt_parent,,False
+55182,Cetirizine Hydrochloride,2678,salt_parent,,True
+55245,Mifepristone,55245,self,,False
+55283,Itraconazole,55283,self,,False
+56338,Fosphenytoin Sodium,56339,salt_parent,,False
+56339,Fosphenytoin,56339,self,,False
+56801,Salmeterol Xinafoate,5152,fragment_match,,False
+56959,Ranolazine,56959,self,,False
+57363,Finasteride,57363,self,,False
+59768,Esmolol,59768,self,,False
+59772,Sumatriptan Succinate,5358,salt_parent,,False
+60198,Exemestane,60198,self,,False
+60464,Sparfloxacin,60464,self,,False
+60490,Zileuton,60490,self,,False
+60496,Amlodipine Besylate,2162,salt_parent,,True
+60560,Pioglitazone Hydrochloride,4829,salt_parent,,False
+60606,Clopidogrel,60606,self,,False
+60648,Tiagabine,60648,self,,False
+60663,Mibefradil,60663,self,,False
+60699,Topotecan Hydrochloride,60700,salt_parent,,False
+60700,Topotecan,60700,self,,False
+60753,Ibutilide,60753,self,,False
+60758,Alosetron Hydrochloride,2099,salt_parent,,False
+60795,Aripiprazole,60795,self,,False
+60814,Remifentanil Hydrochloride,60815,salt_parent,,False
+60815,Remifentanil,60815,self,,False
+60822,Atorvastatin Calcium,60823,salt_parent,,False
+60823,Atorvastatin,60823,self,,False
+60825,Lamivudine,60825,self,,False
+60834,Duloxetine Hydrochloride,60835,salt_parent,,False
+60835,Duloxetine,60835,self,,False
+60838,Irinotecan,60838,self,,False
+60846,Valsartan,60846,self,,False
+60854,Ziprasidone,60854,self,,False
+60857,Zolmitriptan,60857,self,,False
+60877,Emtricitabine,60877,self,,False
+60934,Saquinavir Mesylate,441243,salt_parent,,False
+60947,Tirofiban,60947,self,,False
+60953,Capecitabine,60953,self,,False
+60961,Adenosine,60961,self,,False
+61100,Phenelzine Sulfate,3675,fragment_match,,False
+61906,Decyl dimethyl octyl ammonium chloride,61907,salt_parent,,False
+62857,Reconcile,3386,salt_parent,,False
+62878,Paroxetine Hydrochloride,43815,salt_parent,,False
+62882,Propranolol Hydrochloride,4946,salt_parent,,False
+62884,Bupropion Hydrochloride,444,salt_parent,,False
+62887,Cisatracurium,62887,self,isomer_ambiguous,True
+62920,Diltiazem Hydrochloride,39186,salt_parent,,False
+62923,Venlafaxine Hydrochloride,5656,salt_parent,,False
+62930,Norelgestromin,62930,self,,False
+62933,Timolol Hemihydrate,33624,salt_parent,,False
+62935,Trazodone Hydrochloride,5533,salt_parent,,False
+62937,Metoprolol Succinate,4171,salt_parent,,False
+62940,Hydrochlorothiazide; Triamterene,62940,no_parent_kept,combination,False
+62959,"1,8-Naphthyridine-3-carboxylic acid, 7-(1alpha,5alpha,6alpha)-6-amino-3-azabicyclo3.1.0hex-3-yl-1-(2,4-difluorophenyl)-6-fluoro-1,4-dihydro-4-oxo-",62959,self,,False
+62960,Trovafloxacin mesylate,62959,salt_parent,,False
+62969,Verapamil Hydrochloride,2520,salt_parent,,False
+62977,Cefprozil,62977,self,,False
+62978,Doxazosin Mesylate,3157,salt_parent,,False
+62998,Ciprofloxacin hydrochloride monohydrate,2764,salt_parent,,False
+63002,Fexofenadine Hydrochloride,3348,salt_parent,,False
+63009,Sertraline Hydrochloride,68617,salt_parent,,False
+63013,Tramadol Hydrochloride,33741,salt_parent,,False
+63016,Terazosin Hydrochloride,5401,salt_parent,,False
+64139,Efavirenz,64139,self,,False
+64142,Nelfinavir Mesylate,64143,salt_parent,,False
+64143,Nelfinavir,64143,self,,False
+64150,Amantadine Hydrochloride,2130,salt_parent,,False
+64648,Doxapram Hydrochloride,3156,salt_parent,,False
+64689,Beta-D-Glucose,5793,isomer_merged,,True
+64727,Lovastatin Acid,64727,self,,False
+64737,Bupivacaine Hydrochloride,2474,salt_parent,,False
+64747,Fenoprofen Calcium,3342,salt_parent,,False
+64761,Alfentanil Hydrochloride,51263,salt_parent,,False
+64929,Fenofibric Acid,64929,self,,False
+65016,Amprenavir,65016,self,,False
+65028,Oseltamivir,65028,self,,False
+65157,"Testosterone, undecanoate",65157,self,,False
+65327,Desipramine Hydrochloride,2995,salt_parent,,False
+65329,Mefloquine Hydrochloride,40692,salt_parent,,True
+65335,Ticlopidine Hydrochloride,5472,salt_parent,,False
+65340,Dopamine Hydrochloride,681,salt_parent,,False
+65348,Epirubicin Hydrochloride,41867,salt_parent,,True
+65494,Sufentanil Citrate,41693,fragment_match,,False
+65833,Milnacipran,65833,self,,True
+65981,Repaglinide,65981,self,,False
+65999,Telmisartan,65999,self,,False
+66062,Thioridazine Hydrochloride,5452,salt_parent,,False
+66070,Mepivacaine Hydrochloride,4062,salt_parent,,False
+66124,(+)-Methamphetamine hydrochloride,10836,salt_parent,,False
+66245,Sotalol Hydrochloride,5253,salt_parent,,False
+66259,Oxymetazoline Hydrochloride,4636,salt_parent,,False
+66274,Gold Au-198,66274,no_parent_kept,,False
+68385,Trimethobenzamide Hydrochloride,5577,salt_parent,,False
+68539,Clomipramine Hydrochloride,2801,salt_parent,,False
+68540,Amiloride Hydrochloride,16231,salt_parent,,False
+68546,Prazosin Hydrochloride,4893,salt_parent,,False
+68553,Miconazole Nitrate,4189,salt_parent,,False
+68589,Econazole Nitrate,3198,salt_parent,,False
+68617,Sertraline,68617,self,,False
+68624,Lomefloxacin Hydrochloride,3948,salt_parent,,False
+68647,Ondansetron Hydrochloride,4595,salt_parent,,False
+68654,Sodium Picosulfate,5243,salt_parent,,False
+68727,Ropinirole Hydrochloride,5095,salt_parent,,False
+68740,Zoledronic Acid,68740,self,,False
+68792,Fexinidazole,68792,self,,False
+68844,Brinzolamide,68844,self,,False
+68861,Dienogest,68861,self,,False
+68873,Drospirenone,68873,self,,False
+68911,Artemether,68911,self,,False
+69286,Triheptanoin,69286,self,,False
+71301,Nebivolol,71301,self,,True
+71329,Dofetilide,71329,self,,False
+71360,Iloperidone,71360,self,,False
+71401,Guanfacine Hydrochloride,3519,salt_parent,,False
+71412,Labetalol Hydrochloride,3869,salt_parent,,False
+71420,Loperamide Hydrochloride,3955,salt_parent,,False
+71424,Viloxazine Hydrochloride,5666,salt_parent,,False
+71469,Erythromycin Lactobionate,12560,fragment_match,,False
+71616,Voriconazole,71616,self,,False
+71764,Alfuzosin Hydrochloride,2092,salt_parent,,False
+72022,Perindoprilat,72022,self,,False
+73351,Pamidronate Disodium Anhydrous,4674,salt_parent,,False
+73981,Magnesium Hydroxide,73981,no_parent_kept,,False
+74989,"3-(4-(4-Chlorophenyl)cyclohexyl)-4-hydroxynaphthalene-1,2-dione",74989,self,,False
+74990,Irinotecan Hydrochloride,60838,salt_parent,,False
+76288,1-Pyrrolidineethanol,76288,self,,False
+77991,Rivastigmine,77991,self,,False
+77992,Frovatriptan,77992,self,,False
+77993,Eletriptan,77993,self,,False
+77995,Citalopram Hydrobromide,2771,salt_parent,,True
+77997,Rizatriptan Benzoate,5078,fragment_match,,False
+77999,Rosiglitazone,77999,self,,False
+78000,Tamiflu,65028,salt_parent,,False
+78165,4-Morpholineethanesulfonic acid,78165,self,,False
+82146,Bexarotene,82146,self,,False
+83969,Albendazole Oxide,83969,self,,False
+84003,Ketorolac Tromethamine,3826,salt_parent,,False
+84029,Clarithromycin,84029,self,,False
+84098,Isoxaflutole,84098,self,,False
+87642,Coenzyme A,87642,self,,False
+89657,Desmethylclobazam,89657,self,,False
+91270,Moexipril,91270,self,,False
+91274,Tiagabine Hydrochloride,60648,salt_parent,,False
+91430,Phentolamine Methanesulfonate,5775,salt_parent,,False
+91442,Diethylpropion Hydrochloride,7029,salt_parent,,False
+91505,Oxybutynin Hydrochloride,4634,salt_parent,,False
+92163,Prilocaine Hydrochloride,4906,salt_parent,,False
+92722,Argatroban,92722,self,,False
+92727,Lopinavir,92727,self,,False
+92974,Droxidopa,92974,self,,False
+94328,Quinidine Gluconate,441074,fragment_match,,True
+101526,Moxifloxacin Hydrochloride,152946,salt_parent,,False
+104769,Esmolol Hydrochloride,59768,salt_parent,,False
+104838,Imipenem,104838,self,,False
+104842,7-Ethyl-10-Hydroxycamptothecin,104842,self,,False
+104865,Bosentan,104865,self,,False
+107807,Perindopril,107807,self,,False
+107882,Apomorphine Hydrochloride,6005,salt_parent,,False
+107952,Betaxolol Hydrochloride,2369,salt_parent,,False
+107969,Fingolimod Hydrochloride,107970,salt_parent,,False
+107970,Fingolimod,107970,self,,False
+108059,Segesterone Acetate,108059,self,,False
+108150,Trabectedin,108150,self,,False
+110635,Tadalafil,110635,self,,False
+114753,Diclofenac Epolamine,3033,salt_parent,,False
+114869,Tizanidine Hydrochloride,5487,salt_parent,,False
+114905,Landiolol,114905,self,,False
+115162,Pivmecillinam Hydrochloride,115163,salt_parent,,False
+115237,Paliperidone,115237,self,,False
+115355,Nitisinone,115355,self,,False
+115366,Clopidogrel Bisulfate,60606,salt_parent,,False
+119561,Ampicillin sodium; sulbactam sodium,119561,no_parent_kept,combination,False
+119569,Pramipexole Dihydrochloride Anhydrous,119570,salt_parent,,False
+119570,Pramipexole,119570,self,,False
+119607,Valdecoxib,119607,self,,False
+121587,Galantamine Hydrobromide,9651,salt_parent,,False
+123596,Imatinib Mesylate,5291,salt_parent,,False
+123600,(-)-Salbutamol,123600,self,,True
+123601,Levalbuterol Hydrochloride,123600,salt_parent,,True
+123606,Almotriptan,123606,self,,False
+123607,Almotriptan Malate,123606,salt_parent,,False
+123630,Tazobactam,123630,self,,False
+123631,Gefitinib,123631,self,,False
+124087,Desloratadine,124087,self,,False
+124886,Glutathione,124886,self,,False
+125017,Desvenlafaxine,125017,self,,False
+126941,Methotrexate,126941,self,,False
+129211,Tamsulosin,129211,self,,False
+129228,Rufinamide,129228,self,,False
+130313,Sulbactam,130313,self,,False
+130881,Olmesartan Medoxomil,130881,self,,False
+131204,Dexpanthenol,131204,self,,False
+131535,Fosamprenavir Calcium,131536,salt_parent,,False
+131536,Fosamprenavir,131536,self,,False
+131682,Safinamide,131682,self,,False
+132971,Abiraterone,132971,self,,False
+132999,Ivabradine,132999,self,,False
+134018,Febuxostat,134018,self,,False
+134664,Benzodiazepine,134664,self,,False
+134780,Pomalidomide,134780,self,,False
+145068,Nitric Oxide,145068,no_parent_kept,,False
+145742,L-Proline,145742,self,,False
+146570,Escitalopram,146570,self,,True
+146571,Escitalopram Oxalate,146570,salt_parent,,True
+148124,Docetaxel,148124,self,,False
+148192,Atazanavir,148192,self,,False
+148195,Lonafarnib,148195,self,,False
+149096,Levofloxacin,149096,self,,True
+150311,Ezetimibe,150311,self,,False
+150610,Ertapenem,150610,self,,False
+151171,Conivaptan,151171,self,,False
+152943,Frovatriptan Succinate,77992,fragment_match,,False
+152946,Moxifloxacin,152946,self,,False
+154059,Solifenacin,154059,self,,False
+154100,Focalin,154101,salt_parent,,True
+154101,Dexmethylphenidate,154101,self,,True
+154257,Bazedoxifene,154257,self,,False
+156391,Naproxen,156391,self,,False
+156418,Cinacalcet Hydrochloride,156419,salt_parent,,False
+156419,Cinacalcet,156419,self,,False
+158550,Atazanavir Sulfate,148192,salt_parent,,False
+158781,Olmesartan,158781,self,,False
+159594,Atrasentan,159594,self,,False
+159595,Atrasentan Hydrochloride,159594,salt_parent,,False
+161046,Lutetium Lu-177,161046,no_parent_kept,,False
+163091,Asenapine,163091,self,,False
+163158,Acetaminophen; Codeine Phosphate,163158,no_parent_kept,combination,False
+163701,Milnacipran Hydrochloride,65833,salt_parent,,True
+164739,Levonordefrin,164739,self,,False
+166558,Avasimibe,166558,self,,False
+167305,Clorazepate Dipotassium,2809,salt_parent,,False
+169535,Ferric Maltol,8369,salt_parent,,False
+171548,Biotin,171548,self,,False
+172198,Angiotensin Ii,172198,self,,False
+173612,Meclizine Hydrochloride,4034,salt_parent,,False
+174174,Npc209773,174174,self,,True
+175804,Ropivacaine Hydrochloride,175805,salt_parent,,False
+175805,Ropivacaine,175805,self,,False
+176077,Migalastat,176077,self,,False
+176870,Erlotinib,176870,self,,False
+176871,Erlotinib Hydrochloride,176870,salt_parent,,False
+181458,Memantine Hydrochloride,4054,salt_parent,,False
+189821,Deflazacort,189821,self,,False
+193962,Etravirine,193962,self,,False
+197162,Neomycin Sulfate,8378,salt_parent,,False
+202225,Troleandomycin,202225,self,,False
+208898,Dronedarone,208898,self,,False
+208902,Ramelteon,208902,self,,False
+208908,Lapatinib,208908,self,,False
+208924,Arimoclomol,208924,self,,False
+213039,Darunavir,213039,self,,False
+213046,Lurasidone,213046,self,,False
+214348,Deferasirox,214348,self,,False
+216210,Dabigatran,216210,self,,False
+216237,Tolvaptan,216237,self,,False
+216239,Sorafenib,216239,self,,False
+216326,Lenalidomide,216326,self,,False
+216457,Solifenacin Succinate,154059,salt_parent,,False
+219024,Regadenoson,219024,self,,False
+219078,Lacosamide,219078,self,,False
+219099,Ziprasidone Hydrochloride,60854,salt_parent,,False
+222786,Cortisone,222786,self,,False
+223368,Equilin,223368,self,,False
+224004,Dromostanolone Propionate,224004,self,,False
+225609,Fludrocortisone Acetate,225609,self,,False
+249332,Vincristine Sulfate,5978,salt_parent,,False
+392622,Ritonavir,392622,self,,False
+406563,Sorafenib Tosylate,216239,salt_parent,,False
+439199,Fibrins,439199,self,,False
+439260,Norepinephrine,439260,self,,False
+439302,Oxytocin,439302,self,,False
+439693,Pentostatin,439693,self,,False
+441074,Quinidine,441074,self,,True
+441130,Meropenem,441130,self,,False
+441133,Carbapenem,441133,self,,False
+441140,Griseofulvin,441140,self,,False
+441193,Carbidopa; Levodopa,441193,no_parent_kept,combination,False
+441199,Cefoxitin,441199,self,,False
+441207,Digitoxin,441207,self,,False
+441243,Saquinavir,441243,self,,False
+441278,Pentazocine,441278,self,,False
+441289,Pancuronium,441289,self,,False
+441290,Rocuronium,441290,self,,False
+441300,Abacavir,441300,self,,False
+441307,Acebutolol Hydrochloride,1978,salt_parent,,False
+441308,Metoprolol Tartrate,4171,fragment_match,,False
+441313,Perindopril Erbumine,107807,salt_parent,,False
+441314,Miglitol,441314,self,,False
+441325,Amiodarone Hydrochloride,2157,salt_parent,,False
+441326,Quinidine sulfate anhydrous,441074,salt_parent,,True
+441334,Terbutaline Sulfate,5403,salt_parent,,False
+441335,Mometasone,441335,self,,False
+441336,Mometasone Furoate,441336,self,,False
+441338,Zolpidem Tartrate,5732,fragment_match,,False
+441347,Metoclopramide Hydrochloride,4168,salt_parent,,False
+441348,Chloroprocaine Hydrochloride,8612,salt_parent,,False
+441358,Nortriptyline Hydrochloride,4543,salt_parent,,False
+441361,"Ornithine, 2-(difluoromethyl)-, hydrochloride, hydrate (1:1:1)",3009,salt_parent,,False
+441384,Abacavir Sulfate,441300,salt_parent,,False
+441401,Linezolid,441401,self,,False
+441404,Testosterone Cypionate,441404,self,,False
+441409,Prednisolone Sodium Phosphate,72078,salt_parent,,False
+443872,Eplerenone,443872,self,,False
+443878,Tolterodine Tartrate,443879,salt_parent,,False
+443879,Tolterodine,443879,self,,False
+443884,Ergometrine,443884,self,,False
+443939,Doxorubicin Hydrochloride,31703,salt_parent,,True
+443953,Erythromycin ethyl succinate,443953,self,,False
+443967,Betamethasone Acetate,443967,self,,False
+444030,Darifenacin Hydrobromide,444031,salt_parent,,False
+444031,Darifenacin,444031,self,,False
+444036,Fluticasone Propionate,444036,self,,False
+444795,Retinoic Acid,444795,self,,True
+445354,Retinol,445354,self,,False
+445580,Doconexent,445580,self,,False
+445643,Tacrolimus,445643,self,,False
+446156,Cerivastatin,446156,self,,False
+446157,Rosuvastatin,446157,self,,False
+446220,Cocaine,446220,self,,False
+446284,Icosapent,446284,self,,False
+446541,Mycophenolic Acid,446541,self,,False
+446598,Clindamycin,446598,self,,False
+446987,Fosfomycin,446987,self,,False
+447043,Azithromycin,447043,self,,False
+447715,Obeticholic Acid,447715,self,,False
+448537,Diethylstilbestrol,448537,self,,False
+448601,Octreotide,448601,self,,False
+448812,Eptifibatide,448812,self,,False
+449193,Roflumilast,449193,self,,False
+449381,Ro 64-0802,449381,self,,False
+452548,Teniposide,452548,self,,False
+456199,Pretomanid,456199,self,,False
+456255,Cefamandole,456255,self,,False
+460612,Melphalan,460612,self,,False
+461573,"(2S,5R,6R)-6-[[(2S)-2-[(4-ethyl-2,3-dioxo-piperazine-1-carbonyl)amino]-2-phenyl-propanoyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid; (2S,3S,5R)-3-methyl-4,4,7-trioxo-3-(triazol-1-ylmethyl)-4$l^{6}-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",23695841,manual_merge,combination,False
+464205,Tenofovir,464205,self,,False
+468595,Posaconazole,468595,self,,False
+477468,Micafungin,477468,self,,False
+483477,Brincidofovir,483477,self,,False
+493570,Riboflavin,493570,self,,False
+516892,Sodium Bicarbonate,516892,counter_ion_kept,,False
+516893,Potassium Bicarbonate,516893,counter_ion_kept,,False
+516949,"Sodium Phosphate, Monobasic, Monohydrate",516949,no_parent_kept,,False
+516951,Monobasic potassium phosphate,516951,no_parent_kept,,False
+517045,Sodium Acetate,517045,counter_ion_kept,,False
+636380,Fondaparinux Sodium,5282448,salt_parent,,False
+644019,Cannabidiol,644019,self,,False
+644073,Buprenorphine,644073,self,,False
+644077,Argipressin,644077,self,,False
+644241,Nilotinib,644241,self,,False
+656631,Eletriptan Hydrobromide,77993,salt_parent,,False
+656685,Ziprasidone Mesylate,60854,salt_parent,,False
+656832,(-)-Cocaine hydrochloride,446220,salt_parent,,False
+656846,Atorvastatin hemicalcium trihydrate,60823,salt_parent,,False
+657298,Propylthiouracil,657298,self,,False
+657302,Phenytoin Sodium,1775,salt_parent,,False
+667490,6-Mercaptopurine,667490,self,,False
+941651,Thiothixene,941651,self,,False
+969472,Eszopiclone,969472,self,,True
+1349907,Methimazole,1349907,self,,False
+1548887,Sulindac,1548887,self,,False
+1548943,Capsaicin,1548943,self,,False
+1548972,Fluvastatin,1548972,self,,False
+1549008,Terbinafine,1549008,self,,False
+2724385,Digoxin,2724385,self,,False
+2733525,Tamoxifen Citrate,2733526,fragment_match,,False
+2733526,Tamoxifen,2733526,self,,False
+2735208,Potassium Citrate,2735208,counter_ion_kept,,False
+3000322,Boro-Scopol,3000322,self,,False
+3000518,Artenimol,3000518,self,,False
+3000540,Lincomycin,3000540,self,,False
+3001055,Ranitidine,3001055,self,,True
+3002190,Telithromycin,3002190,self,,False
+3002977,(3H)maraviroc,3002977,self,,False
+3005572,Toremifene Citrate,3005573,fragment_match,,False
+3005573,Toremifene,3005573,self,,False
+3007857,Zinc Oxide,3007857,no_parent_kept,,False
+3010818,Telaprevir,3010818,self,,False
+3014024,Benzalkonium Chloride,2330,salt_parent,,False
+3033050,Buprenorphine Hydrochloride,644073,salt_parent,,False
+3033332,Ranitidine Hydrochloride,3001055,salt_parent,,True
+3033818,Dolasetron,3033818,self,,False
+3033819,Azithromycin Dihydrate,447043,salt_parent,,False
+3033968,Gestodene,3033968,self,,False
+3034010,Orlistat,3034010,self,,False
+3034034,Quinine,3034034,self,,True
+3035000,Vamorolone,3035000,self,,False
+3036505,Ospemifene,3036505,self,,False
+3047796,Norepinephrine Bitartrate,439260,fragment_match,,False
+3052775,Rasagiline Mesylate,3052776,salt_parent,,False
+3052776,Rasagiline,3052776,self,,False
+3062316,Dasatinib,3062316,self,,False
+3081361,Vandetanib,3081361,self,,False
+3081362,Telavancin,3081362,self,,False
+3084661,Colestipol Hydrochloride,8197,salt_parent,,False
+3086677,Alatrofloxacin,3086677,self,,False
+4369359,Sitagliptin,4369359,self,,False
+4659569,Tolcapone,4659569,self,,False
+5018304,Diclofenac sodium,3033,salt_parent,,False
+5277135,Elvitegravir,5277135,self,,False
+5280453,Calcitriol,5280453,self,,False
+5280489,Beta-Carotene,5280489,self,,False
+5280795,Vitamin D3,5280795,self,,False
+5280934,Linolenic Acid,5280934,self,,False
+5280965,Amphotericin B,5280965,self,,False
+5280980,Clavulanic Acid,5280980,self,,False
+5281004,Budesonide,5281004,self,,False
+5281025,Quetiapine Fumarate,5002,salt_parent,,False
+5281034,Oxymetholone,5281034,self,,False
+5281037,Eprosartan,5281037,self,,False
+5281040,Montelukast,5281040,self,,False
+5281055,Rosiglitazone Maleate,77999,salt_parent,,False
+5281056,Timolol Maleate,33624,salt_parent,,False
+5281064,Bisoprolol Fumarate,2405,salt_parent,,False
+5281067,(+-)-Brompheniramine maleate,6834,salt_parent,,False
+5281068,Chlorpheniramine Maleate,2725,salt_parent,,False
+5281077,Ethchlorvynol,5281077,self,,False
+5281078,Mycophenolate Mofetil,5281078,self,,False
+5281081,Entacapone,5281081,self,,False
+5281104,Paricalcitol,5281104,self,,False
+5282241,Ceftibuten Dihydrate,5282242,salt_parent,,False
+5282242,Ceftibuten,5282242,self,,False
+5282318,Trimipramine Maleate,5584,salt_parent,,False
+5282375,Etretinate,5282375,self,,False
+5282379,Isotretinoin,5282379,self,,True
+5282381,Misoprostol,5282381,self,,False
+5282402,Olopatadine Hydrochloride,5281071,salt_parent,,False
+5282411,Prostacyclin,5282411,self,,False
+5282448,Heparin Pentasaccharide,5282448,self,,False
+5282451,Pitavastatin Calcium,5282452,salt_parent,,False
+5282452,Pitavastatin,5282452,self,,False
+5282455,Rosuvastatin Calcium,446157,salt_parent,,False
+5282481,Terbinafine Hydrochloride,1549008,salt_parent,,False
+5282593,Npc13206,5282593,self,,False
+5282800,trans-10-cis-12-Octadecadienoic acid,5282800,self,,False
+5283731,25-Hydroxyvitamin D3,5283731,self,,False
+5284359,Calcium Chloride,5284359,no_parent_kept,,False
+5284371,Codeine,5284371,self,,False
+5284373,Cyclosporin A,5284373,self,,False
+5284409,Levobunolol Hydrochloride,39468,salt_parent,,False
+5284441,Phenoxybenzamine Hydrochloride,4768,salt_parent,,False
+5284443,Phenylephrine Hydrochloride,6041,salt_parent,,False
+5284513,Acitretin,5284513,self,,False
+5284543,Dihydrocodeine,5284543,self,,False
+5284549,Dorzolamide,5284549,self,,False
+5284566,Granisetron (JAN/USAN/INN),5284566,self,,False
+5284569,Hydrocodone,5284569,self,,False
+5284570,Hydromorphone,5284570,self,,False
+5284583,Levetiracetam,5284583,self,,False
+5284592,Nabilone,5284592,self,,False
+5284594,Nalmefene,5284594,self,,False
+5284595,Nalorphine,5284595,self,,False
+5284596,Naloxone,5284596,self,,False
+5284603,Oxycodone,5284603,self,,False
+5284604,Oxymorphone,5284604,self,,False
+5284607,Phylloquinone,5284607,self,,False
+5284616,Sirolimus,5284616,self,,False
+5284627,Topiramate,5284627,self,,False
+5284631,Trospium chloride,5284632,salt_parent,,False
+5284632,Trospium,5284632,self,,False
+5287407,Gamma-cyclodextrin,5287407,self,,False
+5288826,Morphine,5288826,self,,False
+5311037,Istradefylline,5311037,self,,False
+5311068,Dexmedetomidine,5311068,self,,False
+5311101,Fluticasone,5311101,self,,False
+5311304,Nalbuphine,5311304,self,,False
+5311309,Nateglinide,5311309,self,,False
+5311454,Stiripentol,5311454,self,,False
+5312125,Silodosin,5312125,self,,False
+5324346,Fluvoxamine,5324346,self,,False
+5328940,Bosutinib,5328940,self,,False
+5329102,Sunitinib,5329102,self,,False
+5330286,Palbociclib,5330286,self,,False
+5352062,Romidepsin,5352062,self,,False
+5359227,(-)-Codeine phosphate,5284371,salt_parent,,False
+5359268,Aluminum,5359268,no_parent_kept,,False
+5359272,Levorphanol,5359272,self,,True
+5359318,Ephedrine Sulfate,9294,salt_parent,,True
+5359371,Levallorphan,5359371,self,,False
+5359390,Oxymorphone Hydrochloride,5284604,salt_parent,,False
+5359421,Dihydromorphine,5359421,self,,False
+5360315,Magnesium Chloride,5360315,no_parent_kept,,False
+5360373,Bleomycin,5360373,self,,False
+5360515,Naltrexone,5360515,self,,False
+5360621,Morphine 6-glucuronide,5360621,self,,False
+5360696,Dextromethorphan,5360696,self,,False
+5360697,Dextrorphan,5360697,self,isomer_ambiguous,True
+5360733,Nalbuphine Hydrochloride,5311304,salt_parent,,False
+5361092,Butorphanol,5361092,self,,False
+5362065,Cefixime,5362065,self,,False
+5362119,Lisinopril,5362119,self,,False
+5362123,Benazepril Hydrochloride,5362124,salt_parent,,False
+5362124,Benazepril,5362124,self,,False
+5362129,Ramipril,5362129,self,,False
+5362376,Tamsulosin Hydrochloride,129211,salt_parent,,False
+5362440,Indinavir,5362440,self,,False
+5369209,Monomethyl Fumarate,5369209,self,,False
+5388906,Bedaquiline,5388906,self,,False
+5388937,Quinupristin,5388937,self,,False
+5388961,Enalapril Maleate,5388962,salt_parent,,False
+5388962,Enalapril,5388962,self,,False
+5460341,Calcium,5460341,no_parent_kept,,False
+5462222,Potassium,5462222,no_parent_kept,,False
+5462224,Magnesium,5462224,no_parent_kept,,False
+5462310,Carbon,5462310,self,,False
+5462311,Boron,5462311,no_parent_kept,,False
+5462347,Hydromorphone Hydrochloride,5284570,salt_parent,,False
+5462350,Oxycodone Hydrochloride,5284603,salt_parent,,False
+5462501,Enalaprilat,5462501,self,,False
+5464025,Dextromethorphan Hydrobromide,5360696,salt_parent,,False
+5464027,Levorphanol Tartrate,5359272,fragment_match,,True
+5464090,Butorphanol Tartrate,5361092,salt_parent,,False
+5464092,Naloxone Hydrochloride,5284596,salt_parent,,False
+5464096,Ramiprilat,5464096,self,,False
+5464097,Trandolaprilat,5464097,self,,False
+5479529,Cefuroxime,5479529,self,,False
+5479530,Ceftriaxone,5479530,self,,False
+5479537,Cefepime,5491295,salt_parent,,False
+5481173,Ceftazidime,6321415,salt_parent,,False
+5481350,Tenofovir Disoproxil,5481350,self,,False
+5484727,Trandolapril,5484727,self,,False
+5485201,Naltrexone Hydrochloride,5360515,salt_parent,,False
+5486971,Pregabalin,5486971,self,,False
+5492624,Dihydrocodeine Bitartrate,5284543,fragment_match,,False
+5493444,Aliskiren,5493444,self,,False
+5702160,Famotidine,5702160,self,,False
+5702198,azane;dichloroplatinum,5702198,no_parent_kept,,False
+5742673,Cefotaxime,5742673,self,,False
+5748525,Acetaminophen; Hydrocodone Bitartrate,5748525,no_parent_kept,combination,False
+6178111,Proguanil,6178111,self,,False
+6321416,Cefuroxime Axetil,6321416,self,,False
+6323289,Dalfopristin,6323289,self,,False
+6326970,Selenium,6326970,no_parent_kept,,False
+6335986,Cefpodoxime,6335986,self,,False
+6337614,Palonosetron,6337614,self,,False
+6398764,Tenofovir Disoproxil Fumarate,5481350,salt_parent,,False
+6419921,Doxepin Hydrochloride,3158,manual_merge,,True
+6420023,Vancomycin Hydrochloride,14969,salt_parent,,False
+6432394,Diphenoxylate Hydrochloride,13505,salt_parent,,False
+6433083,5-Aminolevulinic acid hexyl ester,6433083,self,,False
+6433164,Ferrous Fumarate,6433164,counter_ion_kept,,False
+6435415,Cilastatin,6435415,self,,False
+6436173,Rifaximin,6436173,self,,False
+6437380,Lumefantrine,6437380,self,,False
+6442177,Everolimus,6442177,self,,False
+6445540,Ixabepilone,6445540,self,,False
+6450551,Axitinib,6450551,self,,False
+6451149,Netupitant,6451149,self,,False
+6451164,Rilpivirine,6451164,self,,False
+6456015,Sunitinib Malate,5329102,salt_parent,,False
+6473883,Dirithromycin,6473883,self,,False
+6526396,Cefpodoxime Proxetil,6526396,self,,False
+6540478,Norgestimate,6540478,self,,False
+6603149,Protriptyline Hydrochloride,4976,salt_parent,,False
+6604100,Dantrolene Sodium,6914273,salt_parent,,False
+6604200,Nitrofurantoin,6604200,self,,False
+6850808,Caspofungin Acetate,2826718,salt_parent,,True
+6914273,Dantrolene,6914273,self,,False
+6915744,Roxithromycin,6915744,self,,False
+6915944,Cefdinir,6915944,self,,False
+6917698,Cisapride,6917698,self,,False
+6917715,Etonogestrel,6917715,self,,False
+6917779,Levomilnacipran,6917779,self,,True
+6917875,Asenapine Maleate,163091,salt_parent,,False
+6918003,Granisetron hydrochloride (JAN/USP),5284566,salt_parent,,False
+6918010,Lanreotide Acetate,6918011,salt_parent,,False
+6918011,Lanreotide,6918011,self,,False
+6918078,Rivastigmine Tartrate,77991,fragment_match,,False
+6918081,Dexmedetomidine Hydrochloride,5311068,salt_parent,,False
+6918092,Etoposide Phosphate,6918092,self,,False
+6918132,Dorzolamide Hydrochloride,5284549,salt_parent,,False
+6918140,Treprostinil,6918140,self,,False
+6918155,Ciclesonide,6918155,self,,False
+6918204,Gadobenate Dimeglumine,105125,salt_parent,,False
+6918248,Flibanserin,6918248,self,,False
+6918289,Temsirolimus,6918289,self,,False
+6918296,Dutasteride,6918296,self,,False
+6918303,Palonosetron Hydrochloride,6337614,salt_parent,,False
+6918305,Ganaxolone,6918305,self,,False
+6918313,"2-benzofurancarboxamide, 5-(4-(4-(5-cyano-1H-indol-3-yl)butyl)-1-piperazinyl)-, hydrochloride (1:1)",6918314,salt_parent,,False
+6918314,Vilazodone,6918314,self,,False
+6918427,Aliskiren Hemifumarate,5493444,salt_parent,,False
+6918456,Prasugrel,6918456,self,,False
+6918462,Retapamulin,6918462,self,,False
+6918485,Isavuconazole,6918485,self,,False
+6918486,Voclosporin,6918486,self,,False
+6918493,Ambrisentan,6918493,self,,False
+6918558,Fesoterodine,6918558,self,,False
+6918664,Desvenlafaxine Succinate,125017,fragment_match,,False
+6918837,Panobinostat,6918837,self,,False
+7057995,Chloralose,7057995,self,,False
+9560989,Fluvoxamine Maleate,5324346,salt_parent,,False
+9568613,Esomeprazole Magnesium,9568614,salt_parent,,True
+9568614,Esomeprazole,9568614,self,,True
+9570076,Proguanil Hydrochloride,6178111,salt_parent,,False
+9571075,Cefepime dihydrochloride monohydrate,5491295,salt_parent,,False
+9571107,Gemifloxacin,9571107,self,,False
+9574768,Tenofovir Alafenamide,9574768,self,,False
+9578005,Dexlansoprazole,9578005,self,,True
+9588170,Gemifloxacin Mesylate,9571107,salt_parent,,False
+9601226,Fosinopril,55891,isomer_merged,,True
+9690109,Armodafinil,9690109,self,,True
+9801310,Amphetamine Aspartate,3007,fragment_match,,True
+9804938,Macimorelin,9804938,self,,False
+9804992,Givinostat,9804992,self,,False
+9811704,Acarbose,9811704,self,,False
+9811834,Sacubitril,9811834,self,,False
+9812715,"Vancomycin, N3''-(2-(decylamino)ethyl)-29-(((phosphonomethyl)amino)methyl)-, hydrochloride (1:1)",3081362,salt_parent,,False
+9818306,Estradiol Acetate,9818306,self,,False
+9821849,Abiraterone Acetate,9821849,self,,False
+9827062,Arformoterol Tartrate,3083544,salt_parent,,True
+9829523,Midostaurin,9829523,self,,False
+9831415,Icosapent Ethyl,9831415,self,,False
+9837243,Brivaracetam,9837243,self,,False
+9838021,Tapentadol Hydrochloride,9838022,salt_parent,,False
+9838022,Tapentadol,9838022,self,,False
+9841440,Ibuprofen Lysine,3672,fragment_match,,False
+9845306,Paroxetine Mesylate,43815,salt_parent,,False
+9849808,Fesoterodine Fumarate,6918558,salt_parent,,False
+9852746,Paliperidone Palmitate,9852746,self,,False
+9853053,Lomitapide,9853053,self,,False
+9854489,Fluticasone Furoate,9854489,self,,False
+9855350,Gentamicin Sulfate,3467,manual_merge,mixture,False
+9864881,"2-(2,6-Dimethyl-4-((1E)-3-(4-(methylthio)phenyl)-3-oxo-1-propen-1-yl)phenoxy)-2-methylpropanoic acid",9864881,self,,False
+9865528,Mirabegron,9865528,self,,False
+9869929,Avanafil,9869929,self,,False
+9871419,Ticagrelor,9871419,self,,False
+9875401,Rivaroxaban,9875401,self,,False
+9876522,Amlodipine besylate; benazepril hydrochloride,9876522,no_parent_kept,combination,False
+9883933,Gabapentin Enacarbil,9883933,self,,False
+9887053,"cis-oxalato-trans-l-1,2-diaminocyclohexaneplatinum(II)",9887053,no_parent_kept,,False
+9887712,Dapagliflozin,9887712,self,,False
+9890250,Moxifloxacin hydrochloride monohydrate,152946,salt_parent,,False
+9893453,Mometasone Furoate Monohydrate,441336,salt_parent,,False
+9897015,Azithromycin Monohydrate,447043,salt_parent,,False
+9909912,Chromium nicotinate,9909912,counter_ion_kept,,False
+9911830,Tivozanib,9911830,self,,False
+9913767,Selexipag,9913767,self,,False
+9915743,Neratinib,9915743,self,,False
+9924495,Perampanel,9924495,self,,False
+9926791,Tofacitinib,9926791,self,,False
+9927978,Melphalan Hydrochloride,460612,salt_parent,,False
+9941444,Pasireotide,9941444,self,,False
+9948102,Pitolisant,9948102,self,,False
+9955977,Levocetirizine Dihydrochloride,1549000,salt_parent,,True
+9966051,Vortioxetine,9966051,self,,False
+9989226,Alumina,9989226,no_parent_kept,,False
+10011893,3-Nitrooxypropanol,10011893,self,,False
+10066813,2-(1-(1-(2-Chlorophenyl)-2-methoxy-2-oxoethyl)-4-sulfanyl-3-piperidinylidene) acetic acid,10066813,self,,False
+10071196,Pimavanserin,10071196,self,,False
+10096344,Linagliptin,10096344,self,,False
+10113978,Pazopanib,10113978,self,,False
+10127622,Selumetinib,10127622,self,,False
+10158453,Prasugrel Hydrochloride,6918456,salt_parent,,False
+10174505,Tofacitinib Citrate,9926791,fragment_match,,False
+10176082,Aluminum Hydroxide,10176082,no_parent_kept,,False
+10182969,Apixaban,10182969,self,,False
+10184653,Afatinib,10184653,self,,False
+10184665,Vilanterol,10184665,self,,False
+10199068,Fosfomycin Tromethamine,446987,fragment_match,,False
+10220503,Tasimelteon,10220503,self,,False
+10257882,Sparsentan,10257882,self,,False
+10275777,Betrixaban,10275777,self,,False
+10280735,Edoxaban,10280735,self,,False
+10295295,Palovarotene,10295295,self,,False
+10311306,Rolapitant,10311306,self,,False
+10313194,Cuprous Oxide,10313194,no_parent_kept,,False
+10324367,Boceprevir,10324367,self,,False
+10348973,Relugolix,10348973,self,,False
+10349032,Levalbuterol Tartrate,123600,fragment_match,,True
+10472693,Bempedoic Acid,10472693,self,,False
+10482134,Glycerol Phenylbutyrate,10482134,self,,False
+10898559,CID 10898559,10855299,salt_parent,,True
+11001318,Tafamidis,11001318,self,,False
+11167602,Regorafenib,11167602,self,,False
+11170867,Dotatate,11170867,self,,False
+11236126,Seladelpar,11236126,self,,False
+11237860,Lurasidone Hydrochloride,213046,salt_parent,,False
+11243969,Saxagliptin,11243969,self,,False
+11256587,Mavorixafor,11256587,self,,False
+11274356,Buprenorphine Hydrochloride; Naloxone Hydrochloride,11274356,no_parent_kept,combination,False
+11296583,Pirarubicin,11296583,self,,False
+11304743,Riociguat,11304743,self,,False
+11305985,"2,5,7,8-Tetramethyl-2-[(4R,8R)-4,8,12-trimethyltridecyl]chroman-6-ol acetate",11305985,self,,False
+11317439,Temsavir,11317439,self,,False
+11318905,Trofinetide,11318905,self,,False
+11329481,Sodium Methotrexate,126941,salt_parent,,False
+11354606,Eribulin,11354606,self,,False
+11363176,Ponesimod,11363176,self,,False
+11387895,Brimonidine Tartrate; timolol maleate,11387895,no_parent_kept,combination,False
+11450633,Alogliptin,11450633,self,,False
+11473982,Tranylcypromine Sulfate,5530,manual_merge,,True
+11479437,"Benzeneacetic acid, alpha-(hydroxymethyl)-, (3-endo)-8-methyl-8-azabicyclo(3.2.1)oct-3-yl ester, (alphaS)-, sulfate (2:1)",154417,salt_parent,,True
+11504295,Olodaterol,11504295,self,,False
+11519069,Umeclidinium bromide,11519070,salt_parent,,False
+11519741,Aclidinium Bromide,11434515,salt_parent,,False
+11529527,Azathioprine Sodium,2265,salt_parent,,False
+11547978,Tivozanib Hydrochloride,9911830,salt_parent,,False
+11561674,Apremilast,11561674,self,,False
+11597697,Lisdexamfetamine Dimesylate,11597698,salt_parent,,False
+11597698,Lisdexamfetamine,11597698,self,,False
+11610526,Lasmiditan,11610526,self,,False
+11626560,Crizotinib,11626560,self,,False
+11667832,Samidorphan,11667832,self,,False
+11671467,Fostamatinib,11671467,self,,False
+11672491,Pimavanserin Tartrate,10071196,salt_parent,,False
+11711114,Rilpivirine Hydrochloride,6451164,salt_parent,,False
+11711522,Olodaterol Hydrochloride,11504295,salt_parent,,False
+11751549,Losartan Potassium,3961,salt_parent,,False
+11753673,Revefenacin,11753673,self,,False
+11765960,Alpha-acetyldigoxin,11765960,self,,False
+11949646,Empagliflozin,11949646,self,,False
+11954344,Carvedilol Phosphate,2585,salt_parent,,False
+11984562,Bupropion Hydrobromide,444,salt_parent,,False
+12068809,Perindopril arginine,107807,fragment_match,,False
+14720269,Rabeprazole Sodium,5029,salt_parent,,False
+15008962,Pantoprazole Sodium,4679,salt_parent,,False
+15181202,Sorbitan trioctadecanoate,15181202,self,,False
+15951529,Enzalutamide,15951529,self,,False
+15981237,Resmetirom,15981237,self,,False
+15981397,Vonoprazan,15981397,self,,False
+16004692,Macitentan,16004692,self,,False
+16046056,Stiolto Respimat,16046056,no_parent_kept,combination,False
+16046126,"(13R,15S)-13-Methyl-16-oxa-8,9,12,22,24-pentaazahexacyclo(15.6.2.16,9.1,12,15.0,2,7.0,21,25)heptacosa-1(24),2,4,6,17(25),18,20-heptaene-23,26-dione",16046126,self,,False
+16048656,Esomeprazole Strontium,9568614,salt_parent,,True
+16051935,Morphine Sulfate,5288826,salt_parent,,False
+16051948,Quinine Sulfate,3034034,salt_parent,,True
+16051968,Haloperidol Lactate,3559,salt_parent,,False
+16088021,Alogliptin Benzoate,11450633,salt_parent,,False
+16119814,Caspofungin,2826718,isomer_merged,,True
+16129703,Desirudin,16129703,self,,False
+16129704,Bivalirudin,16129704,self,,False
+16129706,Somatostatin,16129706,self,,False
+16129708,Carperitide,16129708,self,,False
+16131098,Insulin Pork,16131098,self,,False
+16132265,Corticotropin,16132265,self,,False
+16132283,Glucagon,16132283,self,,False
+16132418,Insulin Aspart,16132418,no_parent_kept,mixture,False
+16132438,Insulin Lispro,16132438,no_parent_kept,mixture,False
+16134956,Liraglutide,16134956,self,,False
+16135415,Ziconotide,16135415,self,,False
+16136912,Oritavancin,16136912,self,,False
+16137271,Insulin Detemir,16137271,self,,False
+16204922,Warfarin Sodium,54678486,salt_parent,,True
+16220016,Calcitonin Salmon,16220016,self,,False
+16220172,Ivacaftor,16220172,self,,True
+16222096,Cobimetinib,16222096,self,,False
+16678941,Lumacaftor,16678941,self,,False
+16722836,Fedratinib,16722836,self,,False
+16759173,Pravastatin Sodium,54687,salt_parent,,False
+16760703,Sodium Valproate,3121,salt_parent,,False
+17747012,Esomeprazole magnesium dihydrate,9568614,salt_parent,,True
+17755248,Eribulin Mesylate,11354606,salt_parent,,False
+17756656,"Cilastatin, Imipenem Drug Combination",17756656,no_parent_kept,combination,False
+20848874,Aminophylline Dihydrate,2153,salt_parent,,False
+21155870,Codeine Sulfate,5284371,salt_parent,,False
+21195079,gamma-Glutamyl hydrolase,21195079,no_parent_kept,,False
+21302490,Lumateperone,21302490,self,,False
+21585658,Daptomycin,21585658,self,,False
+22083401,Cevimeline hydrochloride anhydrous,18642481,salt_parent,,True
+22814120,Glucose Monohydrate,107526,salt_parent,,False
+23634441,Vadadustat,23634441,self,,False
+23642301,Elacestrant,23642301,self,,False
+23658607,Remimazolam Besylate,9867812,salt_parent,,False
+23662349,Allopurinol Sodium,135401907,salt_parent,,False
+23663413,Treprostinil Sodium,6918140,salt_parent,,False
+23663870,Sodium Oxybate,10413,salt_parent,,False
+23663956,Divalproex Sodium,3121,salt_parent,,False
+23663996,Montelukast Sodium,5281040,salt_parent,,False
+23664709,Penicillin G Potassium,5904,salt_parent,,False
+23665411,Tolmetin Sodium,5509,salt_parent,,False
+23665591,Potassium Clavulanate,5280980,salt_parent,,False
+23665637,Amoxicillin-Potassium Clavulanate Combination,23695837,manual_merge,combination,True
+23665721,Acyclovir Sodium,135398513,salt_parent,,False
+23666110,Liothyronine Sodium,5920,salt_parent,,False
+23666112,Levothyroxine Sodium,5819,salt_parent,,True
+23666118,Micafungin Sodium,477468,salt_parent,,False
+23666456,Sodium Lactate,23666456,counter_ion_kept,,False
+23667548,Sodium Ascorbate,54670067,salt_parent,,False
+23667642,Diclofenac Potassium,3033,salt_parent,,False
+23668479,Raltegravir Potassium,54671008,salt_parent,,False
+23668825,Sodium Ethacrynate,3278,salt_parent,,False
+23668834,Penicillin G Sodium,5904,salt_parent,,False
+23670461,"Thyroxine, DL-, sodium salt",5819,isomer_merged,,True
+23672064,Monosodium phosphate,23672064,no_parent_kept,,False
+23672301,Sodium Gluconate,23672301,counter_ion_kept,,False
+23672589,Sodium Amidotrizoate,2140,salt_parent,,False
+23674541,Esomeprazole Sodium,9568614,salt_parent,,True
+23674889,Phenobarbital Sodium,4763,salt_parent,,False
+23675322,Cefazolin Sodium,33255,salt_parent,,False
+23675744,Chlorothiazide Sodium,2720,salt_parent,,False
+23676152,Pentobarbital Sodium,4737,salt_parent,,False
+23676225,"Estrogens, Conjugated Synthetic A",168708,salt_parent,,False
+23679527,Fluvastatin Sodium,1548972,salt_parent,,False
+23680530,Methylprednisolone Sodium Succinate,16923,salt_parent,,False
+23681059,Naproxen Sodium,156391,salt_parent,,False
+23681451,Fosinopril Sodium,55891,salt_parent,,True
+23694214,Hydrocortisone Sodium Succinate,16623,salt_parent,,False
+23695837,Amoxicillin; Clavulanate Potassium,23695837,no_parent_kept,combination,True
+23695841,Piperacillin Sodium; Tazobactam Sodium,23695841,no_parent_kept,combination,True
+23700083,Ganciclovir Sodium,135398740,salt_parent,,False
+23724843,Zosyn,23695841,manual_merge,combination,True
+23724881,Hydrocodone Bitartrate,5284569,fragment_match,,False
+23725083,Darunavir Ethanolate,213039,salt_parent,,False
+24764414,Alogliptin Benzoate; Pioglitazone Hydrochloride,24764414,no_parent_kept,combination,False
+24812732,Bedaquiline Fumarate,5388906,salt_parent,,False
+24812758,Canagliflozin,24812758,self,,False
+24821094,Ibrutinib,24821094,self,,False
+24826799,Ponatinib,24826799,self,,False
+24831714,Sotagliflozin,24831714,self,,False
+24847804,Albuterol sulfate; ipratropium bromide,24847804,no_parent_kept,combination,False
+24847961,Aspirin mixture with Butalbital and Caffeine,24847961,no_parent_kept,combination,False
+24848119,Polythiazide; reserpine,24848119,no_parent_kept,combination,False
+24866733,Nebivolol Hydrochloride,71301,manual_merge,,True
+24872560,Apalutamide,24872560,self,,False
+24873435,Simeprevir,24873435,self,,False
+24889392,Quizartinib,24889392,self,,False
+24936221,Farxiga,9887712,salt_parent,,False
+24965990,Suvorexant,24965990,self,,False
+24970412,Tafamidis Meglumine,11001318,fragment_match,,False
+25014811,Diazoxide choline,3019,fragment_match,,False
+25022378,Edoxaban tosylate monohydrate,10280735,salt_parent,,False
+25025298,Telotristat,25025298,self,,False
+25062766,Momelotinib,25062766,self,,False
+25101874,"(2R)-2-((4-(((3,4-Dihydro-2H-pyrano(2,3-c)pyridin-6-yl)methyl)amino)-1-piperidinyl)methyl)-1,2-dihydro-3H,8H-2a,5,8a-triazaacenaphthylene-3,8-dione",25101874,self,,False
+25102846,Cabozantinib S-malate,25102847,salt_parent,,False
+25102847,Cabozantinib,25102847,self,,False
+25126798,Ruxolitinib,25126798,self,,True
+25127112,Jakafi,25126798,salt_parent,,True
+25137844,Cevimeline,18642481,isomer_merged,,True
+25145656,Capmatinib,25145656,self,,False
+25151352,Pexidartinib,25151352,self,,False
+25151504,Cobicistat,25151504,self,,False
+25154714,Daclatasvir,25154714,self,,False
+25161177,Tovorafenib,25161177,self,,False
+25166913,Glasdegib,25166913,self,,False
+25181577,Telotristat Ethyl,25181577,self,,False
+25184035,Quizartinib Dihydrochloride,24889392,salt_parent,,False
+25195624,Bexagliflozin,25195624,self,,False
+42611257,Vemurafenib,42611257,self,,False
+44147212,Zestoretic,44147212,no_parent_kept,combination,False
+44148177,Dextroamphetamine Saccharate,5826,fragment_match,,True
+44153906,Bisoprolol fumarate and hydrochlorothiazide,44153906,no_parent_kept,combination,False
+44205240,Baricitinib,44205240,self,,False
+44462760,Dabrafenib,44462760,self,,False
+44472635,Vibegron,44472635,self,,False
+44475014,Hydroxocobalamin,6713940,salt_parent,,True
+44481893,Amlodipine Benzoate,2162,salt_parent,,True
+44585614,Colistimethate Sodium,44585614,self,,False
+44599207,Siponimod,44599207,self,,False
+44603531,Grazoprevir,44603531,self,,False
+44623998,Etrasimod,44623998,self,,False
+44624336,Etrasimod Arginine,44623998,salt_parent,,False
+44631912,Ribociclib,44631912,self,,False
+44632368,Esketamine Hydrochloride,182137,salt_parent,,True
+44814423,Ertugliflozin,44814423,self,,False
+45110509,Paritaprevir,45110509,self,,False
+45138674,Letermovir,45138674,self,,False
+45357473,"Estrogens, Conjugated",45357473,manual_keep,,False
+45375808,Sofosbuvir,45375808,self,,False
+45375887,Vonoprazan Fumarate,15981397,salt_parent,,False
+45588096,Exenatide,45588096,self,,False
+46199646,"1-(2,2-Difluoro-1,3-benzodioxol-5-yl)-N-(1-((2R)-2,3-dihydroxypropyl)-6-fluoro-2-(2-hydroxy-1,1-dimethylethyl)-1H-indol-5-yl)cyclopropanecarboxamide",46199646,self,,False
+46216142,Dolutegravir Sodium,54726191,salt_parent,,False
+46220502,Abemaciclib,46220502,self,,False
+46892186,Fostemsavir Tromethamine,11319217,salt_parent,,False
+46908927,Ponatinib Hydrochloride,24826799,salt_parent,,False
+49803313,Gilteritinib,49803313,self,,False
+49831411,Aripiprazole Lauroxil,49831411,self,,False
+49836084,Benzhydrocodone,49836084,self,,False
+49841217,Avacopan,49841217,self,,False
+49846579,Venetoclax,49846579,self,,False
+50922675,Encorafenib,50922675,self,,False
+51049968,Rimegepant,51049968,self,,False
+52938427,Ozanimod,52938427,self,,False
+53297457,Oritavancin Diphosphate,16136912,salt_parent,,False
+53472683,Zavegepant,53472683,self,,False
+53477580,Formoterol Fumarate,3410,manual_merge,,True
+53629521,Bismuth Subsalicylate,53629521,counter_ion_kept,,False
+54670067,L-Ascorbic Acid,54670067,self,,False
+54671008,Raltegravir,54671008,self,,False
+54671203,"4-(Dimethylamino)-1,5,10,11,12a-pentahydroxy-6-methyl-3,12-dioxo-3,4,4a,5,5a,6,12,12a-octahydrotetracene-2-carboximidic acid",54671203,self,,False
+54675776,Tetracycline,54675776,self,,False
+54675783,Minocycline,54675783,self,,False
+54676038,Dicoumarol,54676038,self,,False
+54676228,Piroxicam,54676228,self,,False
+54676537,Acenocoumarol,54676537,self,,False
+54677470,Meloxicam,54677470,self,,False
+54678486,Warfarin,54678486,self,,True
+54680692,Phenprocoumon,54680692,self,,False
+54682461,Tipranavir,54682461,self,,False
+54684141,Teriflunomide,54684141,self,,False
+54684461,Invertin,54671203,salt_parent,,False
+54684598,(R)-Warfarin,54678486,isomer_merged,,True
+54685925,Minocycline hydrochloride,54675783,salt_parent,,False
+54686183,Doryx,54671203,salt_parent,,False
+54686904,Tigecycline,54686904,self,,False
+54688261,(S)-Warfarin,54678486,isomer_merged,,True
+54690031,Lornoxicam,54690031,self,,False
+54704426,"2-Naphthacenecarboxamide, 4-(dimethylamino)-1,4,4a,5,5a,6,11,12a-octahydro-3,6,10,12,12a-pentahydroxy-6-methyl-1,11-dioxo-, hydrochloride (1:1), (4S,4aS,5aS,6S,12aS)-",54675776,salt_parent,,False
+54713659,Cabotegravir,54713659,self,,False
+54726191,Dolutegravir,54726191,self,,False
+54726192,Tp-434,54726192,self,,False
+54767916,Ombitasvir,54767916,self,,False
+56640146,Dasabuvir,56640146,self,,False
+56841571,Dorzolamide hydrochloride and timolol maleate,56841571,no_parent_kept,combination,False
+56841818,Acetaminophen; caffeine; dihydrocodeine bitartrate,56841818,no_parent_kept,combination,False
+56842252,Aspirin; Butalbital; Caffeine; Codeine Phosphate,56842252,no_parent_kept,combination,False
+56843331,Semaglutide,56843331,self,,False
+56843850,Vortioxetine Hydrobromide,9966051,salt_parent,,False
+56843903,Bupivacaine Hydrochloride; Epinephrine Bitartrate,56843903,no_parent_kept,combination,False
+56944144,Lemborexant,56944144,self,,False
+56959087,Naloxegol,56959087,self,,False
+56960363,Ensartinib,56960363,self,,False
+57379345,Ceritinib,57379345,self,,False
+57495353,Leniolisib,57495353,self,,False
+58031952,Pibrentasvir,58031952,self,,False
+58076382,Lefamulin,58076382,self,,False
+58460047,Doravirine,58460047,self,,False
+60150535,Finerenone,60150535,self,,False
+60196398,Atropine sulfate,174174,salt_parent,,True
+66553195,Oliceridine,66553195,self,,False
+66558664,Tazemetostat,66558664,self,,False
+66828839,Glecaprevir,66828839,self,,False
+66871065,Primaxin,66871065,no_parent_kept,combination,False
+67171867,Darolutamide,67171867,self,,False
+67462786,Erdafitinib,67462786,self,,False
+67505836,Ledipasvir,67505836,self,,False
+67517580,Fedratinib Hydrochloride,16722836,salt_parent,,False
+67683363,Velpatasvir,67683363,self,,False
+69165622,Levamlodipine Maleate,9822750,salt_parent,,True
+70691388,Pramlintide,70691388,self,,False
+71464713,Acoramidis,71464713,self,,False
+71470491,Deutivacaftor,71470491,self,,True
+71492247,Tenofovir Alafenamide Fumarate,9574768,salt_parent,,False
+71544786,Fosnetupitant,71544787,salt_parent,,False
+71586738,Rimegepant Sulfate,51049968,salt_parent,,False
+71587201,Magnesium Gluconate,71587201,counter_ion_kept,,False
+71587816,Amphetamine aspartate monohydrate,3007,fragment_match,,True
+71587953,Tenapanor,71587953,self,,False
+71602803,Voxelotor,71602803,self,,False
+71657455,Ivosidenib,71657455,self,,False
+71661251,Elbasvir,71661251,self,,False
+71731823,Lorlatinib,71731823,self,,False
+71761627,Tazemetostat Hydrobromide,66558664,salt_parent,,False
+72165228,Asciminib,72165228,self,,False
+72196309,Isavuconazonium Sulfate,6918606,salt_parent,,False
+72202474,Taletrectinib,72202474,self,,False
+72694302,"3-(4-((2R)-2-aminopropoxy)phenyl)-N-((1R)-1-(3-fluorophenyl)ethyl)imidazo(1,2-b)pyridazin-6-amine;hexanedioic acid",72202474,salt_parent,,False
+72704611,Deuruxolitinib,72704611,self,,True
+72710735,Arimoclomol Citrate,208924,fragment_match,,False
+73049652,Gadofosveset Trisodium,73049652,manual_keep,,False
+73416227,Cevimeline Hydrochloride,18642481,salt_parent,,True
+73442840,Deutetrabenazine,73442840,self,,True
+76966897,Lutetium Lu 177 Dotatate,11170867,salt_parent,,False
+76970819,Gilteritinib Fumarate,49803313,salt_parent,,False
+77050711,Oteseconazole,77050711,self,,False
+78131177,Tenapanor Hydrochloride,71587953,salt_parent,,False
+78323835,"N-(cis-3-(Methyl(7H-pyrrolo(2,3-d)pyrimidin-4-yl)amino)cyclobutyl)-1-propanesulfonamide",78323835,self,,False
+86278362,Pegvaliase,86278362,self,,False
+89683805,Enasidenib,89683805,self,,False
+89921642,Voxilaprevir,89921642,self,,False
+90214495,Leniolisib Phosphate,57495353,salt_parent,,False
+90311989,Bictegravir,90311989,self,,False
+90467622,Iptacopan,90467622,self,,False
+90472060,Lixisenatide,90472060,self,,False
+90478690,Tetraferric Tricitrate Decahydrate,90478690,counter_ion_kept,,False
+91617630,Daprodustat,91617630,self,,False
+91618104,Ozanimod Hydrochloride,52938427,salt_parent,,False
+91667825,Bismuth Subcitrate Potassium,91667825,counter_ion_kept,,False
+91758782,Seladelpar Lysine,11236126,salt_parent,,False
+91971505,Bremelanotide Acetate,9941379,salt_parent,,False
+92044406,"Sodium 6-[6-[6-[5-acetamido-4,6-dihydroxy-2-(sulfooxymethyl)oxan-3-yl]oxy-2-carboxy-4-hydroxy-5-sulfooxyoxan-3-yl]oxy-2-(hydroxymethyl)-5-(sulfoamino)-4-sulfooxyoxan-3-yl]oxy-3,4-dihydroxy-5-sulfooxyoxane-2-carboxylic acid",772,salt_parent,,False
+118023034,Avapritinib,118023034,self,,False
+118107483,Remibrutinib,118107483,self,,False
+118115473,Ritlecitinib,118115473,self,,False
+118323590,Danicopan,118323590,self,,False
+118856773,Lepirudin,118856773,self,,False
+118984375,Insulin Human,118984375,self,,False
+118984454,Insulin Glargine,118984454,self,,False
+118984456,Pramlintide Acetate,70691388,salt_parent,,False
+118984462,Insulin Degludec,118984462,self,,False
+119058029,Bazlitoran,119058029,self,,False
+121365142,Sebetralstat,121365142,self,,False
+121490161,Rucaparib Camsylate,121490161,no_parent_kept,,False
+122201352,Capmatinib Hydrochloride,25145656,salt_parent,,False
+124081865,Trilaciclib dihydrochloride,68029831,salt_parent,,False
+126961379,Dasiglucagon,126961379,self,,False
+129894493,Somapacitan,129894493,self,,False
+131801472,Dolutegravir sodium; rilpivirine hydrochloride,131801472,no_parent_kept,combination,False
+132212657,Revumenib,132212657,self,,False
+133082086,Asciminib Hydrochloride,72165228,salt_parent,,False
+133082658,Lenacapavir,133082658,self,,False
+134168328,Paltusotine,134168328,self,,False
+134436906,Selpercatinib,134436906,self,,False
+134587348,Elexacaftor,134587348,self,,False
+134819878,Zavegepant hydrochloride,53472683,salt_parent,,False
+135398513,Acyclovir,135398513,self,,False
+135398579,Sepiapterin,135398579,self,,False
+135398658,Folic Acid,135398658,self,,False
+135398735,Rifampicin,135398735,self,,False
+135398737,Clozapine,135398737,self,,False
+135398739,Didanosine,135398739,self,,False
+135398740,Ganciclovir,135398740,self,,False
+135398742,Valacyclovir,135398742,self,,False
+135398744,Sildenafil,135398744,self,,False
+135398745,Olanzapine,135398745,self,,False
+135398747,Pralidoxime,135398747,self,,False
+135398752,Oxypurinol,135398752,self,,False
+135400189,Vardenafil,135400189,self,,False
+135401907,Allopurinol,135401907,self,,False
+135403648,Leucovorin,135403648,self,,False
+135403821,Rifapentine,135403821,self,,False
+135409400,Anagrelide,135409400,self,,False
+135409642,Azilsartan Medoxomil,135409642,self,,False
+135410875,Pemetrexed,135410875,self,,False
+135413494,Anagrelide Hydrochloride,135409400,salt_parent,,False
+135413496,Balsalazide Disodium,54585,salt_parent,,False
+135413505,Olsalazine sodium,22419,salt_parent,,False
+135413520,Pemetrexed Disodium,135410875,salt_parent,,False
+135413523,Sildenafil Citrate,135398744,salt_parent,,False
+135413534,Valganciclovir Hydrochloride,135413535,salt_parent,,False
+135413535,Valganciclovir,135413535,self,,False
+135413536,Aprepitant,135413536,self,,False
+135413538,Fosaprepitant,135413538,self,,False
+135415564,Rifabutina,135415564,self,,False
+135415867,Azilsartan,135415867,self,,False
+135423438,Nintedanib,135423438,self,,False
+135438569,Vardenafil Hydrochloride,135400189,salt_parent,,False
+135445761,Pralidoxime Chloride,135398747,salt_parent,,False
+135449331,Eltrombopag olamine,135449332,salt_parent,,False
+135449332,Eltrombopag,135449332,self,,False
+135564391,Levomefolate Calcium,135398561,salt_parent,,False
+135564527,Pemetrexed Disodium Hemipentahydrate,135410875,salt_parent,,False
+135564751,Pemetrexed disodium heptahydrate,135410875,salt_parent,,False
+135564864,Fosaprepitant Dimeglumine,135413538,salt_parent,,False
+135565082,Talazoparib,135565082,self,,False
+135565128,Fimaporfin,135565128,no_parent_kept,mixture,False
+135565166,Pemetrexed monohydrate,135410875,salt_parent,,False
+135565321,Anagrelide Hydrochloride Hydrate,135409400,salt_parent,,False
+135565654,Talazoparib Tosylate,135565082,salt_parent,,False
+135565674,Dabigatran Etexilate,135565674,self,,True
+135566083,Dabigatran Etexilate Mesylate,135565674,manual_merge,,True
+137528262,Berotralstat,137528262,self,,False
+138320013,Ensartinib Hydrochloride,56960363,salt_parent,,False
+139030242,Berotralstat Hydrochloride,137528262,salt_parent,,False
+139399801,Vanzacaftor,139399801,self,,False
+145722621,Ritlecitinib tosylate,118115473,fragment_match,,False
+153435888,Lenacapavir Sodium,133082658,salt_parent,,False
+154572727,Deuruxolitinib Phosphate,72704611,salt_parent,,True
+155804637,Octreotide Acetate,448601,salt_parent,,False
+155903259,Nirmatrelvir,155903259,self,,False
+157010649,Eltrombopag choline,135449332,salt_parent,,False
+157010667,Fingolimod Lauryl Sulfate,107970,fragment_match,,False
+165411903,Lumefantrine co-artemether,165411903,no_parent_kept,combination,False
+166177189,BI 1015550,166177189,self,,False
+166567236,CID 166567236,166567236,self,,False
+166596686,Cyanocobalamin,129900244,salt_parent,,False
+168324398,Insulin-glulisine,168324398,self,,False
+169490859,Revumenib citrate,132212657,salt_parent,,False

@@ -1,0 +1,383 @@
+openapi: 3.1.0
+info:
+  title: DDI Project API
+  version: 1.0.0
+  description: |
+    Proposed API contract for the DDI Project frontend and interchangeable drug-interaction
+    prediction algorithms. This specification describes the interface only; it does not
+    implement an API or a prediction model.
+
+    Drug records are based on `cid_unique.xlsx` (including `cid` and `cid_title`).
+    Labeled interaction records are based on `edges_reduced 1.xlsx` (including
+    `drug1_cid`, `drug2_cid`, `interaction_label`, `sentence`, `section`, and `effect`).
+    The interaction workbook has no explicit negative-pair label column. Algorithms must
+    not interpret a missing pair as proof that no interaction exists. Return
+    `indeterminate` when the selected algorithm cannot support a defensible decision.
+servers:
+  - url: http://localhost:8000
+    description: Local Python backend
+tags:
+  - name: Predictions
+  - name: Drugs
+  - name: Algorithms
+paths:
+  /api/v1/predictions:
+    post:
+      tags: [Predictions]
+      operationId: predictDrugInteraction
+      summary: Predict the interaction between two drugs
+      description: |
+        Runs the requested algorithm, or the backend's configured default, against two
+        distinct drugs. Drug names must resolve unambiguously. Algorithms that have not
+        been trained and validated for negative predictions should return
+        `indeterminate` rather than `no_interaction`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PredictionRequest'
+            example:
+              drugs:
+                - cid: 5503
+                - name: Miconazole
+              algorithm_id: baseline-v1
+      responses:
+        '200':
+          description: Prediction completed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PredictionResponse'
+              example:
+                drugs:
+                  - cid: 5503
+                    name: Tolinase
+                  - cid: 4189
+                    name: Miconazole
+                algorithm:
+                  id: baseline-v1
+                  version: 1.0.0
+                outcome: interaction
+                interaction_scores:
+                  - label: hypoglycemia
+                    score: 0.87
+        '404':
+          description: Requested algorithm was not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '422':
+          description: Invalid, ambiguous, or duplicate drug references
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '503':
+          description: No prediction algorithm is available
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/v1/drugs:
+    get:
+      tags: [Drugs]
+      operationId: listDrugs
+      summary: Search the drug directory
+      description: |
+        Searches drug records from `cid_unique.xlsx`. Search is case-insensitive and
+        matches drug names; results are paginated. Names are not guaranteed to be unique,
+        so use the returned CID to identify a drug in prediction requests.
+      parameters:
+        - name: q
+          in: query
+          required: false
+          description: Name search text. Omit to browse the directory.
+          schema:
+            type: string
+            minLength: 1
+        - name: limit
+          in: query
+          required: false
+          description: Maximum number of records to return.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 20
+        - name: offset
+          in: query
+          required: false
+          description: Number of matching records to skip.
+          schema:
+            type: integer
+            minimum: 0
+            default: 0
+      responses:
+        '200':
+          description: Matching drugs
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DrugPage'
+        '400':
+          description: Invalid pagination or search parameters
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '503':
+          description: Drug directory is unavailable
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/v1/drugs/{cid}:
+    get:
+      tags: [Drugs]
+      operationId: getDrug
+      summary: Get a drug by CID
+      parameters:
+        - name: cid
+          in: path
+          required: true
+          description: PubChem compound identifier from the drug directory.
+          schema:
+            type: integer
+            minimum: 1
+      responses:
+        '200':
+          description: Drug record
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Drug'
+        '404':
+          description: Drug CID was not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '503':
+          description: Drug directory is unavailable
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/v1/algorithms:
+    get:
+      tags: [Algorithms]
+      operationId: listAlgorithms
+      summary: List available prediction algorithms
+      description: |
+        Returns algorithms that can be selected with `algorithm_id`. The backend may
+        choose a configured default when `algorithm_id` is omitted from a prediction
+        request.
+      responses:
+        '200':
+          description: Available algorithms
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AlgorithmList'
+        '503':
+          description: Algorithm registry is unavailable
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+components:
+  schemas:
+    DrugReference:
+      description: Identify a drug by its database CID or a name that resolves unambiguously.
+      oneOf:
+        - type: object
+          required: [cid]
+          properties:
+            cid:
+              type: integer
+              minimum: 1
+          additionalProperties: false
+        - type: object
+          required: [name]
+          properties:
+            name:
+              type: string
+              minLength: 1
+              examples: [Miconazole]
+          additionalProperties: false
+
+    PredictionRequest:
+      type: object
+      required: [drugs]
+      properties:
+        drugs:
+          type: array
+          description: Exactly two distinct drug references.
+          minItems: 2
+          maxItems: 2
+          items:
+            $ref: '#/components/schemas/DrugReference'
+        algorithm_id:
+          type: string
+          minLength: 1
+          description: Optional ID from GET /api/v1/algorithms. Omit to use the configured default.
+      additionalProperties: false
+
+    PredictionResponse:
+      type: object
+      required: [drugs, algorithm, outcome, interaction_scores]
+      properties:
+        drugs:
+          type: array
+          description: Canonical drug identities in the same order as the request.
+          minItems: 2
+          maxItems: 2
+          items:
+            $ref: '#/components/schemas/ResolvedDrug'
+        algorithm:
+          $ref: '#/components/schemas/AlgorithmReference'
+        outcome:
+          type: string
+          enum: [interaction, no_interaction, indeterminate]
+          description: |
+            Overall model decision. Use indeterminate when the algorithm cannot support
+            a reliable decision. A negative decision must not be inferred solely from
+            the absence of a labeled pair in the supplied dataset.
+        interaction_scores:
+          type: array
+          description: Ranked interaction-label scores; may be empty when outcome is indeterminate.
+          items:
+            $ref: '#/components/schemas/InteractionScore'
+      additionalProperties: false
+
+    InteractionScore:
+      type: object
+      required: [label, score]
+      properties:
+        label:
+          type: string
+          description: Predicted interaction class, corresponding to interaction_label/effect values where applicable.
+        score:
+          type: number
+          minimum: 0
+          maximum: 1
+          description: Normalized model score; not necessarily a calibrated probability.
+      additionalProperties: false
+
+    ResolvedDrug:
+      type: object
+      required: [cid, name]
+      properties:
+        cid:
+          type: integer
+          minimum: 1
+        name:
+          type: string
+          description: Canonical display name, based on cid_title.
+      additionalProperties: false
+
+    Drug:
+      type: object
+      required: [cid, name]
+      properties:
+        cid:
+          type: integer
+          minimum: 1
+        name:
+          type: string
+          description: Drug title, based on cid_title.
+        inchikey:
+          type: [string, 'null']
+          description: InChIKey from the source drug record, when present.
+        smiles:
+          type: [string, 'null']
+          description: SMILES representation from the source drug record, when present.
+        parent_cid:
+          type: [integer, 'null']
+          description: Parent CID from the source record, when available.
+        parent_name:
+          type: [string, 'null']
+          description: Parent title from the source record, when available.
+      additionalProperties: false
+
+    DrugPage:
+      type: object
+      required: [items, total, limit, offset]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Drug'
+        total:
+          type: integer
+          minimum: 0
+          description: Total matching records before pagination.
+        limit:
+          type: integer
+          minimum: 1
+        offset:
+          type: integer
+          minimum: 0
+      additionalProperties: false
+
+    AlgorithmReference:
+      type: object
+      required: [id, version]
+      properties:
+        id:
+          type: string
+        version:
+          type: string
+          description: Version of the algorithm or model used for this prediction.
+      additionalProperties: false
+
+    Algorithm:
+      type: object
+      required: [id, version, name, description]
+      properties:
+        id:
+          type: string
+        version:
+          type: string
+          description: Version of the algorithm or model.
+        name:
+          type: string
+        description:
+          type: string
+        supports_negative_predictions:
+          type: boolean
+          description: Whether this algorithm is validated to return no_interaction.
+      additionalProperties: false
+
+    AlgorithmList:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Algorithm'
+      additionalProperties: false
+
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code:
+              type: string
+              examples: [drug_not_found]
+            message:
+              type: string
+              examples: [No drug was found for CID 123.]
+          additionalProperties: false
+      additionalProperties: false

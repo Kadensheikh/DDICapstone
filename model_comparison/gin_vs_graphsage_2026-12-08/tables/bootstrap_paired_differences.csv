@@ -1,0 +1,13 @@
+seed,comparison,metric,mean_diff,lo,hi,share_gt0
+0,graphsage - gin,auroc,0.18280,0.14631,0.21829,1.00000
+0,graphsage - gin,auprc,0.16717,0.12841,0.20632,1.00000
+0,graphsage - gin,mf1,0.14195,0.09681,0.18753,1.00000
+0,gin - baseline_popularity,auroc,0.04292,0.01367,0.07256,0.99800
+0,gin - baseline_popularity,auprc,0.03021,0.00011,0.05891,0.97550
+0,gin - baseline_popularity,mf1,-0.09553,-0.13745,-0.05255,0.00000
+0,graphsage - baseline_popularity,auroc,0.22572,0.19449,0.25703,1.00000
+0,graphsage - baseline_popularity,auprc,0.19738,0.16493,0.23028,1.00000
+0,graphsage - baseline_popularity,mf1,0.04642,-0.00265,0.09374,0.96850
+1,gin - baseline_popularity,auroc,0.11918,0.09383,0.14588,1.00000
+1,gin - baseline_popularity,auprc,0.08726,0.06003,0.11537,1.00000
+1,gin - baseline_popularity,mf1,-0.02407,-0.08110,0.03030,0.18800

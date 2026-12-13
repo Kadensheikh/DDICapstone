@@ -1,0 +1,30 @@
+{
+  "model": "GraphSAGE encoder (2x SAGEConv, mean) + dot-product decoder",
+  "data": "edges_clean.parquet, merged drug_id",
+  "seed": 0,
+  "split_file": "splits/pairsplit2_seed0.csv",
+  "in_dim": 2049,
+  "hidden": 256,
+  "out_dim": 128,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "neg_ratio": 1,
+  "disjoint_frac": 0.3,
+  "epochs": 500,
+  "patience": 50,
+  "log_every": 25,
+  "split_prefix": "pairsplit2",
+  "fp_bits": 2048,
+  "smiles_rule": "parent_smiles else cid_smiles; prefer the CID equal to drug_id",
+  "best_epoch": 377,
+  "val": {
+    "auroc": 0.7961065475562883,
+    "auprc": 0.7788872908773767
+  },
+  "test": {
+    "auroc": 0.7628535689980733,
+    "auprc": 0.736068496933789
+  },
+  "saved": "2026-11-23"
+}
