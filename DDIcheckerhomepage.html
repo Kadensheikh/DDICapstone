@@ -196,6 +196,11 @@
             font-weight: 650;
         }
 
+        .autocomplete {
+            position: relative;
+            min-width: 0;
+        }
+
         .field input,
         .directory-search input {
             width: 100%;
@@ -219,6 +224,53 @@
         .directory-search input:focus {
             border-color: #57a989;
             box-shadow: 0 0 0 3px rgba(19, 121, 91, 0.1);
+        }
+
+        .suggestions {
+            position: absolute;
+            z-index: 5;
+            top: calc(100% + 6px);
+            right: 0;
+            left: 0;
+            max-height: 260px;
+            overflow-y: auto;
+            margin: 0;
+            padding: 5px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 12px 28px rgba(27, 57, 46, 0.14);
+            list-style: none;
+        }
+
+        .suggestion-option,
+        .suggestion-message {
+            padding: 9px 10px;
+            border-radius: 6px;
+            color: var(--ink);
+            font-size: 13px;
+        }
+
+        .suggestion-option {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+        }
+
+        .suggestion-option:hover,
+        .suggestion-option[aria-selected="true"] {
+            background: var(--green-pale);
+        }
+
+        .suggestion-cid {
+            flex: 0 0 auto;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .suggestion-message {
+            color: var(--muted);
         }
 
         .plus-mark {
@@ -370,6 +422,10 @@
             width: min(100%, 300px);
             display: flex;
             gap: 8px;
+        }
+
+        .directory-search .autocomplete {
+            flex: 1;
         }
 
         .directory-search input {
@@ -570,12 +626,18 @@
                 <div class="drug-fields">
                     <div class="field">
                         <label for="drug-one">First drug</label>
-                        <input id="drug-one" name="drugOne" type="text" placeholder="e.g. Drug name" autocomplete="off" required>
+                        <div class="autocomplete">
+                            <input id="drug-one" name="drugOne" type="text" placeholder="e.g. Drug name" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="drug-one-suggestions" required>
+                            <ul class="suggestions" id="drug-one-suggestions" role="listbox" hidden></ul>
+                        </div>
                     </div>
                     <span class="plus-mark" aria-hidden="true">+</span>
                     <div class="field">
                         <label for="drug-two">Second drug</label>
-                        <input id="drug-two" name="drugTwo" type="text" placeholder="e.g. Drug name" autocomplete="off" required>
+                        <div class="autocomplete">
+                            <input id="drug-two" name="drugTwo" type="text" placeholder="e.g. Drug name" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="drug-two-suggestions" required>
+                            <ul class="suggestions" id="drug-two-suggestions" role="listbox" hidden></ul>
+                        </div>
                     </div>
                 </div>
                 <button class="check-button" type="submit">
@@ -590,7 +652,7 @@
                         <path d="M12 3.5 21 20H3l9-16.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
                         <path d="M12 9v4.5m0 3h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
                     </svg>
-                    <span>This tool is for informational purposes and is not a substitute for professional medical advice.</span>
+                    <span>This tool is for informational purposes only. It is not to be used for any diagnostic purposes. Contact your healthcare providers for medical advice.</span>
                 </div>
             </form>
 
@@ -614,7 +676,10 @@
                     <p>Browse drugs available in the interaction checker.</p>
                 </div>
                 <form class="directory-search" id="directory-form" role="search">
-                    <input id="directory-query" type="search" aria-label="Search the drug directory" placeholder="Search drugs">
+                    <div class="autocomplete">
+                        <input id="directory-query" type="search" aria-label="Search the drug directory" placeholder="Search drugs" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="directory-suggestions">
+                        <ul class="suggestions" id="directory-suggestions" role="listbox" hidden></ul>
+                    </div>
                     <button type="submit" aria-label="Search drugs">
                         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
@@ -645,6 +710,190 @@
         const resultPanel = document.querySelector("#result-panel");
         const resultTitle = document.querySelector("#result-title");
         const resultMessage = document.querySelector("#result-message");
+        const directoryTitle = document.querySelector("#directory-empty-title");
+        const directoryMessage = document.querySelector("#directory-empty-message");
+        const DRUGS_API_URL = "/api/v1/drugs";
+
+        function attachDrugAutocomplete(input, suggestions, onSelect) {
+            let debounceTimer;
+            let requestController;
+            let requestId = 0;
+            let matches = [];
+            let activeIndex = -1;
+
+            function closeSuggestions() {
+                suggestions.hidden = true;
+                input.setAttribute("aria-expanded", "false");
+                input.removeAttribute("aria-activedescendant");
+                activeIndex = -1;
+            }
+
+            function showMessage(message) {
+                suggestions.replaceChildren();
+                const item = document.createElement("li");
+                item.className = "suggestion-message";
+                item.setAttribute("role", "option");
+                item.setAttribute("aria-disabled", "true");
+                item.textContent = message;
+                suggestions.append(item);
+                suggestions.hidden = false;
+                input.setAttribute("aria-expanded", "true");
+            }
+
+            function setActiveOption(index) {
+                activeIndex = index;
+                const options = suggestions.querySelectorAll(".suggestion-option");
+                options.forEach((option, optionIndex) => {
+                    option.setAttribute("aria-selected", String(optionIndex === activeIndex));
+                });
+                if (activeIndex >= 0 && options[activeIndex]) {
+                    input.setAttribute("aria-activedescendant", options[activeIndex].id);
+                    options[activeIndex].scrollIntoView({ block: "nearest" });
+                } else {
+                    input.removeAttribute("aria-activedescendant");
+                }
+            }
+
+            function chooseDrug(drug) {
+                input.value = drug.name;
+                input.dataset.cid = String(drug.cid);
+                closeSuggestions();
+                onSelect(drug);
+            }
+
+            async function searchDrugs(query, currentRequestId) {
+                if (requestController) {
+                    requestController.abort();
+                }
+                requestController = new AbortController();
+                showMessage("Searching drugs...");
+
+                try {
+                    const response = await fetch(
+                        `${DRUGS_API_URL}?q=${encodeURIComponent(query)}&limit=8`,
+                        { signal: requestController.signal }
+                    );
+                    if (!response.ok) {
+                        throw new Error(`Drug search failed (${response.status}).`);
+                    }
+
+                    const data = await response.json();
+                    if (currentRequestId !== requestId) {
+                        return;
+                    }
+                    if (!data || !Array.isArray(data.items)) {
+                        throw new Error("The drug search returned an invalid response.");
+                    }
+                    matches = data.items.filter((drug) =>
+                        Number.isInteger(drug.cid) && typeof drug.name === "string"
+                    );
+                    if (matches.length === 0) {
+                        showMessage("No matching drugs found.");
+                        return;
+                    }
+
+                    suggestions.replaceChildren();
+                    matches.forEach((drug, index) => {
+                        const option = document.createElement("li");
+                        option.id = `${suggestions.id}-option-${index}`;
+                        option.className = "suggestion-option";
+                        option.setAttribute("role", "option");
+                        option.setAttribute("aria-selected", "false");
+                        option.dataset.index = String(index);
+
+                        const name = document.createElement("span");
+                        name.textContent = drug.name;
+                        const cid = document.createElement("span");
+                        cid.className = "suggestion-cid";
+                        cid.textContent = `CID ${drug.cid}`;
+                        option.append(name, cid);
+                        suggestions.append(option);
+                    });
+                    suggestions.hidden = false;
+                    input.setAttribute("aria-expanded", "true");
+                } catch (error) {
+                    if (error.name === "AbortError" || currentRequestId !== requestId) {
+                        return;
+                    }
+                    console.error(error);
+                    matches = [];
+                    showMessage("Drug search is unavailable. Check that the API is running.");
+                }
+            }
+
+            input.addEventListener("input", () => {
+                input.dataset.cid = "";
+                onSelect(null);
+                matches = [];
+                requestId += 1;
+                if (requestController) {
+                    requestController.abort();
+                }
+                clearTimeout(debounceTimer);
+
+                const query = input.value.trim();
+                if (query.length < 2) {
+                    closeSuggestions();
+                    return;
+                }
+
+                const currentRequestId = requestId;
+                debounceTimer = setTimeout(() => searchDrugs(query, currentRequestId), 250);
+            });
+
+            input.addEventListener("keydown", (event) => {
+                if (event.key === "Escape") {
+                    closeSuggestions();
+                    return;
+                }
+                if (suggestions.hidden || matches.length === 0) {
+                    return;
+                }
+                if (event.key === "ArrowDown") {
+                    event.preventDefault();
+                    setActiveOption(Math.min(activeIndex + 1, matches.length - 1));
+                } else if (event.key === "ArrowUp") {
+                    event.preventDefault();
+                    setActiveOption(Math.max(activeIndex - 1, 0));
+                } else if (event.key === "Enter" && activeIndex >= 0) {
+                    event.preventDefault();
+                    chooseDrug(matches[activeIndex]);
+                }
+            });
+
+            suggestions.addEventListener("mousedown", (event) => {
+                event.preventDefault();
+            });
+            suggestions.addEventListener("click", (event) => {
+                if (!(event.target instanceof Element)) {
+                    return;
+                }
+                const option = event.target.closest(".suggestion-option");
+                if (option) {
+                    chooseDrug(matches[Number(option.dataset.index)]);
+                }
+            });
+
+            input.addEventListener("blur", () => {
+                setTimeout(closeSuggestions, 120);
+            });
+        }
+
+        attachDrugAutocomplete(drugOneInput, document.querySelector("#drug-one-suggestions"), () => {});
+        attachDrugAutocomplete(drugTwoInput, document.querySelector("#drug-two-suggestions"), () => {});
+        attachDrugAutocomplete(
+            document.querySelector("#directory-query"),
+            document.querySelector("#directory-suggestions"),
+            (drug) => {
+                if (drug) {
+                    directoryTitle.textContent = "Drug selected";
+                    directoryMessage.textContent = `${drug.name} (CID ${drug.cid})`;
+                } else {
+                    directoryTitle.textContent = "Search results";
+                    directoryMessage.textContent = "Select a matching drug from the suggestions.";
+                }
+            }
+        );
 
         interactionForm.addEventListener("submit", (event) => {
             event.preventDefault();
@@ -656,10 +905,16 @@
                 return;
             }
 
+            if (!drugOneInput.dataset.cid || !drugTwoInput.dataset.cid) {
+                resultPanel.classList.add("is-result");
+                resultTitle.textContent = "Select both drugs from the suggestions";
+                resultMessage.textContent = "Choose a matching drug from the autocomplete list for each field.";
+                return;
+            }
+
             resultPanel.classList.add("is-result");
             resultTitle.textContent = "Interaction data not available yet";
-            resultMessage.textContent = "The database is not connected, so we can't determine whether these drugs interact. Please consult a healthcare professional.";
-
+           
             let pair = resultPanel.querySelector(".result-pair");
             if (!pair) {
                 pair = document.createElement("p");
@@ -671,17 +926,6 @@
 
         document.querySelector("#directory-form").addEventListener("submit", (event) => {
             event.preventDefault();
-            const query = document.querySelector("#directory-query").value.trim();
-            const title = document.querySelector("#directory-empty-title");
-            const message = document.querySelector("#directory-empty-message");
-
-            if (query) {
-                title.textContent = "Drug list coming soon";
-                message.textContent = `The directory isn't connected yet, so we can't search for "${query}".`;
-            } else {
-                title.textContent = "Drug list coming soon";
-                message.textContent = "The drug directory will be available once the project database is connected.";
-            }
         });
     </script>
 </body>
