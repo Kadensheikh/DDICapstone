@@ -201,6 +201,14 @@
             font-weight: 650;
         }
 
+        .field {
+            position: relative;
+        }
+
+        .field:focus-within {
+            z-index: 2;
+        }
+
         .field input,
         .directory-search input {
             width: 100%;
@@ -224,6 +232,41 @@
         .directory-search input:focus {
             border-color: #57a989;
             box-shadow: 0 0 0 3px rgba(19, 121, 91, 0.1);
+        }
+
+        .drug-suggestions {
+            position: absolute;
+            top: calc(100% + 6px);
+            right: 0;
+            left: 0;
+            z-index: 3;
+            display: grid;
+            max-height: 220px;
+            overflow-y: auto;
+            padding: 5px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: #fff;
+            box-shadow: 0 8px 20px rgba(28, 50, 44, 0.14);
+        }
+
+        .drug-suggestions[hidden] {
+            display: none;
+        }
+
+        .drug-suggestions button {
+            padding: 9px 10px;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--ink);
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .drug-suggestions button:hover,
+        .drug-suggestions button[aria-selected="true"] {
+            background: var(--green-pale);
         }
 
         .plus-mark {
@@ -261,7 +304,8 @@
         }
 
         .check-button:focus-visible,
-        .directory-search button:focus-visible {
+        .directory-search button:focus-visible,
+        .directory-toggle:focus-visible {
             outline: 3px solid rgba(19, 121, 91, 0.25);
             outline-offset: 3px;
         }
@@ -369,6 +413,28 @@
             margin-bottom: 0;
             color: var(--muted);
             font-size: 14px;
+        }
+
+        .directory-toggle {
+            align-self: flex-end;
+            padding: 9px 13px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: #fff;
+            color: var(--green-dark);
+            font-size: 13px;
+            font-weight: 650;
+            cursor: pointer;
+        }
+
+        .directory-toggle:hover {
+            border-color: #bad8ca;
+        }
+
+        .directory-tools {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 16px;
         }
 
         .directory-search {
@@ -593,57 +659,7 @@
             overflow-wrap: anywhere;
         }
 
-        /* ---- v2: medication list, all-class dropdown, drug profile ---- */
-        .extra-drugs {
-            display: grid;
-            gap: 12px;
-            margin-top: 12px;
-        }
-
-        .extra-field {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 44px;
-            gap: 8px;
-            align-items: end;
-        }
-
-        .icon-button {
-            height: 48px;
-            border: 1px solid var(--line);
-            border-radius: 9px;
-            background: #fff;
-            color: #52646c;
-            font-size: 20px;
-            cursor: pointer;
-        }
-
-        .icon-button:hover {
-            border-color: #e0b4b4;
-            color: #b23b3b;
-        }
-
-        .add-drug {
-            margin-top: 12px;
-            padding: 0;
-            border: 0;
-            background: none;
-            color: var(--green);
-            font-size: 14px;
-            font-weight: 700;
-            cursor: pointer;
-        }
-
-        .add-drug:hover {
-            color: var(--green-dark);
-            text-decoration: underline;
-        }
-
-        .add-drug:disabled {
-            color: #9aa8ad;
-            cursor: default;
-            text-decoration: none;
-        }
-
+        /* ---- v2: all-class dropdown, drug profile ---- */
         .score-details {
             margin-top: 14px;
             border: 1px solid var(--line);
@@ -720,39 +736,6 @@
 
         .score-value {
             text-align: right;
-        }
-
-        .pair-list {
-            display: grid;
-            gap: 10px;
-            margin: 16px 0 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .pair-card {
-            padding: 12px;
-            border: 1px solid var(--line);
-            border-radius: 10px;
-            background: #fff;
-        }
-
-        .pair-card-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 10px;
-            font-size: 14px;
-            font-weight: 700;
-        }
-
-        .pair-card .pair-detail {
-            margin: 4px 0 0 !important;
-            font-size: 13px !important;
-        }
-
-        .pair-card .score-details {
-            margin-top: 10px;
         }
 
         .tag {
@@ -971,6 +954,10 @@
                 gap: 16px;
             }
 
+            .directory-toggle {
+                align-self: flex-start;
+            }
+
             .directory-search {
                 width: 100%;
             }
@@ -1047,17 +1034,14 @@
                 <div class="drug-fields">
                     <div class="field">
                         <label for="drug-one">First drug</label>
-                        <input id="drug-one" name="drugOne" type="text" placeholder="e.g. Warfarin" list="drug-options" autocomplete="off" required>
+                        <input id="drug-one" name="drugOne" type="text" placeholder="e.g. Warfarin" autocomplete="off" required>
                     </div>
                     <span class="plus-mark" aria-hidden="true">+</span>
                     <div class="field">
                         <label for="drug-two">Second drug</label>
-                        <input id="drug-two" name="drugTwo" type="text" placeholder="e.g. Norvasc" list="drug-options" autocomplete="off" required>
+                        <input id="drug-two" name="drugTwo" type="text" placeholder="e.g. Norvasc" autocomplete="off" required>
                     </div>
                 </div>
-                <div class="extra-drugs" id="extra-drugs"></div>
-                <button class="add-drug" id="add-drug" type="button">+ Add another drug</button>
-                <datalist id="drug-options"></datalist>
                 <button class="check-button" id="check-button" type="submit" disabled>
                     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                         <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
@@ -1094,29 +1078,36 @@
                     <h2 id="directory-title">Drug directory</h2>
                     <p>Browse drugs available in the interaction checker. Click a drug to see its interactions.</p>
                 </div>
-                <form class="directory-search" id="directory-form" role="search">
-                    <input id="directory-query" type="search" aria-label="Search the drug directory" placeholder="Search drugs">
-                    <button type="submit" aria-label="Search drugs">
+                <button class="directory-toggle" id="directory-toggle" type="button" aria-expanded="true" aria-controls="directory-content">
+                    Collapse directory
+                </button>
+            </div>
+            <div id="directory-content">
+                <div class="directory-tools">
+                    <form class="directory-search" id="directory-form" role="search">
+                        <input id="directory-query" type="search" aria-label="Search the drug directory" placeholder="Search drugs">
+                        <button type="submit" aria-label="Search drugs">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
+                                <path d="m16 16 4.4 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                <section class="drug-profile" id="drug-profile" aria-live="polite" hidden></section>
+                <div class="directory-empty" id="directory-empty" aria-live="polite">
+                    <span class="directory-empty-icon" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
-                            <path d="m16 16 4.4 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M8.2 4.8a4.8 4.8 0 0 0 0 9.6h2.1V4.8H8.2Z" stroke="currentColor" stroke-width="1.7"/>
+                            <path d="M15.8 19.2a4.8 4.8 0 0 0 0-9.6h-2.1v9.6h2.1Z" stroke="currentColor" stroke-width="1.7"/>
                         </svg>
-                    </button>
-                </form>
+                    </span>
+                    <h3 id="directory-empty-title">Loading drugs…</h3>
+                    <p id="directory-empty-message">The drug directory appears once the data files have loaded.</p>
+                </div>
+                <p class="directory-count" id="directory-count" hidden></p>
+                <ul class="directory-list" id="directory-list" hidden></ul>
             </div>
-            <section class="drug-profile" id="drug-profile" aria-live="polite" hidden></section>
-            <div class="directory-empty" id="directory-empty" aria-live="polite">
-                <span class="directory-empty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M8.2 4.8a4.8 4.8 0 0 0 0 9.6h2.1V4.8H8.2Z" stroke="currentColor" stroke-width="1.7"/>
-                        <path d="M15.8 19.2a4.8 4.8 0 0 0 0-9.6h-2.1v9.6h2.1Z" stroke="currentColor" stroke-width="1.7"/>
-                    </svg>
-                </span>
-                <h3 id="directory-empty-title">Loading drugs…</h3>
-                <p id="directory-empty-message">The drug directory appears once the data files have loaded.</p>
-            </div>
-            <p class="directory-count" id="directory-count" hidden></p>
-            <ul class="directory-list" id="directory-list" hidden></ul>
         </section>
     </main>
 
@@ -1143,20 +1134,19 @@
         const drugTwoInput = document.querySelector("#drug-two");
         const checkButton = document.querySelector("#check-button");
         const modelSelect = document.querySelector("#model-select");
-        const drugOptions = document.querySelector("#drug-options");
         const resultPanel = document.querySelector("#result-panel");
         const resultTitle = document.querySelector("#result-title");
         const resultMessage = document.querySelector("#result-message");
         const resultExtra = document.querySelector("#result-extra");
         const directoryForm = document.querySelector("#directory-form");
         const directoryQuery = document.querySelector("#directory-query");
+        const directoryToggle = document.querySelector("#directory-toggle");
+        const directoryContent = document.querySelector("#directory-content");
         const directoryEmpty = document.querySelector("#directory-empty");
         const directoryEmptyTitle = document.querySelector("#directory-empty-title");
         const directoryEmptyMessage = document.querySelector("#directory-empty-message");
         const directoryCount = document.querySelector("#directory-count");
         const directoryList = document.querySelector("#directory-list");
-        const extraDrugs = document.querySelector("#extra-drugs");
-        const addDrugButton = document.querySelector("#add-drug");
         const drugProfile = document.querySelector("#drug-profile");
 
         // State (filled in once the JSON files load)
@@ -1249,25 +1239,115 @@
             return { suggestions: suggestions.slice(0, 6) };
         }
 
-        // Autocomplete list shared by both inputs. Brand names show the drug they map to.
-        function fillDatalist() {
-            const seen = new Set();
-            const options = [];
-            for (const drug of drugs) {
-                for (const name of [drug.name, ...drug.aliases]) {
-                    const key = normalize(name);
-                    if (seen.has(key)) {
-                        continue;
-                    }
-                    seen.add(key);
-                    const option = new Option(name);
-                    if (key !== normalize(drug.name)) {
-                        option.label = drug.name;
-                    }
-                    options.push(option);
+        function autocompleteCandidates(text) {
+            const query = normalize(text);
+            if (!query || nameToRow.has(query)) {
+                return [];
+            }
+
+            const matches = new Map();
+            for (const [name, row] of nameToRow) {
+                if (!name.includes(query)) {
+                    continue;
+                }
+                const rank = normalize(drugs[row].name).startsWith(query) ? 0
+                    : name.startsWith(query) ? 1 : 2;
+                const current = matches.get(row);
+                if (!current || rank < current.rank) {
+                    matches.set(row, { row, rank });
                 }
             }
-            drugOptions.replaceChildren(...options);
+            return [...matches.values()]
+                .sort((a, b) => a.rank - b.rank ||
+                    drugs[a.row].name.length - drugs[b.row].name.length ||
+                    drugs[a.row].name.localeCompare(drugs[b.row].name))
+                .slice(0, 6)
+                .map(({ row }) => row);
+        }
+
+        function attachDrugAutocomplete(input) {
+            const listbox = el("div", {
+                id: `${input.id}-suggestions`,
+                className: "drug-suggestions",
+                role: "listbox",
+                hidden: true,
+            });
+            let activeIndex = -1;
+            input.after(listbox);
+            input.setAttribute("role", "combobox");
+            input.setAttribute("aria-autocomplete", "list");
+            input.setAttribute("aria-controls", listbox.id);
+            input.setAttribute("aria-expanded", "false");
+
+            const close = () => {
+                listbox.hidden = true;
+                activeIndex = -1;
+                input.setAttribute("aria-expanded", "false");
+                input.removeAttribute("aria-activedescendant");
+            };
+
+            const choose = (row) => {
+                input.value = drugs[row].name;
+                close();
+                input.focus();
+            };
+
+            const updateActiveOption = () => {
+                const options = [...listbox.children];
+                options.forEach((option, index) => {
+                    option.setAttribute("aria-selected", String(index === activeIndex));
+                });
+                if (activeIndex >= 0) {
+                    const option = options[activeIndex];
+                    input.setAttribute("aria-activedescendant", option.id);
+                    option.scrollIntoView({ block: "nearest" });
+                } else {
+                    input.removeAttribute("aria-activedescendant");
+                }
+            };
+
+            const render = () => {
+                const rows = autocompleteCandidates(input.value);
+                listbox.replaceChildren(...rows.map((row, index) => {
+                    const option = el("button", {
+                        id: `${listbox.id}-option-${index}`,
+                        type: "button",
+                        role: "option",
+                        textContent: drugs[row].name,
+                        onpointerdown: (event) => event.preventDefault(),
+                        onclick: () => choose(row),
+                    });
+                    return option;
+                }));
+                activeIndex = -1;
+                if (rows.length) {
+                    listbox.hidden = false;
+                    input.setAttribute("aria-expanded", "true");
+                } else {
+                    close();
+                }
+            };
+
+            input.addEventListener("input", render);
+            input.addEventListener("focus", render);
+            input.addEventListener("blur", close);
+            input.addEventListener("keydown", (event) => {
+                if (listbox.hidden) {
+                    return;
+                }
+                const optionCount = listbox.children.length;
+                if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+                    event.preventDefault();
+                    const step = event.key === "ArrowDown" ? 1 : -1;
+                    activeIndex = (activeIndex + step + optionCount) % optionCount;
+                    updateActiveOption();
+                } else if (event.key === "Enter" && activeIndex >= 0) {
+                    event.preventDefault();
+                    choose(autocompleteCandidates(input.value)[activeIndex]);
+                } else if (event.key === "Escape") {
+                    close();
+                }
+            });
         }
 
 
@@ -1300,47 +1380,10 @@
         }
 
         // =====================================================================
-        // 7. Checking drugs: one pair, or every pair in a medication list
+        // 7. Checking the two entered drugs
         // =====================================================================
-        const MAX_DRUGS = 6;    // 6 drugs = 15 pairs; more gets hard to read
-
-        // All drug inputs in order: the two fixed ones, then any added ones.
         function drugInputs() {
-            return [drugOneInput, drugTwoInput, ...extraDrugs.querySelectorAll("input")];
-        }
-
-        // "+ Add another drug": a new labelled input with a remove (×) button.
-        function addDrugField() {
-            const number = drugInputs().length + 1;
-            const id = `drug-extra-${Date.now()}`;
-            const input = el("input", { id, type: "text", placeholder: "e.g. Simvastatin", autocomplete: "off" });
-            input.setAttribute("list", "drug-options");
-            const field = el("div", { className: "extra-field" },
-                el("div", { className: "field" }, el("label", { htmlFor: id, textContent: `Drug ${number}` }), input),
-                el("button", {
-                    type: "button",
-                    className: "icon-button",
-                    textContent: "×",
-                    title: "Remove this drug",
-                    onclick: () => {
-                        field.remove();
-                        updateDrugFields();
-                    },
-                }));
-            field.querySelector("button").setAttribute("aria-label", "Remove this drug");
-            extraDrugs.append(field);
-            updateDrugFields();
-            input.focus();
-        }
-
-        // Renumber the added fields and stop at MAX_DRUGS.
-        function updateDrugFields() {
-            extraDrugs.querySelectorAll("label").forEach((label, k) => {
-                label.textContent = `Drug ${k + 3}`;
-            });
-            const count = drugInputs().length;
-            addDrugButton.disabled = count >= MAX_DRUGS;
-            addDrugButton.textContent = count >= MAX_DRUGS ? `Up to ${MAX_DRUGS} drugs` : "+ Add another drug";
+            return [drugOneInput, drugTwoInput];
         }
 
         function suggestionChips(rows, input) {
@@ -1445,11 +1488,7 @@
         }
 
         function showCheckResult() {
-            if (lastCheck.length === 2) {
-                showSinglePair(lastCheck[0], lastCheck[1]);
-            } else {
-                showMedicationList(lastCheck);
-            }
+            showSinglePair(lastCheck[0], lastCheck[1]);
         }
 
         // ---- Two drugs: the main result (unchanged) + the dropdown ----
@@ -1508,62 +1547,6 @@
             }
         }
 
-        // ---- Three or more drugs: every pair, riskiest first ----
-        function showMedicationList(found) {
-            const pairs = [];
-            for (let x = 0; x < found.length; x++) {
-                for (let y = x + 1; y < found.length; y++) {
-                    pairs.push({ one: found[x], two: found[y], info: pairStatus(found[x].row, found[y].row) });
-                }
-            }
-
-            // Documented first, then predicted, then none; within a group, higher risk score first.
-            const order = { documented: 0, predicted: 1, none: 2 };
-            pairs.sort((p, q) => order[p.info.status] - order[q.info.status] ||
-                q.info.scores.interaction - p.info.scores.interaction);
-
-            const count = (status) => pairs.filter((p) => p.info.status === status).length;
-            const nDocumented = count("documented");
-            const nPredicted = count("predicted");
-            const nNone = count("none");
-            const tagText = { documented: "Documented", predicted: "Predicted", none: "No interaction predicted" };
-
-            const cards = pairs.map(({ one, two, info }) => {
-                let detail;
-                if (info.status === "documented") {
-                    detail = info.documentedClasses.length
-                        ? info.documentedClasses.join(", ")
-                        : "Type outside our 7 categories (e.g. allergy)";
-                } else if (info.status === "predicted") {
-                    detail = `Interaction risk score ${info.scores.interaction} · ` +
-                        info.flagged.map((c) => `${c.name} ${c.score}`).join(", ");
-                } else {
-                    detail = `No type reaches ${model.threshold}`;
-                }
-                return el("li", { className: "pair-card" },
-                    el("div", { className: "pair-card-head" },
-                        el("span", { textContent: `${one.label} + ${two.label}` }),
-                        el("span", { className: `tag is-${info.status}`, textContent: tagText[info.status] })),
-                    el("p", { className: "pair-detail", textContent: detail }),
-                    scoreDetails(info));
-            });
-
-            showResult({
-                pair: found.map((f) => f.label).join(" + "),
-                tone: nDocumented ? "is-documented" : nPredicted ? "is-warning" : "",
-                title: `${found.length} drugs · ${pairs.length} pairs checked`,
-                message: `${nDocumented} documented, ${nPredicted} predicted, ${nNone} with no interaction predicted.`,
-                extra: [
-                    el("ul", { className: "pair-list" }, ...cards),
-                    el("p", {
-                        className: "result-note",
-                        textContent: `Documented = FDA label data. Predicted = ${modelInfo.label} risk score of ${model.threshold} ` +
-                            `or higher (risk scores rank pairs; they are not chances). ${DISCLAIMER}`,
-                    }),
-                ],
-            });
-        }
-
         interactionForm.addEventListener("submit", (event) => {
             event.preventDefault();
             if (!model || drugInputs().filter((input) => input.value.trim()).length < 2) {
@@ -1571,8 +1554,6 @@
             }
             checkDrugs();
         });
-
-        addDrugButton.addEventListener("click", addDrugField);
 
         // Switching models: load its file once, then redo the last check and profile.
         let switchToken = 0;
@@ -1653,8 +1634,6 @@
 
         // Put a pair from bank into the checker and run it.
         function checkPairFromProfile(row, other) {
-            extraDrugs.replaceChildren();
-            updateDrugFields();
             drugOneInput.value = drugs[row].name;
             drugTwoInput.value = drugs[other].name;
             interactionForm.requestSubmit();
@@ -1774,6 +1753,12 @@
             renderDirectory(directoryQuery.value);
         });
         directoryQuery.addEventListener("input", () => renderDirectory(directoryQuery.value));
+        directoryToggle.addEventListener("click", () => {
+            const expanded = directoryToggle.getAttribute("aria-expanded") === "true";
+            directoryToggle.setAttribute("aria-expanded", String(!expanded));
+            directoryContent.hidden = expanded;
+            directoryToggle.textContent = expanded ? "Expand directory" : "Collapse directory";
+        });
 
         // =====================================================================
         // 9. Start-up: load the three JSON files in parallel
@@ -1794,7 +1779,7 @@
                 model = firstModel;
 
                 buildNameIndex();
-                fillDatalist();
+                drugInputs().forEach(attachDrugAutocomplete);
                 buildDocumentedIndex();
                 sortedRows = drugs.map((_, row) => row).sort(byName);
                 renderDirectory("");
