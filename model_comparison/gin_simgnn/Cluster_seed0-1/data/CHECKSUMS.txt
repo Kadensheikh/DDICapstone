@@ -1,0 +1,9 @@
+# SHA-256 of the shared input files. Recompute with:
+#   python -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" FILE
+
+1d69eda52412db95ec4b0d44986c0bfe0fbd7248a3cf528c2415881435b146de  class_map.csv
+b831854ee8079cd1daff95ca41d464458fb797b79a247a8ca0d1464bfea2b117  drug_index.csv
+4ce9ee684d5d71ef5ab148ee84a680466aa123f3f00c7e600cdad9d32a61dcd7  pair_classes.csv
+949a91f1f28f05a8fb5fa8977e2ba376b55c71fee266708b68c2e54bee9d37f0  pairsplit2_seed0.csv
+370cd28f7812a2893028ded7bb9bce7b0e512f8025f691daccd23489095eaf6f  pairsplit2_seed1.csv
+04192ea1f6fdf4997abc247b2aacf3e7a0a63bee0284c9322b8a6e13337cdeca  pairsplit2_seed2.csv

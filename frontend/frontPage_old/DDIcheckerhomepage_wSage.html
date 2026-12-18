@@ -1,3 +1,4 @@
+<!-- ARCHIVED, does not work: json_category/ resolves inside frontPage_old/, which has no such folder. Use ../DDIcheckerhomepage_v2.html. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -802,15 +803,13 @@
         // =====================================================================
         // 1. Configuration
         // =====================================================================
-        // drugs.json and documented.json are shared by every model. They sit in
-        // the graphSage folder for now; change DATA_DIR if they move.
-        const DATA_DIR = "json_category/graphSage/";
+        // drugs.json and documented.json are shared by every model.
+        const DATA_DIR = "json_category/shared/";
 
         // One entry per model. To add the partner's model, copy the line and point
         // "file" at his JSON (same format: same drug order, pair order, 8 values).
         const MODELS = [
             { id: "graphsage", label: "GraphSAGE", file: "json_category/graphSage/ddi_graphsage.json" },
-            // { id: "catboost", label: "CatBoost", file: "json_category/catBoost/ddi_catboost.json" },
         ];
 
         const DISCLAIMER = "This does not mean the pair is safe: the model can miss interactions. " +

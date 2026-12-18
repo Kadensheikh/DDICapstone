@@ -181,6 +181,11 @@
             font-size: 14px;
         }
 
+        .card-heading .model-caveat {
+            margin-top: 8px;
+            color: var(--ink);
+        }
+
         .drug-fields {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 32px minmax(0, 1fr);
@@ -1033,6 +1038,7 @@
                 <div class="card-heading">
                     <h2>Check an interaction</h2>
                     <p>Add two drugs to see their interaction status.</p>
+                    <p class="model-caveat">Each model draws its own line for what counts as a possible interaction: GraphSAGE flags about 4% of all drug pairs, the others about 22-26%. The same pair can get a different status under a different model.</p>
                 </div>
                 <div class="model-row">
                     <label for="model-select">Model</label>
@@ -1118,13 +1124,14 @@
 
     <script>
         // Configuration
-        const DATA_DIR = "json_category/graphSage/";
+        const DATA_DIR = "json_category/shared/";
 
-        // One entry per model. To add the partner's model, copy the line and point
-        // "file" at his JSON.
+        // One entry per model. To add one, copy a line and point "file" at its JSON.
         const MODELS = [
             { id: "graphsage", label: "GraphSAGE", file: "json_category/graphSage/ddi_graphsage.json" },
-            // { id: "catboost", label: "CatBoost", file: "json_category/catBoost/ddi_catboost.json" },
+            { id: "gin", label: "Siamese GIN", file: "json_category/gin/ddi_gin_simgnn.json" },
+            { id: "catboost", label: "CatBoost", file: "json_category/catboost/ddi_catboost.json" },
+            { id: "xgboost", label: "XGBoost", file: "json_category/xgboost/ddi_xgboost.json" },
         ];
 
         const DISCLAIMER = "This does not mean the pair is safe: the model can miss interactions. " +
@@ -1568,12 +1575,15 @@
         addDrugButton.addEventListener("click", addDrugField);
 
         // Switching models: load its file once, then redo the last check and profile.
+        let switchToken = 0;
         modelSelect.addEventListener("change", async () => {
+            const token = ++switchToken;
             const chosen = MODELS.find((m) => m.id === modelSelect.value);
             checkButton.disabled = true;
             showResult({ title: `Loading ${chosen.label}…`, message: "Loading the model's scores.", isResult: false });
             try {
                 const loaded = await loadModel(chosen);
+                if (token !== switchToken) return;   // a later switch already won
                 checkModelFormat(loaded);
                 model = loaded;
                 modelInfo = chosen;
@@ -1586,10 +1596,12 @@
                     showProfile(profileRow, false);
                 }
             } catch (error) {
+                if (token !== switchToken) return;
                 console.error(error);
+                modelSelect.value = modelInfo.id;   // keep the dropdown on the model in use
                 showResult({ tone: "is-warning", title: `Couldn't load ${chosen.label}`, message: error.message });
             } finally {
-                checkButton.disabled = false;
+                if (token === switchToken) checkButton.disabled = false;
             }
         });
 
