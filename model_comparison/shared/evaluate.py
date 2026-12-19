@@ -1,14 +1,3 @@
-"""Score one model's predictions file the same way for every model (see EVAL_SPEC.md).
-
-Usage (from the AICap folder):
-    ddi-gnn/.venv/Scripts/python.exe model_comparison/shared/evaluate.py --model graphsage --seed 0
-
-Reads   model_comparison/predictions/<model>_seed<k>.csv
-Writes  model_comparison/results/<model>_seed<k>.json
-
-The functions below take plain arrays / DataFrames, so the tests in
-shared/tests/ can check them on tiny examples whose answers are worked out by hand.
-"""
 from __future__ import annotations
 
 import argparse
@@ -27,9 +16,6 @@ PROB_COLS = ["p_int"] + [f"p_c{k}" for k in range(N_CLASSES)]
 CLASS_NAMES = ["Drug levels", "Bleeding", "CNS and breathing", "Blood pressure",
                "Electrolytes and glucose", "Heart rhythm", "Organ toxicity"]
 
-
-# ---------------------------------------------------------------- loading and checking
-
 def load_split(seed: int) -> pd.DataFrame:
     s = pd.read_csv(DATA / f"pairsplit2_seed{seed}.csv", usecols=["u", "v", "split", "label"])
     return _sorted_pairs(s)
@@ -40,7 +26,6 @@ def load_classes() -> pd.DataFrame:
 
 
 def _sorted_pairs(df: pd.DataFrame) -> pd.DataFrame:
-    """Put the smaller drug row in u, so (5, 2) and (2, 5) are the same pair."""
     df = df.copy()
     u, v = df["u"].to_numpy(), df["v"].to_numpy()
     df["u"], df["v"] = np.minimum(u, v), np.maximum(u, v)
@@ -48,8 +33,6 @@ def _sorted_pairs(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def check_and_align(pred: pd.DataFrame, split: pd.DataFrame, classes: pd.DataFrame) -> pd.DataFrame:
-    """Return one row per val/test pair with the truth (split, label, c0..c6) and the
-    model's probabilities. Raise ValueError if the predictions file breaks any rule."""
     missing_cols = [c for c in ["u", "v"] + PROB_COLS if c not in pred.columns]
     if missing_cols:
         raise ValueError(f"predictions file is missing columns: {missing_cols}")
@@ -79,10 +62,7 @@ def check_and_align(pred: pd.DataFrame, split: pd.DataFrame, classes: pd.DataFra
     return merged
 
 
-# ---------------------------------------------------------------- metric helpers
-
 def best_f1_threshold(y: np.ndarray, s: np.ndarray) -> float:
-    """The score cut-off that gives the highest F1 on (y, s). Predict 1 when s >= threshold."""
     if y.sum() == 0:
         return float("inf")      # nothing to find: never predict this class
     precision, recall, thresholds = precision_recall_curve(y, s)
@@ -93,7 +73,6 @@ def best_f1_threshold(y: np.ndarray, s: np.ndarray) -> float:
 
 
 def binary_metrics(y: np.ndarray, s: np.ndarray, threshold: float) -> dict:
-    """Threshold-free (AUROC, AUPRC) and at-threshold (F1, precision, recall, accuracy) scores."""
     pred = s >= threshold
     tp = int((pred & (y == 1)).sum())
     fp = int((pred & (y == 0)).sum())
@@ -113,7 +92,6 @@ def binary_metrics(y: np.ndarray, s: np.ndarray, threshold: float) -> dict:
 
 
 def multilabel_metrics(Y: np.ndarray, P: np.ndarray) -> dict:
-    """Set-level scores for 0/1 matrices Y (truth) and P (predicted), shape (pairs, classes)."""
     tp = int((Y & P).sum())
     fp = int((~Y & P).sum())
     fn = int((Y & ~P).sum())
@@ -126,10 +104,7 @@ def multilabel_metrics(Y: np.ndarray, P: np.ndarray) -> dict:
     }
 
 
-# ---------------------------------------------------------------- the three tasks
-
 def task_a(df: pd.DataFrame) -> dict:
-    """Interaction yes/no on all val/test pairs, threshold chosen on val."""
     val, test = df[df["split"] == "val"], df[df["split"] == "test"]
     thr = best_f1_threshold(val["label"].to_numpy(), val["p_int"].to_numpy())
     return {"val": binary_metrics(val["label"].to_numpy(), val["p_int"].to_numpy(), thr),
@@ -137,7 +112,6 @@ def task_a(df: pd.DataFrame) -> dict:
 
 
 def _per_class(val: pd.DataFrame, test: pd.DataFrame, score) -> tuple[list[dict], np.ndarray, np.ndarray]:
-    """Per-class metrics with a val-chosen threshold. score(df, k) gives the class-k scores."""
     rows, y_test, p_test = [], [], []
     for k in range(N_CLASSES):
         yv, sv = val[f"c{k}"].to_numpy(), score(val, k)
@@ -150,8 +124,6 @@ def _per_class(val: pd.DataFrame, test: pd.DataFrame, score) -> tuple[list[dict]
 
 
 def _summary(rows: list[dict]) -> dict:
-    """Macro averages over the classes that have at least one test positive (all 7 in the
-    real data; the check matters only for tiny test examples)."""
     scored = [r for r in rows if r["n_positive"] > 0 and r["auroc"] is not None]
     return {"macro_f1": float(np.mean([r["f1"] for r in scored])),
             "macro_auprc": float(np.mean([r["auprc"] for r in scored])),
@@ -160,7 +132,6 @@ def _summary(rows: list[dict]) -> dict:
 
 
 def task_b(df: pd.DataFrame) -> dict:
-    """Types of real interactions: real val/test pairs only, P(type | interaction)."""
     real = df[df["label"] == 1]
     rows, Y, P = _per_class(real[real["split"] == "val"], real[real["split"] == "test"],
                             lambda d, k: d[f"p_c{k}"].to_numpy())
@@ -168,7 +139,6 @@ def task_b(df: pd.DataFrame) -> dict:
 
 
 def task_c(df: pd.DataFrame) -> dict:
-    """The app's combined score p_int * p_c on all val/test pairs (fake pairs have no type)."""
     rows, _, _ = _per_class(df[df["split"] == "val"], df[df["split"] == "test"],
                             lambda d, k: (d["p_int"] * d[f"p_c{k}"]).to_numpy())
     return {**_summary(rows), "per_class": rows}
@@ -177,9 +147,6 @@ def task_c(df: pd.DataFrame) -> dict:
 def evaluate(pred: pd.DataFrame, split: pd.DataFrame, classes: pd.DataFrame) -> dict:
     df = check_and_align(pred, split, classes)
     return {"n_rows": int(len(df)), "task_a": task_a(df), "task_b": task_b(df), "task_c": task_c(df)}
-
-
-# ---------------------------------------------------------------- command line
 
 def print_summary(name: str, res: dict) -> None:
     a, b, c = res["task_a"]["test"], res["task_b"], res["task_c"]
