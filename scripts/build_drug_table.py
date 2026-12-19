@@ -1,40 +1,11 @@
-"""Build the canonical drug table: every edge-file CID -> exactly one drug.
-
-Work order WO-003 (roadmap task T2). Run it from the repo root:
-
-    .venv\\Scripts\\python.exe scripts\\build_drug_table.py
-
-What it does, in order:
-1. Reads data/interim/cid_parent_map.csv (WO-002) and 4 columns of the edge
-   file (drug1_cid, drug2_cid and the two standardized names).
-2. Runs the merge steps in src/ddi/data/canonical.py:
-   A salts -> PubChem parent; B parentless salts -> strip counter-ions;
-   C mirror-image forms -> D24's "own label" rule; then the hand-checked
-   manual merges.
-3. Writes data/interim/cid_to_drug.csv, data/processed/drugs.csv and
-   data/interim/merge_review.csv.
-4. Prints a summary and the checks (warfarin, the 7 salt pairs, esomeprazole,
-   citalopram, the carbonates, formoterol, the manual merges). Exits with
-   code 1 if a check fails.
-
-No network: everything comes from files already on disk.
-"""
-
 import platform
 import sys
 from pathlib import Path
-
 import pandas as pd
 import rdkit
 from rdkit import RDLogger
-
 from ddi.data import canonical
 
-# ---------------------------------------------------------------------------
-# Settings
-# ---------------------------------------------------------------------------
-
-# Paths are built from the repo root (the folder above scripts/).
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PARENT_MAP_CSV = REPO_ROOT / "data" / "interim" / "cid_parent_map.csv"
 EDGE_CSV = REPO_ROOT / "data" / "raw" / "ddi_pubchem_resolved_qc_with_atc.csv"
@@ -42,10 +13,8 @@ CID_TO_DRUG_CSV = REPO_ROOT / "data" / "interim" / "cid_to_drug.csv"
 MERGE_REVIEW_CSV = REPO_ROOT / "data" / "interim" / "merge_review.csv"
 DRUGS_CSV = REPO_ROOT / "data" / "processed" / "drugs.csv"
 
-# T1 counted 1,685 distinct CIDs (docs/data/data_findings.md, §3.1).
 EXPECTED_CID_COUNT = 1685
 
-# The cases the summary checks (work order WO-003, requirement 6).
 WARFARIN_CIDS = [54678486, 16204922, 54684598, 54688261]
 SALT_PARENT_PAIRS = [           # (parent, salt), from T1's top 10 pairs
     (33741, 63013),             # Tramadol / TRAMADOL HYDROCHLORIDE
@@ -71,39 +40,19 @@ ARFORMOTEROL_CID = 3083544
 TOP_GROUPS = 5
 
 
-# ---------------------------------------------------------------------------
-# Small helpers
-# ---------------------------------------------------------------------------
-
-
 def print_heading(title):
-    """Print a section title underlined with '-'.
-
-    Input: title (str). Output: none (prints).
-    """
     print()
     print(title)
     print("-" * len(title))
 
 
 def write_csv(table, path):
-    """Write a table as UTF-8 CSV with "\\n" line endings.
-
-    Fixed line endings make the file byte-identical on Windows and Linux
-    (the cluster), so a rerun anywhere can be compared with a hash.
-
-    Inputs: table (DataFrame); path (Path). Output: none (writes the file).
-    """
     path.parent.mkdir(parents=True, exist_ok=True)
     table.to_csv(path, index=False, encoding="utf-8", lineterminator="\n")
     print(f"  wrote {path.relative_to(REPO_ROOT)}: {len(table)} rows")
 
 
 def make_title_lookup(parent_map):
-    """Map every CID we may print (edge CIDs and their parents) to a PubChem title.
-
-    Input: parent_map (DataFrame). Output: a dict {cid: title}.
-    """
     titles = {}
     with_parent = parent_map[parent_map["parent_cid"].notna()]
     for parent_cid, parent_title in zip(with_parent["parent_cid"], with_parent["parent_title"]):
@@ -114,25 +63,10 @@ def make_title_lookup(parent_map):
 
 
 def drug_ids_of(cid_to_drug, cids):
-    """Look up the drug_id of each CID.
-
-    Inputs: cid_to_drug (DataFrame); cids (list of int).
-    Output: a list of int, in the order of cids.
-    """
     by_cid = cid_to_drug.set_index("cid")["drug_id"]
     return [int(by_cid[cid]) for cid in cids]
 
-
-# ---------------------------------------------------------------------------
-# Printing each step
-# ---------------------------------------------------------------------------
-
-
 def print_step_a_lists(results, patterns):
-    """Print the CIDs behind the D25 lists and the counter-ion list used in step B.
-
-    Inputs: results (dict from canonical.run_all_steps); patterns. Output: none.
-    """
     print_heading("Step A: counter-ion acid parents (D25), found from parent_title")
     for title, cid in results["counter_ion_parents"].items():
         print(f"  {cid:>8}  {title}")
@@ -145,25 +79,7 @@ def print_step_a_lists(results, patterns):
     print(f"  added by us ({len(canonical.EXTRA_COUNTER_IONS)}): {', '.join(canonical.EXTRA_COUNTER_IONS)}")
 
 
-def print_hand_checked(titles):
-    """Print the hand-checked CID lists with their PubChem titles, so they can be verified.
-
-    Input: titles (dict {cid: title}). Output: none.
-    """
-    print_heading("Hand-checked lists (WO-003 build)")
-    print("  one drug made of several molecules (flag 'mixture'):")
-    for cid, why in canonical.ONE_DRUG_SEVERAL_MOLECULES.items():
-        print(f"    {cid:>10}  {titles.get(cid, '(not in data)'):<25}  {why}")
-    print("  mirror-image forms kept separate (flag 'isomer_ambiguous'):")
-    for cid, why in canonical.ISOMERS_KEPT_SEPARATE.items():
-        print(f"    {cid:>10}  {titles.get(cid, '(not in data)'):<25}  {why}")
-
-
 def print_step_b(outcomes, titles):
-    """Print the outcome of step B for every multi-piece parentless CID.
-
-    Inputs: outcomes (DataFrame from step B); titles (dict). Output: none.
-    """
     print_heading(f"Step B: the {len(outcomes)} parentless multi-piece CIDs")
     for outcome, count in outcomes["outcome"].value_counts().sort_index().items():
         print(f"  {count:>3}  {outcome}")
@@ -179,10 +95,6 @@ def print_step_b(outcomes, titles):
 
 
 def print_step_c(isomer_groups, titles):
-    """Print every connectivity key shared by 2 or more bases, and what D24 decided.
-
-    Inputs: isomer_groups (DataFrame from step C); titles (dict). Output: none.
-    """
     n_keys = isomer_groups["base_key"].nunique()
     print_heading(f"Step C: {n_keys} connectivity keys shared by 2 or more bases (D24)")
     for key, group in isomer_groups.groupby("base_key", sort=True):
@@ -194,11 +106,6 @@ def print_step_c(isomer_groups, titles):
 
 
 def print_manual_merges(manual_merges, drugs, titles):
-    """Print every manual merge (after step C), and the possible merges left alone.
-
-    Inputs: manual_merges (report DataFrame from canonical.apply_manual_merges);
-    drugs (DataFrame); titles (dict). Output: none.
-    """
     names = drugs.set_index("drug_id")["name"]
     print_heading(f"Manual merges after step C ({len(manual_merges)} CIDs)")
     for _, row in manual_merges.sort_values(["to_drug", "cid"]).iterrows():
@@ -210,10 +117,6 @@ def print_manual_merges(manual_merges, drugs, titles):
 
 
 def print_counts(cid_to_drug, drugs):
-    """Print the number of canonical drugs and the counts per rule and per flag.
-
-    Inputs: cid_to_drug, drugs (DataFrames). Output: none.
-    """
     print_heading("Result")
     print(f"  CIDs: {len(cid_to_drug)}   canonical drugs: {len(drugs)}"
           f"   CIDs merged away: {len(cid_to_drug) - len(drugs)}")
@@ -228,27 +131,12 @@ def print_counts(cid_to_drug, drugs):
 
 
 def print_largest_groups(drugs):
-    """Print the drugs that collected the most CIDs.
-
-    Input: drugs (DataFrame). Output: none.
-    """
     print_heading(f"The {TOP_GROUPS} largest merge groups")
     largest = drugs.sort_values(["n_cids", "drug_id"], ascending=[False, True]).head(TOP_GROUPS)
     for _, row in largest.iterrows():
         print(f"  {row['drug_id']:>10} {row['name'][:28]:<28} {row['n_cids']} CIDs: {row['cids']}")
 
-
-# ---------------------------------------------------------------------------
-# The summary checks
-# ---------------------------------------------------------------------------
-
-
 def summary_checks(cid_to_drug, titles):
-    """Run and print the work order's checks.
-
-    Inputs: cid_to_drug (DataFrame); titles (dict).
-    Output: True if every check passed.
-    """
     print_heading("Checks")
     results = []
 
@@ -296,19 +184,8 @@ def summary_checks(cid_to_drug, titles):
         print(f"  {'PASS' if passed else 'FAIL'}  {description}")
     return all(passed for _, passed in results)
 
-
-# ---------------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------------
-
-
 def main():
-    """Build the three tables, write them and print the summary.
-
-    Output: the exit code (int): 0 if every check passed, otherwise 1.
-    """
     RDLogger.DisableLog("rdApp.*")  # RDKit's InChI warnings would flood the summary
-    print("Canonical drug table (WO-003)")
     print(f"Python {platform.python_version()}, pandas {pd.__version__}, RDKit {rdkit.__version__}")
 
     parent_map = canonical.read_parent_map(PARENT_MAP_CSV)
